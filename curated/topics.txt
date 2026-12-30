@@ -3,22 +3,22 @@ antimicrobials|Antibacterial classification|antibiotics,antimicrobials
 stewardship|Selection, misuse and superinfection|resistance,antibiotic stewardship
 sulfonamides|Sulfonamides and trimethoprim|sulphonamides|trimethoprim,sulfamethoxazole,co-trimoxazole=cotrimoxazole
 gram-positive|Gram-positive cover||vancomycin,erythromycin,azithromycin
-gram-negative|Gram-negative bacteria and Pseudomonas|aminoglycosides|gentamicin,ciprofloxacin,amikacin
-penicillins|Penicillins|beta-lactams|penicillin,amoxicillin=amoxycillin,ampicillin,cloxacillin
+gram-negative|Gram-negative bacteria and Pseudomonas|aminoglycosides|gentamicin,ciprofloxacin,amikacin,moxifloxacin,norfloxacin
+penicillins|Penicillins|beta-lactams|penicillin,amoxicillin=amoxycillin,ampicillin,cloxacillin,co-amoxiclav=amoxicillin clavulanate,clavulanate,piperacillin,sulbactam,tazobactam
 cephalosporins|Cephalosporins||ceftriaxone,cefixime
 tetracyclines|Broad-spectrum antibiotics|tetracyclines|tetracycline,doxycycline
 anaerobes|Anaerobic infections||metronidazole,clindamycin
 [chemotherapy]
 essential|Essential medicines and promotion|EML,rational therapy
-selection|Personal drug selection|P-drug,P drug
+selection|Personal drug selection|P-drug
 antivirals|Viral infections and HIV|AIDS,antiretroviral|aciclovir=acyclovir,zidovudine
-malaria|Malaria and chemoprophylaxis|falciparum|primaquine,chloroquine,artesunate
+malaria|Malaria and chemoprophylaxis|falciparum|primaquine,chloroquine,artesunate,artemether,lumefantrine
 parasites|Filariasis and kala-azar|leishmaniasis|diethylcarbamazine,amphotericin B
-cancer|Antineoplastic drugs and rescue|antimetabolites|methotrexate=MTX,leucovorin=folinic acid,cyclophosphamide
+cancer|Antineoplastic drugs and rescue|antimetabolites|methotrexate=MTX,leucovorin=folinic acid,cyclophosphamide,tamoxifen
 immunosuppression|Immunosuppressants||ciclosporin=cyclosporine
 [safety]
 reactions|Adverse reactions and hypersensitivity|ADR,anaphylaxis,allergy,idiosyncrasy
-toxicity|Toxicity and overdose|iatrogenic disease
+toxicity|Toxicity and overdose|iatrogenic disease|acetylcysteine=N-acetylcysteine,fomepizole,activated charcoal
 prescribing|Safe prescribing|prescription,pregnancy
 counselling|Patient communication and follow-up|counseling,precautions
 dependence|Dependence and withdrawal|addiction,substance misuse
@@ -45,8 +45,8 @@ pancuronium|Competitive block|non-depolarising|pancuronium,vecuronium,rocuronium
 reversal|Reversal of blockade||neostigmine,atropine
 myasthenia|Myasthenia gravis||pyridostigmine,neostigmine
 [skin]
-antihistamines|Histamine and H1 antagonists|antihistamines|cetirizine,loratadine,chlorpheniramine=chlorphenamine,promethazine
-antifungals|Antifungals|azoles|amphotericin B,fluconazole,clotrimazole,terbinafine
+antihistamines|Histamine and H1 antagonists|antihistamines|cetirizine,loratadine,chlorpheniramine=chlorphenamine,promethazine,pheniramine,dimenhydrinate
+antifungals|Antifungals|azoles|amphotericin B,fluconazole,clotrimazole,terbinafine,griseofulvin
 leprosy|Leprosy multidrug therapy|MDT|dapsone,rifampicin=rifampin,clofazimine
 scabies|Scabies and pediculosis|lice|permethrin,ivermectin
 psoriasis|Psoriasis and topical corticosteroids||hydrocortisone,betamethasone
@@ -56,32 +56,32 @@ vitiligo|Vitiligo||methoxsalen
 cholinergic|Autonomic transmission and cholinomimetics|ANS,parasympathomimetics,acetylcholine|pilocarpine,neostigmine
 poisoning|Organophosphate and carbamate toxicity|organophosphorus,cholinesterase,OP poisoning|atropine,pralidoxime
 adrenergic|Sympathomimetics|adrenergic agonists|adrenaline=epinephrine,noradrenaline=norepinephrine,salbutamol=albuterol
-antagonists|Alpha and beta antagonists|antiadrenergic,beta blockers|propranolol,prazosin,timolol
+antagonists|Alpha and beta antagonists|antiadrenergic,beta blockers|propranolol,prazosin,timolol,terazosin
 atenolol|Atenolol||atenolol
 nicotine|Nicotine and smoking||nicotine
-ocular|Eye drugs and glaucoma|miotics,mydriatics,trachoma,conjunctivitis|pilocarpine,atropine,adrenaline,timolol
-ent|Ear, nose and throat|ENT,vertigo,rhinitis,pharyngitis,tonsillitis,otitis|xylometazoline
+ocular|Eye drugs and glaucoma|miotics,mydriatics,trachoma,conjunctivitis|pilocarpine,atropine,adrenaline,timolol,latanoprost
+ent|Ear, nose and throat|ENT,vertigo,rhinitis,pharyngitis,tonsillitis,otitis|xylometazoline,cinnarizine,flunarizine
 antimuscarinics|Parasympathetic antagonists|anticholinergics,antimuscarinics|hyoscine=scopolamine,ipratropium
 atropine|Atropine||atropine
 [psychiatry]
-antidepressants|Antidepressants|SSRI,TCA,tricyclics|fluoxetine,imipramine,amitriptyline,sertraline
+antidepressants|Antidepressants|SSRI,TCA,tricyclics|fluoxetine,imipramine,amitriptyline,sertraline,escitalopram,bupropion
 bipolar|Bipolar illness|mania,mood stabilisers|lithium,valproate
-antipsychotics|Antipsychotics|neuroleptics,phenothiazines|chlorpromazine,haloperidol,clozapine,risperidone
-anxiety|Anxiolytics|anxiety|buspirone,diazepam
+antipsychotics|Antipsychotics|neuroleptics,phenothiazines|chlorpromazine,haloperidol,clozapine,risperidone,aripiprazole
+anxiety|Anxiolytics|anxiety|buspirone,diazepam,alprazolam
 obesity|Appetite suppression|obesity
 [anaesthesia]
-general|General anaesthesia|induction,anesthesia|ketamine,propofol,thiopental=thiopentone,halothane
+general|General anaesthesia|induction,anesthesia|ketamine,propofol,thiopental=thiopentone,halothane,isoflurane
 local|Local anaesthesia||lidocaine=lignocaine,bupivacaine,adrenaline
 premedication|Pre-anaesthetic medication|premedication|atropine,midazolam
 hypnotics|Sedation and sleep|insomnia,Z-drugs,benzodiazepines,barbiturates|zolpidem,diazepam,phenobarbital=phenobarbitone
-opioids|Opioid analgesia and replacement|opioids|morphine,pethidine=meperidine,pentazocine,buprenorphine,dextropropoxyphene,methadone,naloxone
+opioids|Opioid analgesia and replacement|opioids|morphine,pethidine=meperidine,pentazocine,buprenorphine,dextropropoxyphene,methadone,naloxone,codeine
 nonopioids|Non-opioid pain relief|antipyretics|paracetamol=acetaminophen,aspirin
 alcohol|Alcohol and detoxification|ethanol|disulfiram
 [parkinson]
 dopamine|Parkinsonism and dopamine replacement|Parkinson disease|levodopa=L-dopa,carbidopa
 adjuncts|Adjuncts and alternative targets|COMT|entacapone,selegiline,bromocriptine
 [seizures]
-antiepileptics|Seizure types and drug selection|anticonvulsants,antiepileptics,epilepsy|phenytoin=diphenylhydantoin,carbamazepine,lamotrigine,levetiracetam
+antiepileptics|Seizure types and drug selection|anticonvulsants,antiepileptics,epilepsy|phenytoin=diphenylhydantoin,carbamazepine,lamotrigine,levetiracetam,gabapentin
 valproate|Valproate||valproate=valproic acid=sodium valproate
-status|Status epilepticus||lorazepam,diazepam,phenytoin
+status|Status epilepticus||lorazepam,diazepam,phenytoin,fosphenytoin
 analeptics|Analeptics||doxapram

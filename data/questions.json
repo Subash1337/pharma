@@ -10093,6 +10093,551 @@
     "review": "clinical-review"
   },
   {
+    "id": "practice-dental-culture",
+    "chapter": "antibiotics",
+    "kind": "case",
+    "topics": [
+      "gram-positive",
+      "penicillins",
+      "anaerobes",
+      "stewardship"
+    ],
+    "origin": "original",
+    "prompt": "A patient with a drained dental abscess is febrile. A preliminary smear suggests mixed flora including Gram-positive cocci. The referral mentions a childhood penicillin reaction.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q209"
+      },
+      {
+        "source": "master",
+        "record": "positive"
+      },
+      {
+        "source": "master",
+        "record": "spectrum"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What additional history would affect your assessment of a beta-lactam option?",
+        "marks": null
+      },
+      {
+        "prompt": "How would possible anaerobic involvement and subsequent culture results affect the decision?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-antacid",
+    "chapter": "antibiotics",
+    "kind": "case",
+    "topics": [
+      "tetracyclines",
+      "interactions",
+      "disposition"
+    ],
+    "origin": "original",
+    "prompt": "A traveller taking doxycycline with a mineral supplement reports persistent symptoms despite taking every dose.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q014"
+      },
+      {
+        "source": "master",
+        "record": "disposition"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you distinguish inadequate exposure from failure of the antimicrobial itself?",
+        "marks": null
+      },
+      {
+        "prompt": "What administration details would you verify before reassessment?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-formulary",
+    "chapter": "chemotherapy",
+    "kind": "case",
+    "topics": [
+      "essential",
+      "selection",
+      "sources",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "A clinic can stock one of two insulin preparations. The supplier promotes a new formulation while several patients cannot reliably refrigerate their medicines.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q079"
+      },
+      {
+        "source": "master",
+        "record": "rational"
+      },
+      {
+        "source": "master",
+        "record": "basics"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you evaluate source, formulation and storage against patient needs?",
+        "marks": null
+      },
+      {
+        "prompt": "Which evidence and costs belong in a formulary comparison?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-transplant",
+    "chapter": "chemotherapy",
+    "kind": "case",
+    "topics": [
+      "immunosuppression",
+      "antifungals",
+      "interactions",
+      "monitoring"
+    ],
+    "origin": "original",
+    "prompt": "A transplant recipient maintained on ciclosporin has a new oral azole prescription. A later laboratory report shows worsening kidney function.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q271"
+      },
+      {
+        "source": "master",
+        "record": "Q290"
+      },
+      {
+        "source": "master",
+        "record": "harm"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What mechanisms could connect the new exposure and the laboratory change?",
+        "marks": null
+      },
+      {
+        "prompt": "What additional information would help test that explanation?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-gout",
+    "chapter": "arthritis",
+    "kind": "case",
+    "topics": [
+      "gout",
+      "nsaids",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "A patient with an acutely painful swollen great toe has reduced renal function and a previous ulcer bleed. An old prescription for joint pain is still at home.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q078"
+      },
+      {
+        "source": "master",
+        "record": "Q352"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which diagnoses and risk factors must be assessed first?",
+        "marks": null
+      },
+      {
+        "prompt": "Compare the limitations of potential flare treatments in this setting.",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-recovery",
+    "chapter": "blockers",
+    "kind": "case",
+    "topics": [
+      "pancuronium",
+      "reversal",
+      "atropine"
+    ],
+    "origin": "original",
+    "prompt": "Following surgery with pancuronium, a patient has shallow breathing and a weak hand grip despite appearing awake.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q395"
+      },
+      {
+        "source": "master",
+        "record": "Q047"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess the contribution of residual blockade?",
+        "marks": null
+      },
+      {
+        "prompt": "Which pharmacological effects need consideration during reversal and how would you assess recovery?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-facial-cream",
+    "chapter": "skin",
+    "kind": "case",
+    "topics": [
+      "acne",
+      "psoriasis",
+      "vitiligo",
+      "reactions"
+    ],
+    "origin": "original",
+    "prompt": "A patient has been using a relative’s psoriasis cream on patches of facial depigmentation believed to be vitiligo. Acne-like lesions have appeared.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "dermatology"
+      },
+      {
+        "source": "master",
+        "record": "Q353"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which product, site and duration details would you establish?",
+        "marks": null
+      },
+      {
+        "prompt": "How would the diagnosis and possible drug-induced changes influence a review of treatment?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-exercise",
+    "chapter": "autonomic",
+    "kind": "case",
+    "topics": [
+      "atenolol",
+      "antagonists",
+      "reactions"
+    ],
+    "origin": "original",
+    "prompt": "A runner reports dizziness and limited exercise tolerance soon after starting atenolol. The resting pulse has fallen since the previous visit.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q017"
+      },
+      {
+        "source": "master",
+        "record": "sympathetic"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How could receptor blockade explain the change during exercise?",
+        "marks": null
+      },
+      {
+        "prompt": "Which associated symptoms and concurrent medicines would alter the urgency of assessment?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-activation",
+    "chapter": "psychiatry",
+    "kind": "case",
+    "topics": [
+      "bipolar",
+      "antidepressants"
+    ],
+    "origin": "original",
+    "prompt": "A patient treated for low mood now sleeps two hours a night without fatigue and has begun making unusually costly purchases. A relative recalls a similar episode years earlier.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "mood"
+      },
+      {
+        "source": "master",
+        "record": "Q015"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would the earlier episode change your assessment of the current symptoms?",
+        "marks": null
+      },
+      {
+        "prompt": "What medication history and immediate safety issues need review?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-procedure",
+    "chapter": "anaesthesia",
+    "kind": "case",
+    "topics": [
+      "premedication",
+      "general",
+      "anxiety"
+    ],
+    "origin": "original",
+    "prompt": "An anxious adult awaiting elective surgery reports loud snoring, witnessed pauses in breathing and prior prolonged drowsiness after a sedative.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "anaesthetics"
+      },
+      {
+        "source": "master",
+        "record": "anxiety"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess the risks and objectives of premedication?",
+        "marks": null
+      },
+      {
+        "prompt": "What would you communicate to the anaesthesia team about postoperative monitoring?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-convulsions",
+    "chapter": "seizures",
+    "kind": "case",
+    "topics": [
+      "status",
+      "antiepileptics",
+      "routes"
+    ],
+    "origin": "original",
+    "prompt": "A patient has repeated convulsions without regaining consciousness. An ambulance crew reports difficulty obtaining venous access.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "epilepsy"
+      },
+      {
+        "source": "master",
+        "record": "basics"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What time and treatment details would you request during handover?",
+        "marks": null
+      },
+      {
+        "prompt": "How would route, onset and respiratory monitoring influence the immediate drug strategy?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-combination-label",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "topics": [
+      "sulfonamides",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A patient brings a prescription for co-trimoxazole and a second list that includes trimethoprim alone.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "sulfa"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Reconcile the ingredients with the patient and identify potential duplication.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain the safety questions you would refer to the prescriber before dispensing.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-pulse",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "topics": [
+      "atenolol",
+      "antagonists",
+      "adrenergic",
+      "monitoring"
+    ],
+    "origin": "original",
+    "prompt": "The clinic is reviewing a patient taking atenolol who now reports frequent salbutamol use.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "sympathetic"
+      },
+      {
+        "source": "master",
+        "record": "Q017"
+      },
+      {
+        "source": "master",
+        "record": "lab"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Prepare a record of pulse, blood pressure, respiratory symptoms and medication timing.",
+        "marks": null
+      },
+      {
+        "prompt": "Identify potential opposing drug actions and explain what you would report at review.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-cold-remedy",
+    "chapter": "anaesthesia",
+    "kind": "ospe",
+    "topics": [
+      "nonopioids",
+      "toxicity",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A patient is taking paracetamol tablets for fever and a cold remedy labelled acetaminophen. Neither packet is available.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "pain"
+      },
+      {
+        "source": "master",
+        "record": "harm"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Take a structured dose and timing history including all formulations.",
+        "marks": null
+      },
+      {
+        "prompt": "Describe how you would assess possible excessive exposure and explain the next steps to the patient.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-valproate-review",
+    "chapter": "seizures",
+    "kind": "ospe",
+    "topics": [
+      "valproate",
+      "prescribing",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A person taking valproate for seizures requests a repeat prescription while planning a pregnancy.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "epilepsy"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      },
+      {
+        "source": "master",
+        "record": "Q374"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Conduct a confidential medication and seizure review.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain what needs specialist assessment, including the risks of changing treatment without supervision.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
     "id": "followup-sources",
     "chapter": "kinetics",
     "topics": [

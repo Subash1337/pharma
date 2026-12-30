@@ -50,6 +50,14 @@ def vocabulary():
     return chapters, topics, drugs
 
 
+def alias_index(topics, drugs):
+    for kind, records in [("topic", topics), ("drug", drugs)]:
+        for key, row in records.items():
+            for label in row["aliases"]:
+                slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+                yield dict(id=f"{kind}-{key}-{slug}", title=label, kind=kind, target=key)
+
+
 def numeric(value):
     return [float(n) for n in value.split("+")]
 
@@ -151,6 +159,7 @@ def read_master(links):
     sets.append(dict(id="last-day", kind="recall", questionIds=recall))
     syllabus = dict(systems=[dict(id=k, title=v) for k, v in SYSTEMS.items()],
                     chapters=list(chapters.values()), topics=list(topics.values()),
-                    drugs=list(drugs.values()), objectives=objectives)
+                    drugs=list(drugs.values()), objectives=objectives,
+                    aliases=list(alias_index(topics, drugs)))
     return syllabus, questions, dict(occurrences=exams, collections=sets,
                                      sharedMarks=[dict(id="45-neuro-4", marks=5, members=["Q374", "Q375"])])

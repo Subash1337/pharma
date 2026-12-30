@@ -2159,7 +2159,18 @@
         "practice-slimming",
         "practice-garden",
         "practice-sleep-shifts",
-        "practice-family-screen"
+        "practice-family-screen",
+        "practice-dental-culture",
+        "practice-antacid",
+        "practice-formulary",
+        "practice-transplant",
+        "practice-gout",
+        "practice-recovery",
+        "practice-facial-cream",
+        "practice-exercise",
+        "practice-activation",
+        "practice-procedure",
+        "practice-convulsions"
       ]
     },
     {
@@ -2217,7 +2228,11 @@
         "practice-falls",
         "practice-psychosis",
         "practice-advert",
-        "practice-respiration"
+        "practice-respiration",
+        "practice-combination-label",
+        "practice-pulse",
+        "practice-cold-remedy",
+        "practice-valproate-review"
       ]
     }
   ],

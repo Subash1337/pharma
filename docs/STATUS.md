@@ -23,3 +23,7 @@ Checkpoint 4. Explicit history assignments in curated/history.txt and supplement
 in curated/practice.json and viva.tsv. All 73 topics now have theory, practical and viva links.
 The headless Phase 2 catalog is documented in CATALOG.md. Six checks passed with
 `node --test tests/catalog.test.mjs`. Next: independent data checks and coverage report.
+
+Checkpoint 5. The 12 independent inventory tests pass with `python3 -m unittest discover -s tests`.
+All 112 chapter-year cells match. All 73 topics have an exhibit-free station. Next: run the
+complete validation against two builds and record the report. External research still blocked.

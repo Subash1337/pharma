@@ -165,7 +165,9 @@
       "drugs": [
         "gentamicin",
         "ciprofloxacin",
-        "amikacin"
+        "amikacin",
+        "moxifloxacin",
+        "norfloxacin"
       ],
       "aliases": [
         "aminoglycosides"
@@ -179,7 +181,12 @@
         "penicillin",
         "amoxicillin",
         "ampicillin",
-        "cloxacillin"
+        "cloxacillin",
+        "co-amoxiclav",
+        "clavulanate",
+        "piperacillin",
+        "sulbactam",
+        "tazobactam"
       ],
       "aliases": [
         "beta-lactams"
@@ -233,8 +240,7 @@
       "title": "Personal drug selection",
       "drugs": [],
       "aliases": [
-        "P-drug",
-        "P drug"
+        "P-drug"
       ]
     },
     {
@@ -257,7 +263,9 @@
       "drugs": [
         "primaquine",
         "chloroquine",
-        "artesunate"
+        "artesunate",
+        "artemether",
+        "lumefantrine"
       ],
       "aliases": [
         "falciparum"
@@ -282,7 +290,8 @@
       "drugs": [
         "methotrexate",
         "leucovorin",
-        "cyclophosphamide"
+        "cyclophosphamide",
+        "tamoxifen"
       ],
       "aliases": [
         "antimetabolites"
@@ -313,7 +322,11 @@
       "id": "toxicity",
       "chapter": "safety",
       "title": "Toxicity and overdose",
-      "drugs": [],
+      "drugs": [
+        "acetylcysteine",
+        "fomepizole",
+        "activated-charcoal"
+      ],
       "aliases": [
         "iatrogenic disease"
       ]
@@ -558,7 +571,9 @@
         "cetirizine",
         "loratadine",
         "chlorpheniramine",
-        "promethazine"
+        "promethazine",
+        "pheniramine",
+        "dimenhydrinate"
       ],
       "aliases": [
         "antihistamines"
@@ -572,7 +587,8 @@
         "amphotericin-b",
         "fluconazole",
         "clotrimazole",
-        "terbinafine"
+        "terbinafine",
+        "griseofulvin"
       ],
       "aliases": [
         "azoles"
@@ -680,7 +696,8 @@
       "drugs": [
         "propranolol",
         "prazosin",
-        "timolol"
+        "timolol",
+        "terazosin"
       ],
       "aliases": [
         "antiadrenergic",
@@ -713,7 +730,8 @@
         "pilocarpine",
         "atropine",
         "adrenaline",
-        "timolol"
+        "timolol",
+        "latanoprost"
       ],
       "aliases": [
         "miotics",
@@ -727,7 +745,9 @@
       "chapter": "autonomic",
       "title": "Ear, nose and throat",
       "drugs": [
-        "xylometazoline"
+        "xylometazoline",
+        "cinnarizine",
+        "flunarizine"
       ],
       "aliases": [
         "ENT",
@@ -768,7 +788,9 @@
         "fluoxetine",
         "imipramine",
         "amitriptyline",
-        "sertraline"
+        "sertraline",
+        "escitalopram",
+        "bupropion"
       ],
       "aliases": [
         "SSRI",
@@ -797,7 +819,8 @@
         "chlorpromazine",
         "haloperidol",
         "clozapine",
-        "risperidone"
+        "risperidone",
+        "aripiprazole"
       ],
       "aliases": [
         "neuroleptics",
@@ -810,7 +833,8 @@
       "title": "Anxiolytics",
       "drugs": [
         "buspirone",
-        "diazepam"
+        "diazepam",
+        "alprazolam"
       ],
       "aliases": [
         "anxiety"
@@ -833,7 +857,8 @@
         "ketamine",
         "propofol",
         "thiopental",
-        "halothane"
+        "halothane",
+        "isoflurane"
       ],
       "aliases": [
         "induction",
@@ -890,7 +915,8 @@
         "buprenorphine",
         "dextropropoxyphene",
         "methadone",
-        "naloxone"
+        "naloxone",
+        "codeine"
       ],
       "aliases": [
         "opioids"
@@ -952,7 +978,8 @@
         "phenytoin",
         "carbamazepine",
         "lamotrigine",
-        "levetiracetam"
+        "levetiracetam",
+        "gabapentin"
       ],
       "aliases": [
         "anticonvulsants",
@@ -976,7 +1003,8 @@
       "drugs": [
         "lorazepam",
         "diazepam",
-        "phenytoin"
+        "phenytoin",
+        "fosphenytoin"
       ],
       "aliases": []
     },
@@ -1039,6 +1067,16 @@
       "aliases": []
     },
     {
+      "id": "moxifloxacin",
+      "title": "moxifloxacin",
+      "aliases": []
+    },
+    {
+      "id": "norfloxacin",
+      "title": "norfloxacin",
+      "aliases": []
+    },
+    {
       "id": "penicillin",
       "title": "penicillin",
       "aliases": []
@@ -1058,6 +1096,33 @@
     {
       "id": "cloxacillin",
       "title": "cloxacillin",
+      "aliases": []
+    },
+    {
+      "id": "co-amoxiclav",
+      "title": "co-amoxiclav",
+      "aliases": [
+        "amoxicillin clavulanate"
+      ]
+    },
+    {
+      "id": "clavulanate",
+      "title": "clavulanate",
+      "aliases": []
+    },
+    {
+      "id": "piperacillin",
+      "title": "piperacillin",
+      "aliases": []
+    },
+    {
+      "id": "sulbactam",
+      "title": "sulbactam",
+      "aliases": []
+    },
+    {
+      "id": "tazobactam",
+      "title": "tazobactam",
       "aliases": []
     },
     {
@@ -1118,6 +1183,16 @@
       "aliases": []
     },
     {
+      "id": "artemether",
+      "title": "artemether",
+      "aliases": []
+    },
+    {
+      "id": "lumefantrine",
+      "title": "lumefantrine",
+      "aliases": []
+    },
+    {
       "id": "diethylcarbamazine",
       "title": "diethylcarbamazine",
       "aliases": []
@@ -1147,11 +1222,33 @@
       "aliases": []
     },
     {
+      "id": "tamoxifen",
+      "title": "tamoxifen",
+      "aliases": []
+    },
+    {
       "id": "ciclosporin",
       "title": "ciclosporin",
       "aliases": [
         "cyclosporine"
       ]
+    },
+    {
+      "id": "acetylcysteine",
+      "title": "acetylcysteine",
+      "aliases": [
+        "N-acetylcysteine"
+      ]
+    },
+    {
+      "id": "fomepizole",
+      "title": "fomepizole",
+      "aliases": []
+    },
+    {
+      "id": "activated-charcoal",
+      "title": "activated charcoal",
+      "aliases": []
     },
     {
       "id": "insulin",
@@ -1311,6 +1408,16 @@
       "aliases": []
     },
     {
+      "id": "pheniramine",
+      "title": "pheniramine",
+      "aliases": []
+    },
+    {
+      "id": "dimenhydrinate",
+      "title": "dimenhydrinate",
+      "aliases": []
+    },
+    {
       "id": "fluconazole",
       "title": "fluconazole",
       "aliases": []
@@ -1323,6 +1430,11 @@
     {
       "id": "terbinafine",
       "title": "terbinafine",
+      "aliases": []
+    },
+    {
+      "id": "griseofulvin",
+      "title": "griseofulvin",
       "aliases": []
     },
     {
@@ -1424,6 +1536,11 @@
       "aliases": []
     },
     {
+      "id": "terazosin",
+      "title": "terazosin",
+      "aliases": []
+    },
+    {
       "id": "atenolol",
       "title": "atenolol",
       "aliases": []
@@ -1434,8 +1551,23 @@
       "aliases": []
     },
     {
+      "id": "latanoprost",
+      "title": "latanoprost",
+      "aliases": []
+    },
+    {
       "id": "xylometazoline",
       "title": "xylometazoline",
+      "aliases": []
+    },
+    {
+      "id": "cinnarizine",
+      "title": "cinnarizine",
+      "aliases": []
+    },
+    {
+      "id": "flunarizine",
+      "title": "flunarizine",
       "aliases": []
     },
     {
@@ -1468,6 +1600,16 @@
     {
       "id": "sertraline",
       "title": "sertraline",
+      "aliases": []
+    },
+    {
+      "id": "escitalopram",
+      "title": "escitalopram",
+      "aliases": []
+    },
+    {
+      "id": "bupropion",
+      "title": "bupropion",
       "aliases": []
     },
     {
@@ -1504,6 +1646,11 @@
       "aliases": []
     },
     {
+      "id": "aripiprazole",
+      "title": "aripiprazole",
+      "aliases": []
+    },
+    {
       "id": "buspirone",
       "title": "buspirone",
       "aliases": []
@@ -1511,6 +1658,11 @@
     {
       "id": "diazepam",
       "title": "diazepam",
+      "aliases": []
+    },
+    {
+      "id": "alprazolam",
+      "title": "alprazolam",
       "aliases": []
     },
     {
@@ -1533,6 +1685,11 @@
     {
       "id": "halothane",
       "title": "halothane",
+      "aliases": []
+    },
+    {
+      "id": "isoflurane",
+      "title": "isoflurane",
       "aliases": []
     },
     {
@@ -1595,6 +1752,11 @@
       "aliases": []
     },
     {
+      "id": "codeine",
+      "title": "codeine",
+      "aliases": []
+    },
+    {
       "id": "paracetamol",
       "title": "paracetamol",
       "aliases": [
@@ -1649,8 +1811,18 @@
       "aliases": []
     },
     {
+      "id": "gabapentin",
+      "title": "gabapentin",
+      "aliases": []
+    },
+    {
       "id": "lorazepam",
       "title": "lorazepam",
+      "aliases": []
+    },
+    {
+      "id": "fosphenytoin",
+      "title": "fosphenytoin",
       "aliases": []
     },
     {
@@ -2467,6 +2639,806 @@
       "history": [
         "Q208"
       ]
+    }
+  ],
+  "aliases": [
+    {
+      "id": "topic-antimicrobials-antibiotics",
+      "title": "antibiotics",
+      "kind": "topic",
+      "target": "antimicrobials"
+    },
+    {
+      "id": "topic-antimicrobials-antimicrobials",
+      "title": "antimicrobials",
+      "kind": "topic",
+      "target": "antimicrobials"
+    },
+    {
+      "id": "topic-stewardship-resistance",
+      "title": "resistance",
+      "kind": "topic",
+      "target": "stewardship"
+    },
+    {
+      "id": "topic-stewardship-antibiotic-stewardship",
+      "title": "antibiotic stewardship",
+      "kind": "topic",
+      "target": "stewardship"
+    },
+    {
+      "id": "topic-sulfonamides-sulphonamides",
+      "title": "sulphonamides",
+      "kind": "topic",
+      "target": "sulfonamides"
+    },
+    {
+      "id": "topic-gram-negative-aminoglycosides",
+      "title": "aminoglycosides",
+      "kind": "topic",
+      "target": "gram-negative"
+    },
+    {
+      "id": "topic-penicillins-beta-lactams",
+      "title": "beta-lactams",
+      "kind": "topic",
+      "target": "penicillins"
+    },
+    {
+      "id": "topic-tetracyclines-tetracyclines",
+      "title": "tetracyclines",
+      "kind": "topic",
+      "target": "tetracyclines"
+    },
+    {
+      "id": "topic-essential-eml",
+      "title": "EML",
+      "kind": "topic",
+      "target": "essential"
+    },
+    {
+      "id": "topic-essential-rational-therapy",
+      "title": "rational therapy",
+      "kind": "topic",
+      "target": "essential"
+    },
+    {
+      "id": "topic-selection-p-drug",
+      "title": "P-drug",
+      "kind": "topic",
+      "target": "selection"
+    },
+    {
+      "id": "topic-antivirals-aids",
+      "title": "AIDS",
+      "kind": "topic",
+      "target": "antivirals"
+    },
+    {
+      "id": "topic-antivirals-antiretroviral",
+      "title": "antiretroviral",
+      "kind": "topic",
+      "target": "antivirals"
+    },
+    {
+      "id": "topic-malaria-falciparum",
+      "title": "falciparum",
+      "kind": "topic",
+      "target": "malaria"
+    },
+    {
+      "id": "topic-parasites-leishmaniasis",
+      "title": "leishmaniasis",
+      "kind": "topic",
+      "target": "parasites"
+    },
+    {
+      "id": "topic-cancer-antimetabolites",
+      "title": "antimetabolites",
+      "kind": "topic",
+      "target": "cancer"
+    },
+    {
+      "id": "topic-reactions-adr",
+      "title": "ADR",
+      "kind": "topic",
+      "target": "reactions"
+    },
+    {
+      "id": "topic-reactions-anaphylaxis",
+      "title": "anaphylaxis",
+      "kind": "topic",
+      "target": "reactions"
+    },
+    {
+      "id": "topic-reactions-allergy",
+      "title": "allergy",
+      "kind": "topic",
+      "target": "reactions"
+    },
+    {
+      "id": "topic-reactions-idiosyncrasy",
+      "title": "idiosyncrasy",
+      "kind": "topic",
+      "target": "reactions"
+    },
+    {
+      "id": "topic-toxicity-iatrogenic-disease",
+      "title": "iatrogenic disease",
+      "kind": "topic",
+      "target": "toxicity"
+    },
+    {
+      "id": "topic-prescribing-prescription",
+      "title": "prescription",
+      "kind": "topic",
+      "target": "prescribing"
+    },
+    {
+      "id": "topic-prescribing-pregnancy",
+      "title": "pregnancy",
+      "kind": "topic",
+      "target": "prescribing"
+    },
+    {
+      "id": "topic-counselling-counseling",
+      "title": "counseling",
+      "kind": "topic",
+      "target": "counselling"
+    },
+    {
+      "id": "topic-counselling-precautions",
+      "title": "precautions",
+      "kind": "topic",
+      "target": "counselling"
+    },
+    {
+      "id": "topic-dependence-addiction",
+      "title": "addiction",
+      "kind": "topic",
+      "target": "dependence"
+    },
+    {
+      "id": "topic-dependence-substance-misuse",
+      "title": "substance misuse",
+      "kind": "topic",
+      "target": "dependence"
+    },
+    {
+      "id": "topic-routes-oral",
+      "title": "oral",
+      "kind": "topic",
+      "target": "routes"
+    },
+    {
+      "id": "topic-routes-parenteral",
+      "title": "parenteral",
+      "kind": "topic",
+      "target": "routes"
+    },
+    {
+      "id": "topic-routes-intravenous",
+      "title": "intravenous",
+      "kind": "topic",
+      "target": "routes"
+    },
+    {
+      "id": "topic-disposition-adme",
+      "title": "ADME",
+      "kind": "topic",
+      "target": "disposition"
+    },
+    {
+      "id": "topic-disposition-pharmacokinetics",
+      "title": "pharmacokinetics",
+      "kind": "topic",
+      "target": "disposition"
+    },
+    {
+      "id": "topic-disposition-bioavailability",
+      "title": "bioavailability",
+      "kind": "topic",
+      "target": "disposition"
+    },
+    {
+      "id": "topic-disposition-clearance",
+      "title": "clearance",
+      "kind": "topic",
+      "target": "disposition"
+    },
+    {
+      "id": "topic-disposition-half-life",
+      "title": "half-life",
+      "kind": "topic",
+      "target": "disposition"
+    },
+    {
+      "id": "topic-disposition-first-order",
+      "title": "first-order",
+      "kind": "topic",
+      "target": "disposition"
+    },
+    {
+      "id": "topic-disposition-zero-order",
+      "title": "zero-order",
+      "kind": "topic",
+      "target": "disposition"
+    },
+    {
+      "id": "topic-monitoring-tdm",
+      "title": "TDM",
+      "kind": "topic",
+      "target": "monitoring"
+    },
+    {
+      "id": "topic-monitoring-drug-concentrations",
+      "title": "drug concentrations",
+      "kind": "topic",
+      "target": "monitoring"
+    },
+    {
+      "id": "topic-metabolism-induction",
+      "title": "induction",
+      "kind": "topic",
+      "target": "metabolism"
+    },
+    {
+      "id": "topic-metabolism-inhibition",
+      "title": "inhibition",
+      "kind": "topic",
+      "target": "metabolism"
+    },
+    {
+      "id": "topic-metabolism-cyp450",
+      "title": "CYP450",
+      "kind": "topic",
+      "target": "metabolism"
+    },
+    {
+      "id": "topic-metabolism-drug-metabolism",
+      "title": "drug metabolism",
+      "kind": "topic",
+      "target": "metabolism"
+    },
+    {
+      "id": "topic-genetics-pharmacogenetics",
+      "title": "pharmacogenetics",
+      "kind": "topic",
+      "target": "genetics"
+    },
+    {
+      "id": "topic-genetics-g6pd",
+      "title": "G6PD",
+      "kind": "topic",
+      "target": "genetics"
+    },
+    {
+      "id": "topic-receptors-pharmacodynamics",
+      "title": "pharmacodynamics",
+      "kind": "topic",
+      "target": "receptors"
+    },
+    {
+      "id": "topic-receptors-receptors",
+      "title": "receptors",
+      "kind": "topic",
+      "target": "receptors"
+    },
+    {
+      "id": "topic-receptors-antagonism",
+      "title": "antagonism",
+      "kind": "topic",
+      "target": "receptors"
+    },
+    {
+      "id": "topic-response-potency",
+      "title": "potency",
+      "kind": "topic",
+      "target": "response"
+    },
+    {
+      "id": "topic-response-efficacy",
+      "title": "efficacy",
+      "kind": "topic",
+      "target": "response"
+    },
+    {
+      "id": "topic-response-therapeutic-index",
+      "title": "therapeutic index",
+      "kind": "topic",
+      "target": "response"
+    },
+    {
+      "id": "topic-nsaids-nsaids",
+      "title": "NSAIDs",
+      "kind": "topic",
+      "target": "nsaids"
+    },
+    {
+      "id": "topic-nsaids-soft-tissue-swelling",
+      "title": "soft-tissue swelling",
+      "kind": "topic",
+      "target": "nsaids"
+    },
+    {
+      "id": "topic-dmards-dmards",
+      "title": "DMARDs",
+      "kind": "topic",
+      "target": "dmards"
+    },
+    {
+      "id": "topic-dmards-biologics",
+      "title": "biologics",
+      "kind": "topic",
+      "target": "dmards"
+    },
+    {
+      "id": "topic-blockade-muscle-relaxants",
+      "title": "muscle relaxants",
+      "kind": "topic",
+      "target": "blockade"
+    },
+    {
+      "id": "topic-succinylcholine-depolarizing",
+      "title": "depolarizing",
+      "kind": "topic",
+      "target": "succinylcholine"
+    },
+    {
+      "id": "topic-pancuronium-non-depolarising",
+      "title": "non-depolarising",
+      "kind": "topic",
+      "target": "pancuronium"
+    },
+    {
+      "id": "topic-antihistamines-antihistamines",
+      "title": "antihistamines",
+      "kind": "topic",
+      "target": "antihistamines"
+    },
+    {
+      "id": "topic-antifungals-azoles",
+      "title": "azoles",
+      "kind": "topic",
+      "target": "antifungals"
+    },
+    {
+      "id": "topic-leprosy-mdt",
+      "title": "MDT",
+      "kind": "topic",
+      "target": "leprosy"
+    },
+    {
+      "id": "topic-scabies-lice",
+      "title": "lice",
+      "kind": "topic",
+      "target": "scabies"
+    },
+    {
+      "id": "topic-cholinergic-ans",
+      "title": "ANS",
+      "kind": "topic",
+      "target": "cholinergic"
+    },
+    {
+      "id": "topic-cholinergic-parasympathomimetics",
+      "title": "parasympathomimetics",
+      "kind": "topic",
+      "target": "cholinergic"
+    },
+    {
+      "id": "topic-cholinergic-acetylcholine",
+      "title": "acetylcholine",
+      "kind": "topic",
+      "target": "cholinergic"
+    },
+    {
+      "id": "topic-poisoning-organophosphorus",
+      "title": "organophosphorus",
+      "kind": "topic",
+      "target": "poisoning"
+    },
+    {
+      "id": "topic-poisoning-cholinesterase",
+      "title": "cholinesterase",
+      "kind": "topic",
+      "target": "poisoning"
+    },
+    {
+      "id": "topic-poisoning-op-poisoning",
+      "title": "OP poisoning",
+      "kind": "topic",
+      "target": "poisoning"
+    },
+    {
+      "id": "topic-adrenergic-adrenergic-agonists",
+      "title": "adrenergic agonists",
+      "kind": "topic",
+      "target": "adrenergic"
+    },
+    {
+      "id": "topic-antagonists-antiadrenergic",
+      "title": "antiadrenergic",
+      "kind": "topic",
+      "target": "antagonists"
+    },
+    {
+      "id": "topic-antagonists-beta-blockers",
+      "title": "beta blockers",
+      "kind": "topic",
+      "target": "antagonists"
+    },
+    {
+      "id": "topic-ocular-miotics",
+      "title": "miotics",
+      "kind": "topic",
+      "target": "ocular"
+    },
+    {
+      "id": "topic-ocular-mydriatics",
+      "title": "mydriatics",
+      "kind": "topic",
+      "target": "ocular"
+    },
+    {
+      "id": "topic-ocular-trachoma",
+      "title": "trachoma",
+      "kind": "topic",
+      "target": "ocular"
+    },
+    {
+      "id": "topic-ocular-conjunctivitis",
+      "title": "conjunctivitis",
+      "kind": "topic",
+      "target": "ocular"
+    },
+    {
+      "id": "topic-ent-ent",
+      "title": "ENT",
+      "kind": "topic",
+      "target": "ent"
+    },
+    {
+      "id": "topic-ent-vertigo",
+      "title": "vertigo",
+      "kind": "topic",
+      "target": "ent"
+    },
+    {
+      "id": "topic-ent-rhinitis",
+      "title": "rhinitis",
+      "kind": "topic",
+      "target": "ent"
+    },
+    {
+      "id": "topic-ent-pharyngitis",
+      "title": "pharyngitis",
+      "kind": "topic",
+      "target": "ent"
+    },
+    {
+      "id": "topic-ent-tonsillitis",
+      "title": "tonsillitis",
+      "kind": "topic",
+      "target": "ent"
+    },
+    {
+      "id": "topic-ent-otitis",
+      "title": "otitis",
+      "kind": "topic",
+      "target": "ent"
+    },
+    {
+      "id": "topic-antimuscarinics-anticholinergics",
+      "title": "anticholinergics",
+      "kind": "topic",
+      "target": "antimuscarinics"
+    },
+    {
+      "id": "topic-antimuscarinics-antimuscarinics",
+      "title": "antimuscarinics",
+      "kind": "topic",
+      "target": "antimuscarinics"
+    },
+    {
+      "id": "topic-antidepressants-ssri",
+      "title": "SSRI",
+      "kind": "topic",
+      "target": "antidepressants"
+    },
+    {
+      "id": "topic-antidepressants-tca",
+      "title": "TCA",
+      "kind": "topic",
+      "target": "antidepressants"
+    },
+    {
+      "id": "topic-antidepressants-tricyclics",
+      "title": "tricyclics",
+      "kind": "topic",
+      "target": "antidepressants"
+    },
+    {
+      "id": "topic-bipolar-mania",
+      "title": "mania",
+      "kind": "topic",
+      "target": "bipolar"
+    },
+    {
+      "id": "topic-bipolar-mood-stabilisers",
+      "title": "mood stabilisers",
+      "kind": "topic",
+      "target": "bipolar"
+    },
+    {
+      "id": "topic-antipsychotics-neuroleptics",
+      "title": "neuroleptics",
+      "kind": "topic",
+      "target": "antipsychotics"
+    },
+    {
+      "id": "topic-antipsychotics-phenothiazines",
+      "title": "phenothiazines",
+      "kind": "topic",
+      "target": "antipsychotics"
+    },
+    {
+      "id": "topic-anxiety-anxiety",
+      "title": "anxiety",
+      "kind": "topic",
+      "target": "anxiety"
+    },
+    {
+      "id": "topic-obesity-obesity",
+      "title": "obesity",
+      "kind": "topic",
+      "target": "obesity"
+    },
+    {
+      "id": "topic-general-induction",
+      "title": "induction",
+      "kind": "topic",
+      "target": "general"
+    },
+    {
+      "id": "topic-general-anesthesia",
+      "title": "anesthesia",
+      "kind": "topic",
+      "target": "general"
+    },
+    {
+      "id": "topic-premedication-premedication",
+      "title": "premedication",
+      "kind": "topic",
+      "target": "premedication"
+    },
+    {
+      "id": "topic-hypnotics-insomnia",
+      "title": "insomnia",
+      "kind": "topic",
+      "target": "hypnotics"
+    },
+    {
+      "id": "topic-hypnotics-z-drugs",
+      "title": "Z-drugs",
+      "kind": "topic",
+      "target": "hypnotics"
+    },
+    {
+      "id": "topic-hypnotics-benzodiazepines",
+      "title": "benzodiazepines",
+      "kind": "topic",
+      "target": "hypnotics"
+    },
+    {
+      "id": "topic-hypnotics-barbiturates",
+      "title": "barbiturates",
+      "kind": "topic",
+      "target": "hypnotics"
+    },
+    {
+      "id": "topic-opioids-opioids",
+      "title": "opioids",
+      "kind": "topic",
+      "target": "opioids"
+    },
+    {
+      "id": "topic-nonopioids-antipyretics",
+      "title": "antipyretics",
+      "kind": "topic",
+      "target": "nonopioids"
+    },
+    {
+      "id": "topic-alcohol-ethanol",
+      "title": "ethanol",
+      "kind": "topic",
+      "target": "alcohol"
+    },
+    {
+      "id": "topic-dopamine-parkinson-disease",
+      "title": "Parkinson disease",
+      "kind": "topic",
+      "target": "dopamine"
+    },
+    {
+      "id": "topic-adjuncts-comt",
+      "title": "COMT",
+      "kind": "topic",
+      "target": "adjuncts"
+    },
+    {
+      "id": "topic-antiepileptics-anticonvulsants",
+      "title": "anticonvulsants",
+      "kind": "topic",
+      "target": "antiepileptics"
+    },
+    {
+      "id": "topic-antiepileptics-antiepileptics",
+      "title": "antiepileptics",
+      "kind": "topic",
+      "target": "antiepileptics"
+    },
+    {
+      "id": "topic-antiepileptics-epilepsy",
+      "title": "epilepsy",
+      "kind": "topic",
+      "target": "antiepileptics"
+    },
+    {
+      "id": "drug-co-trimoxazole-cotrimoxazole",
+      "title": "cotrimoxazole",
+      "kind": "drug",
+      "target": "co-trimoxazole"
+    },
+    {
+      "id": "drug-amoxicillin-amoxycillin",
+      "title": "amoxycillin",
+      "kind": "drug",
+      "target": "amoxicillin"
+    },
+    {
+      "id": "drug-co-amoxiclav-amoxicillin-clavulanate",
+      "title": "amoxicillin clavulanate",
+      "kind": "drug",
+      "target": "co-amoxiclav"
+    },
+    {
+      "id": "drug-aciclovir-acyclovir",
+      "title": "acyclovir",
+      "kind": "drug",
+      "target": "aciclovir"
+    },
+    {
+      "id": "drug-methotrexate-mtx",
+      "title": "MTX",
+      "kind": "drug",
+      "target": "methotrexate"
+    },
+    {
+      "id": "drug-leucovorin-folinic-acid",
+      "title": "folinic acid",
+      "kind": "drug",
+      "target": "leucovorin"
+    },
+    {
+      "id": "drug-ciclosporin-cyclosporine",
+      "title": "cyclosporine",
+      "kind": "drug",
+      "target": "ciclosporin"
+    },
+    {
+      "id": "drug-acetylcysteine-n-acetylcysteine",
+      "title": "N-acetylcysteine",
+      "kind": "drug",
+      "target": "acetylcysteine"
+    },
+    {
+      "id": "drug-succinylcholine-suxamethonium",
+      "title": "suxamethonium",
+      "kind": "drug",
+      "target": "succinylcholine"
+    },
+    {
+      "id": "drug-phenytoin-diphenylhydantoin",
+      "title": "diphenylhydantoin",
+      "kind": "drug",
+      "target": "phenytoin"
+    },
+    {
+      "id": "drug-nitroglycerin-gtn",
+      "title": "GTN",
+      "kind": "drug",
+      "target": "nitroglycerin"
+    },
+    {
+      "id": "drug-phenobarbital-phenobarbitone",
+      "title": "phenobarbitone",
+      "kind": "drug",
+      "target": "phenobarbital"
+    },
+    {
+      "id": "drug-aspirin-acetylsalicylic-acid",
+      "title": "acetylsalicylic acid",
+      "kind": "drug",
+      "target": "aspirin"
+    },
+    {
+      "id": "drug-chlorpheniramine-chlorphenamine",
+      "title": "chlorphenamine",
+      "kind": "drug",
+      "target": "chlorpheniramine"
+    },
+    {
+      "id": "drug-rifampicin-rifampin",
+      "title": "rifampin",
+      "kind": "drug",
+      "target": "rifampicin"
+    },
+    {
+      "id": "drug-adrenaline-epinephrine",
+      "title": "epinephrine",
+      "kind": "drug",
+      "target": "adrenaline"
+    },
+    {
+      "id": "drug-noradrenaline-norepinephrine",
+      "title": "norepinephrine",
+      "kind": "drug",
+      "target": "noradrenaline"
+    },
+    {
+      "id": "drug-salbutamol-albuterol",
+      "title": "albuterol",
+      "kind": "drug",
+      "target": "salbutamol"
+    },
+    {
+      "id": "drug-hyoscine-scopolamine",
+      "title": "scopolamine",
+      "kind": "drug",
+      "target": "hyoscine"
+    },
+    {
+      "id": "drug-valproate-sodium-valproate",
+      "title": "sodium valproate",
+      "kind": "drug",
+      "target": "valproate"
+    },
+    {
+      "id": "drug-valproate-valproic-acid",
+      "title": "valproic acid",
+      "kind": "drug",
+      "target": "valproate"
+    },
+    {
+      "id": "drug-thiopental-thiopentone",
+      "title": "thiopentone",
+      "kind": "drug",
+      "target": "thiopental"
+    },
+    {
+      "id": "drug-lidocaine-lignocaine",
+      "title": "lignocaine",
+      "kind": "drug",
+      "target": "lidocaine"
+    },
+    {
+      "id": "drug-pethidine-meperidine",
+      "title": "meperidine",
+      "kind": "drug",
+      "target": "pethidine"
+    },
+    {
+      "id": "drug-paracetamol-acetaminophen",
+      "title": "acetaminophen",
+      "kind": "drug",
+      "target": "paracetamol"
+    },
+    {
+      "id": "drug-levodopa-l-dopa",
+      "title": "L-dopa",
+      "kind": "drug",
+      "target": "levodopa"
     }
   ]
 }
