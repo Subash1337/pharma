@@ -1,0 +1,175 @@
+[
+  {
+    "id": "master",
+    "kind": "master",
+    "title": "IBMS Master Import",
+    "path": "sources/IBMS_Master_Import.md",
+    "method": "Markdown tables and headings",
+    "reviewed": "Subject C through LAST DAY",
+    "sha256": "b29836049ca1cbe3332d63a0879048955714e9f7cc0c1c8de69b127c31ee2166"
+  },
+  {
+    "id": "ospe1",
+    "kind": "ospe",
+    "title": "Pharma .OSPE",
+    "path": "sources/ospe/Pharma .OSPE.pdf",
+    "pages": 23,
+    "reviewLog": "docs/OSPE.md",
+    "sha256": "3cf6cc21f0bf931e744fa6ad9e1387693fb283ee32fc820e4859ef4e09ec45df"
+  },
+  {
+    "id": "ospe2",
+    "kind": "ospe",
+    "title": "Pharma .OSPE_(2)",
+    "path": "sources/ospe/Pharma .OSPE_(2).pdf",
+    "pages": 23,
+    "reviewLog": "docs/OSPE.md",
+    "sha256": "180ccf205e1be6ced36409b14719d00f172158f20a0819eec0f0855918d1a8cd"
+  },
+  {
+    "id": "ospe3",
+    "kind": "ospe",
+    "title": "pharmacology ospe 1st year-1 (1)",
+    "path": "sources/ospe/pharmacology ospe 1st year-1 (1).pdf",
+    "pages": 20,
+    "reviewLog": "docs/OSPE.md",
+    "sha256": "676d595247a8586a1dc71bebb76e27e0e937baeab123faded34fe79baec22fe5"
+  },
+  {
+    "id": "ospe4",
+    "kind": "ospe",
+    "title": "pharmacology ospe 1st year-1",
+    "path": "sources/ospe/pharmacology ospe 1st year-1.pdf",
+    "pages": 20,
+    "reviewLog": "docs/OSPE.md",
+    "sha256": "676d595247a8586a1dc71bebb76e27e0e937baeab123faded34fe79baec22fe5",
+    "duplicateOf": "ospe3"
+  },
+  {
+    "id": "revision1",
+    "kind": "revision",
+    "title": "Quick Revision (Patho, Pharma, Micro)",
+    "path": "sources/quick-revision/Quick Revision (Patho, Pharma, Micro).pdf",
+    "pages": 17,
+    "reviewLog": "docs/REVISION.md",
+    "sha256": "3653936e5ff923ac4d68c98442a1460d2135a0d378b589cfaf910436a9000a49"
+  },
+  {
+    "id": "revision2",
+    "kind": "revision",
+    "title": "Quick Revision (Patho, Pharma, Micro)_1",
+    "path": "sources/quick-revision/Quick Revision (Patho, Pharma, Micro)_1.pdf",
+    "pages": 17,
+    "reviewLog": "docs/REVISION.md",
+    "sha256": "f119294518d4a5005fa265df254615ed8351a3926999461d90d3be97ddab1880"
+  },
+  {
+    "id": "revision3",
+    "kind": "revision",
+    "title": "Quick Revision (Pharma & Micro)",
+    "path": "sources/quick-revision/Quick Revision (Pharma & Micro).pdf",
+    "pages": 27,
+    "reviewLog": "docs/REVISION.md",
+    "sha256": "adead18716226d27c0539770d68eec3c6742f8e325f80073eb10bb6ff6316abf"
+  },
+  {
+    "id": "tripathi1",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_01",
+    "path": "sources/tripathi-8e/Tripathi_8E_01.pdf",
+    "pages": 129,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "c6c7b7834980786b1748604e22a3d26403c066f6c595485b72085dfd29f07537"
+  },
+  {
+    "id": "tripathi2",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_02",
+    "path": "sources/tripathi-8e/Tripathi_8E_02.pdf",
+    "pages": 125,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "aa584fae03dad08f7f06ca93ed6fcce346c41770bada1cadbae4c7057967a8a9"
+  },
+  {
+    "id": "tripathi3",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_03",
+    "path": "sources/tripathi-8e/Tripathi_8E_03.pdf",
+    "pages": 113,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "59f8f8afcc23a00b968c1c286ea1d13ad6c7a7f6fb43adf55dde9410b0a1a0aa"
+  },
+  {
+    "id": "tripathi4",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_04",
+    "path": "sources/tripathi-8e/Tripathi_8E_04.pdf",
+    "pages": 117,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "c489d8f3670c1fb605e50a97ad50d1ae5bc968b8b92f27e41c7912d696b627dd"
+  },
+  {
+    "id": "tripathi5",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_05",
+    "path": "sources/tripathi-8e/Tripathi_8E_05.pdf",
+    "pages": 123,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "37b6713d43d76b9a4f7525d84be9d0c64608a3a255d32fba3a9c96b2e367f371"
+  },
+  {
+    "id": "tripathi6",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_06",
+    "path": "sources/tripathi-8e/Tripathi_8E_06.pdf",
+    "pages": 110,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "3499142527d7fe5d11e278843b3eda94cd7a82cac1bf5c3b491ef6c2bab8eb39"
+  },
+  {
+    "id": "tripathi7",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_07",
+    "path": "sources/tripathi-8e/Tripathi_8E_07.pdf",
+    "pages": 102,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "3c86e0160ca1070c4c1a861239f989a1a92e05b967a58318dee5c9599845ee0a"
+  },
+  {
+    "id": "tripathi8",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_08",
+    "path": "sources/tripathi-8e/Tripathi_8E_08.pdf",
+    "pages": 115,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "8347fcf5259f8b0f0868145d0e829c50111a7398bf817a0c818297ccd87b1511"
+  },
+  {
+    "id": "tripathi9",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_09",
+    "path": "sources/tripathi-8e/Tripathi_8E_09.pdf",
+    "pages": 117,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "06816d843d4da07d46c8f25262e324757a5283f468090f292da69fdb91640268"
+  },
+  {
+    "id": "tripathi10",
+    "kind": "tripathi",
+    "title": "Tripathi_8E_10",
+    "path": "sources/tripathi-8e/Tripathi_8E_10.pdf",
+    "pages": 30,
+    "reviewLog": "docs/TRIPATHI.md",
+    "edition": "8",
+    "sha256": "46cd39d467309d680c763a40bb9036efd6a3888148258dc2aa890d869e8045d7"
+  }
+]

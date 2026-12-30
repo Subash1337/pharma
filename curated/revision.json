@@ -1,0 +1,1211 @@
+[
+  {
+    "id": "revision-curve-scales",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "Examine the two plots of drug response.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 7,
+        "printedPage": 126
+      },
+      {
+        "source": "revision2",
+        "page": 7,
+        "printedPage": 126
+      },
+      {
+        "source": "revision3",
+        "page": 6,
+        "printedPage": 126
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Name the curve on each side.",
+        "marks": null
+      },
+      {
+        "prompt": "Describe the shape of each curve.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(a)",
+    "topics": [
+      "response"
+    ]
+  },
+  {
+    "id": "revision-log-scale",
+    "kind": "viva",
+    "chapter": "targets",
+    "prompt": "Why use a logarithmic dose axis when comparing dose–response curves?",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 8,
+        "printedPage": 127
+      },
+      {
+        "source": "revision2",
+        "page": 8,
+        "printedPage": 127
+      },
+      {
+        "source": "revision3",
+        "page": 7,
+        "printedPage": 127
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "response"
+    ]
+  },
+  {
+    "id": "revision-response-equation",
+    "kind": "viva",
+    "chapter": "targets",
+    "prompt": "Which equation describes a simple graded concentration–response curve? Define the terms in it.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 8,
+        "printedPage": 127
+      },
+      {
+        "source": "revision2",
+        "page": 8,
+        "printedPage": 127
+      },
+      {
+        "source": "revision3",
+        "page": 7,
+        "printedPage": 127
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "response"
+    ]
+  },
+  {
+    "id": "revision-binding-curve",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "Inspect the plot labelled B against C.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 8,
+        "printedPage": 127
+      },
+      {
+        "source": "revision2",
+        "page": 8,
+        "printedPage": 127
+      },
+      {
+        "source": "revision3",
+        "page": 7,
+        "printedPage": 127
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "What relationship does this graph show?",
+        "marks": null
+      },
+      {
+        "prompt": "What does Kd represent on this plot?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(b)",
+    "topics": [
+      "receptors"
+    ]
+  },
+  {
+    "id": "revision-efficacy",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "Compare the concentration–response curves of drugs A, B and C.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 9,
+        "printedPage": 128
+      },
+      {
+        "source": "revision2",
+        "page": 9,
+        "printedPage": 128
+      },
+      {
+        "source": "revision3",
+        "page": 8,
+        "printedPage": 128
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Which of the three has the greatest efficacy?",
+        "marks": null
+      },
+      {
+        "prompt": "Compare the efficacy of B and C.",
+        "marks": null
+      },
+      {
+        "prompt": "Which is more potent, B or C?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(c)",
+    "topics": [
+      "response"
+    ]
+  },
+  {
+    "id": "revision-potency",
+    "kind": "viva",
+    "chapter": "targets",
+    "prompt": "How do you distinguish potency from efficacy?",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 9,
+        "printedPage": 128
+      },
+      {
+        "source": "revision2",
+        "page": 9,
+        "printedPage": 128
+      },
+      {
+        "source": "revision3",
+        "page": 8,
+        "printedPage": 128
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "response"
+    ]
+  },
+  {
+    "id": "revision-antagonist-x",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "Compare the response to A alone with the response to A in the presence of X.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 9,
+        "printedPage": 129
+      },
+      {
+        "source": "revision2",
+        "page": 9,
+        "printedPage": 129
+      },
+      {
+        "source": "revision3",
+        "page": 9,
+        "printedPage": 129
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "What type of antagonism does X exhibit?",
+        "marks": null
+      },
+      {
+        "prompt": "If A is acetylcholine, name a possible X.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(d)",
+    "topics": [
+      "receptors",
+      "cholinergic"
+    ]
+  },
+  {
+    "id": "revision-antagonist-y",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "Inspect the response curves for B alone and B with Y.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 9,
+        "printedPage": 129
+      },
+      {
+        "source": "revision2",
+        "page": 9,
+        "printedPage": 129
+      },
+      {
+        "source": "revision3",
+        "page": 9,
+        "printedPage": 129
+      },
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 130
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 130
+      },
+      {
+        "source": "revision3",
+        "page": 10,
+        "printedPage": 130
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "What pattern of antagonism does Y produce? Explain what the graph can establish.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(e)",
+    "topics": [
+      "receptors"
+    ]
+  },
+  {
+    "id": "revision-agonists",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "Compare the effects of A, B and C relative to baseline.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 130
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 130
+      },
+      {
+        "source": "revision3",
+        "page": 10,
+        "printedPage": 130
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Classify each of the three agonists.",
+        "marks": null
+      },
+      {
+        "prompt": "Define the two types represented by B and C.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(f)",
+    "topics": [
+      "receptors"
+    ]
+  },
+  {
+    "id": "revision-blood-concentration",
+    "kind": "ospe",
+    "chapter": "kinetics",
+    "prompt": "Examine the plot of blood drug concentration against time.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 130
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 130
+      },
+      {
+        "source": "revision3",
+        "page": 10,
+        "printedPage": 130
+      },
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision3",
+        "page": 11,
+        "printedPage": 131
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Describe the changes in drug concentration before and after the peak.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(g)",
+    "topics": [
+      "disposition"
+    ]
+  },
+  {
+    "id": "revision-half-life",
+    "kind": "viva",
+    "chapter": "kinetics",
+    "prompt": "How would you define an elimination half-life?",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision3",
+        "page": 11,
+        "printedPage": 131
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "disposition"
+    ]
+  },
+  {
+    "id": "revision-steady-state",
+    "kind": "viva",
+    "chapter": "kinetics",
+    "prompt": "With repeated dosing and first-order elimination, roughly how many half-lives are needed to approach steady state?",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision3",
+        "page": 11,
+        "printedPage": 131
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "disposition"
+    ]
+  },
+  {
+    "id": "revision-elimination-order",
+    "kind": "ospe",
+    "chapter": "kinetics",
+    "prompt": "Compare the two plasma concentration–time curves on linear axes.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision3",
+        "page": 11,
+        "printedPage": 131
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Identify the order of elimination in each panel and justify the distinction.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(h)",
+    "topics": [
+      "disposition"
+    ]
+  },
+  {
+    "id": "revision-saturation",
+    "kind": "viva",
+    "chapter": "kinetics",
+    "prompt": "How does the relation between half-life and concentration change as elimination shifts from first to zero order?",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision3",
+        "page": 11,
+        "printedPage": 131
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "disposition"
+    ]
+  },
+  {
+    "id": "revision-repeat-dose",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "Inspect the responses to three closely spaced administrations of the same dose.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 11,
+        "printedPage": 132
+      },
+      {
+        "source": "revision2",
+        "page": 11,
+        "printedPage": 132
+      },
+      {
+        "source": "revision3",
+        "page": 12,
+        "printedPage": 132
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Identify and define the phenomenon shown.",
+        "marks": null
+      },
+      {
+        "prompt": "Name drugs that can produce this pattern.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Easy Guide to Practicals for Basic Science, Pharmacology, graph 5(i)",
+    "topics": [
+      "response"
+    ]
+  },
+  {
+    "id": "revision-tachyphylaxis",
+    "kind": "viva",
+    "chapter": "targets",
+    "prompt": "Which mechanisms could explain tachyphylaxis?",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 11,
+        "printedPage": 132
+      },
+      {
+        "source": "revision2",
+        "page": 11,
+        "printedPage": 132
+      },
+      {
+        "source": "revision3",
+        "page": 12,
+        "printedPage": 132
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "response"
+    ]
+  },
+  {
+    "id": "revision-bp-communication",
+    "kind": "ospe",
+    "chapter": "safety",
+    "prompt": "A patient has been told for the first time that they have high blood pressure.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 11,
+        "printedPage": 132
+      },
+      {
+        "source": "revision2",
+        "page": 11,
+        "printedPage": 132
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Explain what high blood pressure means in language the patient can understand.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "counselling"
+    ]
+  },
+  {
+    "id": "revision-spot-phenytoin",
+    "kind": "ospe",
+    "chapter": "seizures",
+    "prompt": "The sample is labelled Phenytoin.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "List therapeutic uses of this drug.",
+        "marks": null
+      },
+      {
+        "prompt": "Give two important adverse effects.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "antiepileptics"
+    ]
+  },
+  {
+    "id": "revision-spot-insulin",
+    "kind": "ospe",
+    "chapter": "kinetics",
+    "prompt": "The sample is labelled Insulin.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Compare human insulin with bovine insulin.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "sources"
+    ]
+  },
+  {
+    "id": "revision-spot-gentamicin",
+    "kind": "ospe",
+    "chapter": "antibiotics",
+    "prompt": "The sample is labelled Gentamicin.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Which infections might warrant its use?",
+        "marks": null
+      },
+      {
+        "prompt": "Which important toxicities must you consider?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "gram-negative"
+    ]
+  },
+  {
+    "id": "revision-spot-lignocaine",
+    "kind": "ospe",
+    "chapter": "anaesthesia",
+    "prompt": "The sample is labelled Lignocaine.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "List its routes of administration.",
+        "marks": null
+      },
+      {
+        "prompt": "Describe important adverse effects.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "local",
+      "routes"
+    ]
+  },
+  {
+    "id": "revision-spot-pheniramine",
+    "kind": "ospe",
+    "chapter": "skin",
+    "prompt": "The sample is labelled Pheniramine.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Identify the drug group.",
+        "marks": null
+      },
+      {
+        "prompt": "Which adverse effects could affect everyday tasks?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "antihistamines"
+    ]
+  },
+  {
+    "id": "revision-spot-griseofulvin",
+    "kind": "ospe",
+    "chapter": "skin",
+    "prompt": "The sample is labelled Griseofulvin.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "State its class.",
+        "marks": null
+      },
+      {
+        "prompt": "If used for a fungal fingernail infection, what duration of therapy would you discuss?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "antifungals"
+    ]
+  },
+  {
+    "id": "revision-spot-atropine",
+    "kind": "ospe",
+    "chapter": "autonomic",
+    "prompt": "The sample is labelled Atropine.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Identify its pharmacological class.",
+        "marks": null
+      },
+      {
+        "prompt": "State one therapeutic use.",
+        "marks": null
+      },
+      {
+        "prompt": "List important adverse effects.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "atropine",
+      "antimuscarinics"
+    ]
+  },
+  {
+    "id": "revision-spot-omeprazole",
+    "kind": "ospe",
+    "chapter": "targets",
+    "prompt": "The sample is labelled Omeprazole.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Identify the drug group.",
+        "marks": null
+      },
+      {
+        "prompt": "Give two important indications.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "receptors"
+    ]
+  },
+  {
+    "id": "revision-tdm",
+    "kind": "viva",
+    "chapter": "kinetics",
+    "prompt": "What is therapeutic drug monitoring? Give examples of medicines for which it can guide a clinical decision.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision3",
+        "page": 1,
+        "printedPage": 116
+      }
+    ],
+    "origin": "adapted",
+    "topics": [
+      "monitoring"
+    ]
+  },
+  {
+    "id": "revision-tdm-review",
+    "kind": "ospe",
+    "chapter": "kinetics",
+    "prompt": "An outpatient clinic is reviewing requests for serum drug levels in patients taking gentamicin, phenytoin or lithium.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision3",
+        "page": 1,
+        "printedPage": 116
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "For each medicine, explain why a level might be requested.",
+        "marks": null
+      },
+      {
+        "prompt": "How could impaired kidney function change the interpretation of a result?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "monitoring"
+    ]
+  },
+  {
+    "id": "revision-poisoning-assessment",
+    "kind": "ospe",
+    "chapter": "safety",
+    "prompt": "A drowsy adult is brought to the emergency department after an unidentified exposure.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision3",
+        "page": 1,
+        "printedPage": 116
+      },
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision3",
+        "page": 2,
+        "printedPage": 117
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Describe the initial assessment before the substance is known.",
+        "marks": null
+      },
+      {
+        "prompt": "Which observations and bedside tests have immediate priority?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "topics": [
+      "toxicity"
+    ]
+  },
+  {
+    "id": "revision-paracetamol-delay",
+    "kind": "case",
+    "chapter": "anaesthesia",
+    "prompt": "An adult who took too much paracetamol yesterday initially felt well but now reports abdominal tenderness.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision3",
+        "page": 2,
+        "printedPage": 117
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "How might drug metabolism explain the delay in symptoms?",
+        "marks": null
+      },
+      {
+        "prompt": "Which investigations would help assess evolving injury?",
+        "marks": null
+      },
+      {
+        "prompt": "How does time since ingestion affect the assessment for antidotal treatment?",
+        "marks": null
+      }
+    ],
+    "topics": [
+      "nonopioids",
+      "toxicity",
+      "metabolism"
+    ]
+  },
+  {
+    "id": "revision-pesticide-exposure",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "A farm worker has wet clothing, salivation and muscle twitching after a spill while applying an organophosphate pesticide.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision3",
+        "page": 2,
+        "printedPage": 117
+      },
+      {
+        "source": "revision1",
+        "page": 6,
+        "printedPage": 118
+      },
+      {
+        "source": "revision2",
+        "page": 6,
+        "printedPage": 118
+      },
+      {
+        "source": "revision3",
+        "page": 3,
+        "printedPage": 118
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "How would you assess ongoing exposure and protect those assisting the worker?",
+        "marks": null
+      },
+      {
+        "prompt": "Which findings suggest involvement of different cholinergic receptor types?",
+        "marks": null
+      },
+      {
+        "prompt": "What would you monitor to evaluate the response to antidotes?",
+        "marks": null
+      }
+    ],
+    "topics": [
+      "poisoning",
+      "cholinergic"
+    ]
+  },
+  {
+    "id": "revision-phenytoin-dose",
+    "kind": "case",
+    "chapter": "seizures",
+    "prompt": "A patient taking phenytoin develops an unsteady gait after a modest dose increase. A repeat blood test shows a much larger than expected rise in the drug level.",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 116
+      },
+      {
+        "source": "revision3",
+        "page": 1,
+        "printedPage": 116
+      },
+      {
+        "source": "revision1",
+        "page": 6,
+        "printedPage": 118
+      },
+      {
+        "source": "revision2",
+        "page": 6,
+        "printedPage": 118
+      },
+      {
+        "source": "revision3",
+        "page": 3,
+        "printedPage": 118
+      },
+      {
+        "source": "revision1",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision2",
+        "page": 10,
+        "printedPage": 131
+      },
+      {
+        "source": "revision3",
+        "page": 11,
+        "printedPage": 131
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "What change in elimination could explain these results?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you distinguish acute toxicity from the effects of long-term treatment?",
+        "marks": null
+      },
+      {
+        "prompt": "What further assessment is needed before changing therapy?",
+        "marks": null
+      }
+    ],
+    "topics": [
+      "antiepileptics",
+      "disposition",
+      "monitoring",
+      "toxicity"
+    ]
+  },
+  {
+    "id": "revision-tricyclic-overdose",
+    "kind": "case",
+    "chapter": "psychiatry",
+    "prompt": "A person taking a tricyclic antidepressant presents after a suspected overdose with a dry mouth, low blood pressure and an irregular pulse.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 4,
+        "printedPage": 119
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Which pharmacological actions could account for this combination of findings?",
+        "marks": null
+      },
+      {
+        "prompt": "What complications would you watch for and how would you monitor for them?",
+        "marks": null
+      }
+    ],
+    "topics": [
+      "antidepressants",
+      "toxicity"
+    ]
+  },
+  {
+    "id": "revision-opioid-reversal",
+    "kind": "case",
+    "chapter": "anaesthesia",
+    "prompt": "An adult on long-term opioid therapy is hard to wake and breathing slowly after an accidental extra dose.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 4,
+        "printedPage": 119
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Which findings would help assess the severity of toxicity?",
+        "marks": null
+      },
+      {
+        "prompt": "How might prior opioid exposure affect reversal and subsequent monitoring?",
+        "marks": null
+      }
+    ],
+    "topics": [
+      "opioids",
+      "dependence",
+      "toxicity"
+    ]
+  },
+  {
+    "id": "revision-carbamazepine-ingestion",
+    "kind": "case",
+    "chapter": "seizures",
+    "prompt": "A child with slurred speech and an unsteady gait is found beside an open container of carbamazepine. The number of missing tablets is unknown.",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 5
+      }
+    ],
+    "origin": "adapted",
+    "tasks": [
+      {
+        "prompt": "Which findings would suggest deterioration?",
+        "marks": null
+      },
+      {
+        "prompt": "Which parameters need repeated assessment?",
+        "marks": null
+      },
+      {
+        "prompt": "What risks would affect a decision about gastrointestinal decontamination?",
+        "marks": null
+      }
+    ],
+    "topics": [
+      "antiepileptics",
+      "toxicity"
+    ]
+  }
+]
