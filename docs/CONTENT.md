@@ -27,7 +27,7 @@ Distinguish historical, adapted and original practice material internally. Never
 
 ## Practical and viva coverage
 
-Use actual station records first. For example, PDF page 2 of `sources/ospe/Pharma .OSPE.pdf` contains the atenolol station with four half-mark tasks. Link it to the relevant adrenergic topic. A simple station text reference is enough for Phase 1. Leave the exhibit for the media update.
+Use actual station records first. For example, PDF page 2 of `sources/ospe/Pharma .OSPE.pdf` contains the atenolol station with four half-mark tasks. Link it to the relevant adrenergic topic. A simple station text reference is enough. Leave the exhibit for the media update.
 
 Prioritize common examiner prompts about drug class, mechanism, uses, adverse effects, contraindications, comparison and clinical reasoning. Where supported, link follow-ups to a parent question. Use observed recurrence only for documented occurrences. Keep supplemental questions distinguishable from previous exams.
 

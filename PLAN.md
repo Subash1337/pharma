@@ -6,16 +6,14 @@ A student opens a theory chapter, picks a drug or concept, reviews past question
 
 | Order | Deliverable | Completion check |
 | --- | --- | --- |
-| 1. Source preparation | [Syllabus and linked question inventory](docs/PHASE-1.md) | All 18 files accounted for, all 14 chapters mapped, coverage audited and marks reconciled before UI development |
 | 2. Foundation | Responsive shell, local data loader, accessible navigation and search | Direct links, browser history, keyboard navigation and phone layout work on a project subpath |
 | 3. Theory | All topics, syllabus sidebar, board charts and topic reader | Every bar opens the correct records. Subject filters preserve chapter context. |
 | 4. Integrated study | Practical, common viva, case and revision lists inside each topic | Every relevant prompt is reachable, cross-links work and all Study views remain untimed |
 | 5. Practice | Separate OSPE simulation, viva, case and written paper sessions | Timed progression, drafts, attempt summaries and links back to Study work without grading |
 | 6. Release checks | Revision collections, local progress, offline access to downloaded text and production build | Content checks, phone and desktop journeys, reduced motion, refresh, offline and clean build pass |
 
-Phase 1 prepares the question data. Phases 2–6 present those records. Use the same IDs throughout. Do not postpone the question inventory until the interface is built.
 
-### Implementation defaults for later phases
+### Implementation defaults
 
 Use React, TypeScript, Vite, CSS variables, small outline icons and HTML/CSS or SVG charts. Static JSON, local search and IndexedDB suffice. No account, paid service or live generation dependency. Keep study progress, saved items and drafts on the device with versioned export/import. Cache only requested content. Keep private notes out of the repository.
 

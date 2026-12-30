@@ -1,4 +1,4 @@
-# Local catalog for Phase 2
+# Local catalog
 
 [The catalog](../lib/catalog.mjs) builds an in-memory index over the validated study data. It runs in a browser or Node without packages, network access, timers or storage. Instantiate it once. Keep the input and returned records read-only. Save stable IDs for navigation and progress.
 

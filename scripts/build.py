@@ -1,4 +1,4 @@
-"""Build the offline Phase 1 dataset from pinned originals and reviewed inputs."""
+"""Build the offline dataset from pinned originals and reviewed inputs."""
 import json
 from collections import Counter
 
