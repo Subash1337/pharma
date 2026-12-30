@@ -3,6 +3,7 @@ import json
 from collections import Counter
 
 from inventory import inventory
+from report import render
 from master import CURATED, ROOT, read_links, read_master
 
 
@@ -91,4 +92,9 @@ if __name__ == "__main__":
     (ROOT / "data").mkdir(exist_ok=True)
     for name, content in data.items():
         (ROOT / "data" / f"{name}.json").write_text(encode(content))
+    report = ROOT / "docs/COVERAGE.md"
+    header, marker, _ = report.read_text().partition("## Generated inventory\n\n")
+    if not marker:
+        raise ValueError("Missing generated inventory heading")
+    report.write_text(header + marker + render(data))
     print("Questions:", dict(Counter(q["kind"] for q in data["questions"])))

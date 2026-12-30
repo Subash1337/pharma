@@ -2,7 +2,20 @@
 
 A chapter-first study app for TU MBBS first-year IBMS I pharmacology. Start with a theory topic and study the relevant practical questions, common viva prompts, cases and revision material in context. Timed OSPE belongs in Practice.
 
-**Current task — complete Phase 1, the source and question inventory.** The repository contains the sources and development brief. The app has not been built yet.
+**Phase 1** has a reproducible local inventory and a tested [catalog for Phase 2](docs/CATALOG.md). [Coverage](docs/COVERAGE.md) records the outstanding external research. The frontend is pending.
+
+## Rebuild and validate
+
+Run these commands in the repository root with Python 3.10+, Poppler (`pdfinfo` and `pdftotext`) and Node.js 22+. On Debian the Poppler package is `poppler-utils`. No package install, OCR engine, database, web access or credentials are needed to regenerate the reviewed local data.
+
+```sh
+python3 scripts/build.py
+python3 scripts/validate.py
+```
+
+The build verifies the pinned archive and rewrites [data](data/) and the generated inventory section of [COVERAGE.md](docs/COVERAGE.md). The validator reads the checked-in outputs without changing them. Edit the [reviewed inputs](curated/) or importer to correct records. Keep originals untouched.
+
+## Project guide
 
 | Start here | Purpose |
 | --- | --- |

@@ -40,10 +40,12 @@ Keep curated additions and reviewed source transcriptions reproducible without w
 
 ## 4. Acceptance gate
 
-- [ ] All 18 files inventoried, alternate scans reconciled and every in-scope page accounted for.
-- [ ] Six General, three MSK and five Neuro chapter groups. All syllabus objectives mapped, including topics with no board history.
-- [ ] 37 board rows across eight papers and 22 internal rows across seven assessments. Eight forecasts and six 20-mark mock sets kept separate.
-- [ ] Board values match [the independent baseline](board-marks.csv) for every chapter and year. Zero marks in a supplied paper and a missing paper remain distinct.
-- [ ] Every chapter has theory, relevant practical prompts, common viva and revision links. Relevant cases are mapped. Each objective has coverage or an explicit reviewed exception.
+- [x] All 18 files inventoried, alternate scans reconciled and every in-scope page accounted for.
+- [x] Six General, three MSK and five Neuro chapter groups. All syllabus objectives mapped, including topics with no board history.
+- [x] 37 board rows across eight papers and 22 internal rows across seven assessments. Eight forecasts and six 20-mark mock sets kept separate.
+- [x] Board values match [the independent baseline](board-marks.csv) for every chapter and year. Zero marks in a supplied paper and a missing paper remain distinct.
+- [x] Every chapter has theory, relevant practical prompts, common viva and revision links. Relevant cases are mapped. Each objective has coverage or an explicit reviewed exception.
 - [ ] All references resolve, case sources are traceable and no fabricated history, answer content or media assets were added.
-- [ ] Run import twice and verify stable output. Run checks, record counts and any failures in the coverage report, then update [status](STATUS.md). A blocked item stays open.
+- [x] Run import twice and verify stable output. Run checks, record counts and any failures in the coverage report, then update [status](STATUS.md). A blocked item stays open.
+
+The local records pass the reference checks. The external case research required in section 2 is still blocked. See the [coverage report](COVERAGE.md) for the pending lookups.

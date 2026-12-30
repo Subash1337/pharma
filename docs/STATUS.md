@@ -1,29 +1,19 @@
-# Phase 1 checkpoint
+# Phase 1 handoff
 
-Work in progress on branch `phase-1`. Originals are unchanged. From the repository root run
-`python3 scripts/inventory.py | diff - curated/archive.json` with Python 3 and Poppler.
-18 inputs registered, 17 PDFs, 1,228 pages. The two first-year OSPE scans have matching SHA-256.
+**Local extraction and checks complete. External case research remains open.** Continue on the `phase-1` branch. The [coverage report](COVERAGE.md) records the seven denied lookups, scope decisions and objective tables. No frontend or deployment has been started.
 
-Next steps are independent visual reviews in docs/OSPE.md, REVISION.md and TRIPATHI.md with
-corresponding curated JSON transcriptions, subject C import, web cases, topic linkage,
-independent validation and coverage report. Use docs/PHASE-1.md as the acceptance checklist.
-UI development waits for that gate. Answers and media remain out of scope.
+## Resume here
 
-Checkpoint 2. Draft topic vocabulary in curated/topics.txt. The 41 rows of
-curated/objectives.tsv follow the three theory sections and practical list in source order.
-Each has a stable key, topic links and original written and oral prompts. PDF transcriptions
-are in progress. NICE, WHO and CDC access currently denied by the environment proxy.
+1. Enable HTTPS access to `www.nice.org.uk`, `www.cdc.gov` and `www.who.int` in the running cloud environment. The proxy denied CONNECT to all three. The requested domains were saved in a draft. Verify access before research.
+2. Read the full relevant pages, review contemporary applicability and reconcile the cited decisions with local cases. Extend the source register, importer and reference tests for the web records. Keep URL, title, publisher, publication date when known, actual access date and supporting section. Preserve local IDs and offline regeneration. Do not treat the blocked links as citations.
+3. Rebuild twice and rerun the checks below. Update [coverage](COVERAGE.md) and the [gate](PHASE-1.md). Close Phase 1 only after the research is verified. Then begin the responsive React/TypeScript shell using [the catalog](CATALOG.md) and [interface contract](INTERFACE.md). Keep assets relative to the project subpath and store progress by ID.
 
-Checkpoint 3. Use `python3 scripts/build.py` to regenerate data and `python3 scripts/tripathi.py`
-to check the textbook citations. All three PDF audits are in docs. First integration has
-330 canonical prompts. Still to do: tighten objective-specific history, supplement practical
-gaps, validate against board-marks.csv, run the catalog checks and write COVERAGE.md.
+## Outputs
 
-Checkpoint 4. Explicit history assignments in curated/history.txt and supplemental questions
-in curated/practice.json and viva.tsv. All 73 topics now have theory, practical and viva links.
-The headless Phase 2 catalog is documented in CATALOG.md. Six checks passed with
-`node --test tests/catalog.test.mjs`. Next: independent data checks and coverage report.
+- [sources](../data/sources.json), [syllabus](../data/syllabus.json), [questions](../data/questions.json) and [papers](../data/papers.json) contain the local register and 394 canonical prompts across 14 chapters, 41 objectives and 73 topics.
+- [Reviewed inputs](../curated/README.md) and [scripts](../scripts/) preserve manual work separately from generated data. The [OSPE](OSPE.md), [revision](REVISION.md) and [textbook](TRIPATHI.md) logs describe limitations. All original files and the board fixture are unchanged.
+- [Catalog](../lib/catalog.mjs) provides topic filtering, board drilldown, search and playable station selection. Of 77 stations, 56 are playable and 21 await exhibits. Keep the latter in Study only. Answer and media population remain deferred.
 
-Checkpoint 5. The 12 independent inventory tests pass with `python3 -m unittest discover -s tests`.
-All 112 chapter-year cells match. All 73 topics have an exhibit-free station. Next: run the
-complete validation against two builds and record the report. External research still blocked.
+## Last verification
+
+From the repository root, `python3 scripts/build.py` ran twice. SHA-256 matched for the four JSON files and coverage report. `python3 scripts/validate.py` passed 12 inventory tests and six Node catalog tests, with no failures or skips. The textbook audit verified 56 exercise references, with six documented exclusions. All 112 board cells matched and the eight papers totalled 160 marks. No clinical guidance or online sources were validated by these checks.
