@@ -1,3 +1,4 @@
+import Flow from "./Flow";
 import StationImage from "./StationImage";
 import { lazy, Suspense, useState } from "react";
 import { questions, syllabus } from "./study";
@@ -26,7 +27,9 @@ export function StationAnswer({ id }: { id: string }) {
     <>
       <ul>
         {points.map((point) => (
-          <li key={point}>{point}</li>
+          <li key={point}>
+            {point.includes("→") ? <Flow line={point} /> : point}
+          </li>
         ))}
       </ul>
       {id === "ospe-receptor-antagonism" && (

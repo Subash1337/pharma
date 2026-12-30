@@ -45,3 +45,22 @@ test("case reasoning is keyed to each case exactly once", () => {
     assert.ok(points.length >= 3, id);
   }
 });
+
+test("all topics have a recall prompt, explanation and printed page pointer", () => {
+  const checks = readFileSync(
+    new URL("../answers/recall.txt", import.meta.url),
+    "utf8",
+  )
+    .trim()
+    .split("\n")
+    .map((row) => row.split("|"));
+  assert.deepEqual(
+    checks.map(([id]) => id).sort(),
+    syllabus.topics.map((t) => t.id).sort(),
+  );
+  for (const [id, page, question, answer] of checks) {
+    assert.match(page, /^\d+(?:[–,] ?\d+)*$/, id);
+    assert.match(question, /\?$/, id);
+    assert.ok(answer.trim().length > 60, id);
+  }
+});

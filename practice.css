@@ -1,5 +1,5 @@
 .practice {
-  max-width: 740px;
+  max-width: none;
   margin: 0 auto;
   color: var(--text);
   overflow-wrap: anywhere;
@@ -272,5 +272,18 @@
   }
   .practice progress::-webkit-progress-value {
     transition: width 180ms linear;
+  }
+}
+@media (min-width: 1150px) {
+  .pr-panel:has(.station-figure) {
+    display: flow-root;
+  }
+  .pr-panel .station-figure {
+    float: right;
+    width: 42%;
+    margin: 18px 0 20px 26px;
+  }
+  .pr-panel:has(.station-figure) .pr-label {
+    clear: both;
   }
 }

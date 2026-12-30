@@ -5,7 +5,7 @@ import questions from "../data/questions.json" with { type: "json" };
 
 const stations = questions.filter((q) => ["ospe", "viva"].includes(q.kind));
 
-test("each OSPE and viva has one answer with reading and at least two points", () => {
+test("each OSPE and viva has one answer with a textbook page and at least three points", () => {
   const rows = readFileSync(
     new URL("../station-notes.txt", import.meta.url),
     "utf8",
@@ -17,9 +17,31 @@ test("each OSPE and viva has one answer with reading and at least two points", (
     rows.map(([id]) => id).sort(),
     stations.map((q) => q.id).sort(),
   );
+  const audit = readFileSync(
+    new URL("../docs/TRIPATHI.md", import.meta.url),
+    "utf8",
+  );
+  const starts = new Map(
+    Array.from(
+      audit.matchAll(/^\| (\d+) \| [^|]+ \| (\d+) \|/gm),
+      ([, chapter, page]) => [Number(chapter), Number(page)],
+    ),
+  );
+  starts.set(72, 995); // First page of the solution appendix.
   for (const [id, chapters, ...points] of rows) {
-    assert.match(chapters, /^\d+(, \d+)*( · p\. \d+)?$/, id);
-    assert.ok(points.length >= 2 && points.every((p) => p.trim()), id);
+    assert.match(chapters, /^\d+(, \d+)* · p\. \d+$/, id);
+    const [list, page] = chapters.split(" · p. ");
+    assert.ok(
+      list
+        .split(", ")
+        .map(Number)
+        .some(
+          (n) =>
+            starts.get(n) <= Number(page) && Number(page) < starts.get(n + 1),
+        ),
+      id,
+    );
+    assert.ok(points.length >= 3 && points.every((p) => p.trim()), id);
   }
 });
 

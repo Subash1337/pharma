@@ -104,7 +104,7 @@ const QuestionRow = memo(function QuestionRow({
   ...progress
 }: { q: Question } & Record<Group, boolean>) {
   const id = useId();
-  const [open,setOpen]=useState(false);
+  const [open, setOpen] = useState(false);
   const [notice, setNotice] = useState("");
   const history = papers.occurrences.filter((r) => r.questionId === q.id);
   const chapter = syllabus.chapters.find((c) => c.id === q.chapter);
@@ -149,21 +149,23 @@ const QuestionRow = memo(function QuestionRow({
   return (
     <article className="ql-row" aria-labelledby={id}>
       <div className="ql-actions">
-        <AnswerButton open={open} toggle={()=>setOpen(!open)}/>
+        <AnswerButton open={open} toggle={() => setOpen(!open)} />
         {actions.map(({ group, label, Icon }) => {
           const active = progress[group];
           return (
             <button
               key={group}
               type="button"
-              aria-label={label} title={label} aria-pressed={active}
+              aria-label={label}
+              title={label}
+              aria-pressed={active}
               onClick={() => toggle(group)}
             >
               <Icon
                 size={16}
                 fill={active && group !== "reviewed" ? "currentColor" : "none"}
               />
-              </button>
+            </button>
           );
         })}
         <button
@@ -173,7 +175,7 @@ const QuestionRow = memo(function QuestionRow({
           aria-label="Copy question and tasks"
         >
           {copied ? <Check size={16} /> : <Copy size={16} />}
-          </button>
+        </button>
       </div>
       <div className="ql-meta">
         {history.length ? (
@@ -201,7 +203,9 @@ const QuestionRow = memo(function QuestionRow({
         )}
       </div>
       <p id={id}>{q.prompt}</p>
-      {"exhibitRequired" in q && q.exhibitRequired && <StationImage id={q.id} />}
+      {"exhibitRequired" in q && q.exhibitRequired && (
+        <StationImage id={q.id} />
+      )}
       {tasks.length > 0 && (
         <details open={tasks.length <= 2}>
           <summary>
@@ -224,7 +228,7 @@ const QuestionRow = memo(function QuestionRow({
         </details>
       )}
 
-      {open && <AnswerContent q={q}/>}
+      {open && <AnswerContent q={q} />}
       <div className={copied ? "ql-announcement" : "ql-note"} role="status">
         {notice}
       </div>
