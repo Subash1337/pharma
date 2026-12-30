@@ -1,7 +1,615 @@
-import{t as e}from"./Flow-DfFAKMYQ.js";import{a}from"./index-DPllF7yV.js";import n from"./PharmacyPhotos-C4c2HmQX.js";import{r}from"./react-BtCk81HO.js";var i=r();function t(e){return new Map(e.trim().split(/\n\n+/).map(e=>{let[a,...n]=e.split(`
-`);return[a,n]}))}var o=t(`sources
+import{i as e,r as t}from"./react-BtCk81HO.js";import{t as n}from"./Flow-CVnZ2zXa.js";import{a,o,s}from"./index-MxdblDfY.js";import i from"./PharmacyPhotos-DhBoUyqu.js";var r={name:`bookmark-check`,size:24,node:[[`path`,{d:`M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z`,key:`oz39mx`}],[`path`,{d:`m9 10 2 2 4-4`,key:`1gnqz4`}]]};r.node;var c=s(r),l={name:`layers`,size:24,node:[[`path`,{d:`M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z`,key:`zw3jo`}],[`path`,{d:`M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12`,key:`1wduqc`}],[`path`,{d:`M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17`,key:`kqbvx6`}]],aliases:[`layers-3`]};l.node;var u=s(l),d=t(),f=`var(--mint)`,p=`var(--text)`;function m({title:e,caption:t,children:n}){return d.jsxs(`figure`,{style:{margin:`1em auto`,maxWidth:560},children:[d.jsx(`strong`,{children:e}),d.jsx(`svg`,{role:`img`,"aria-label":e+`. `+t,viewBox:`0 0 340 180`,style:{display:`block`,width:`100%`,height:`auto`,maxWidth:520,margin:`10px auto`,fontSize:13,fill:p,fontWeight:600},children:n}),d.jsx(`figcaption`,{style:{lineHeight:1.6},children:t})]})}function h({fn:e,dashed:t=!1}){let n=Array.from({length:121},(t,n)=>[46+2.3*n,138-108*e(n/120)].join(`,`));return d.jsx(`polyline`,{points:n.join(` `),stroke:t?p:f,fill:`none`,strokeWidth:3,strokeDasharray:t?`6 4`:void 0})}function g({topic:e}){switch(e){case`essential`:return d.jsx(m,{title:`How large is the benefit?`,caption:`Each dot represents one person. Filled circles show events over one year. A reduction from four to three events per 100 people is a 25% relative reduction and a 1 percentage point absolute reduction.`,children:[4,3].map((e,t)=>d.jsxs(`g`,{transform:`translate(${22+168*t} 18)`,children:[d.jsxs(`text`,{x:63,textAnchor:`middle`,children:[t?`Treated`:`Control`,` · `,e,`/100`]}),Array.from({length:100},(t,n)=>d.jsx(`circle`,{cx:n%10*14,cy:18+Math.floor(n/10)*14,r:n<e?5.7:4.4,fill:n<e?f:`none`,stroke:n<e?f:p,opacity:n<e?1:.38},n))]},e))});case`prescribing`:return d.jsxs(m,{title:`Read an oral syringe`,caption:`Practice calculation for a fictional medicine. A strength of 100 mg per 5 mL gives 20 mg per mL. For 60 mg, align the front edge of the plunger with the 3 mL mark.`,children:[d.jsx(`rect`,{x:`38`,y:`58`,width:`232`,height:`62`,rx:`3`,fill:`none`,stroke:p,strokeWidth:2}),d.jsx(`path`,{d:`M38 78H14V100H38 M270 49V129 M184 89H322 M322 66V112`,fill:`none`,stroke:p,strokeWidth:4}),d.jsx(`rect`,{x:`39`,y:`59`,width:`137`,height:`60`,fill:f,opacity:`.22`}),d.jsx(`rect`,{x:`176`,y:`58`,width:`10`,height:`62`,fill:f}),Array.from({length:26},(e,t)=>d.jsxs(`g`,{transform:`translate(${38+t*9.2} 120)`,children:[d.jsx(`path`,{d:t%5?`M0 0V-8`:`M0 0V-18`,stroke:p}),t%5==0&&d.jsx(`text`,{y:20,textAnchor:`middle`,children:t/5})]},t)),d.jsx(`text`,{x:`176`,y:`23`,textAnchor:`middle`,fill:f,children:`60 mg = 3 mL`}),d.jsx(`path`,{d:`M176 30V51 M171 45L176 51L181 45`,fill:`none`,stroke:f,strokeWidth:`2`}),d.jsx(`text`,{x:`287`,y:`140`,children:`mL`})]});case`disposition`:return d.jsxs(m,{title:`First-order elimination`,caption:`The same fraction disappears in each half-life. Starting with 100 mg, the next three half-lives leave 50, 25 and 12.5 mg. The amount removed per interval keeps falling.`,children:[d.jsx(`path`,{d:`M46 24V138H327`,fill:`none`,stroke:p}),d.jsx(`text`,{x:`46`,y:`15`,children:`Amount remaining (mg)`}),d.jsx(h,{fn:e=>2**(-3*e)}),[100,50,25,12.5].map((e,t)=>d.jsxs(`g`,{transform:`translate(${46+92*t} 138)`,children:[d.jsx(`path`,{d:`M0 0V${-1.08*e}h${-92*t}`,stroke:p,opacity:`.4`,fill:`none`,strokeDasharray:`3 3`}),d.jsx(`text`,{y:`17`,textAnchor:`middle`,children:t}),d.jsx(`circle`,{cy:-1.08*e,r:`4`,fill:f}),d.jsx(`text`,{x:-92*t-8,y:4-1.08*e,textAnchor:`end`,children:e})]},t)),d.jsx(`text`,{x:`184`,y:`176`,textAnchor:`middle`,children:`Half-lives elapsed`})]});case`metabolism`:return d.jsx(m,{title:`Two fates of paracetamol`,caption:`Most paracetamol is conjugated directly at therapeutic exposure. A smaller fraction forms reactive NAPQI. Glutathione normally neutralises it, but depletion leaves liver proteins vulnerable to injury.`,children:d.jsxs(`g`,{textAnchor:`middle`,children:[d.jsx(`rect`,{x:`104`,y:`2`,width:`132`,height:`30`,rx:`9`,fill:f,opacity:`.14`}),d.jsx(`text`,{x:`170`,y:`22`,children:`Paracetamol`}),d.jsx(`path`,{d:`M170 32V44H82V61 M77 56L82 61L87 56 M170 44H253V61 M248 56L253 61L258 56`,fill:`none`,stroke:p,strokeWidth:`1.5`}),d.jsx(`text`,{x:`82`,y:`80`,fill:f,children:`Major route`}),d.jsx(`text`,{x:`253`,y:`80`,fill:f,children:`Minor route`}),d.jsx(`text`,{x:`82`,y:`102`,children:`Conjugation`}),d.jsx(`text`,{x:`253`,y:`102`,children:`CYP oxidation`}),[82,253].map(e=>d.jsx(`path`,{transform:`translate(${e} 110)`,d:`M0 0V16 M-5 11L0 16L5 11`,stroke:p,strokeWidth:`1.5`,fill:`none`},e)),d.jsx(`text`,{x:`82`,y:`145`,children:`Glucuronide and`}),d.jsx(`text`,{x:`82`,y:`163`,children:`sulfate conjugates`}),d.jsx(`text`,{x:`253`,y:`145`,children:`NAPQI`}),d.jsx(`text`,{x:`253`,y:`163`,children:`(reactive metabolite)`})]})});case`response`:return d.jsxs(m,{title:`Reversible competitive antagonism`,caption:`The dashed curve shows the agonist with a competitive antagonist. More agonist is needed to reach 50% response, but the maximum remains attainable. The rightward shift indicates reduced apparent potency.`,children:[d.jsx(`path`,{d:`M46 23V138H327`,fill:`none`,stroke:p}),d.jsx(`text`,{x:`46`,y:`15`,children:`Response (%)`}),d.jsx(`text`,{x:`38`,y:`34`,textAnchor:`end`,children:`100`}),d.jsx(`text`,{x:`38`,y:`88`,textAnchor:`end`,children:`50`}),d.jsx(`path`,{d:`M46 84H220V138 M146 84V138 M46 30H322`,stroke:p,opacity:`.45`,fill:`none`,strokeDasharray:`3 4`}),d.jsx(h,{fn:e=>1/(1+Math.exp(16*(100/276-e)))}),d.jsx(h,{fn:e=>1/(1+Math.exp(16*(174/276-e))),dashed:!0}),d.jsx(`path`,{d:`M155 84H211 M205 78L211 84L205 90`,stroke:f,strokeWidth:`2`,fill:`none`}),d.jsx(`text`,{x:`184`,y:`162`,textAnchor:`middle`,children:`Log agonist concentration`})]});default:return null}}var _=`var(--mint)`,v=`var(--muted)`,y={nsaids:[function(){return d.jsxs(d.Fragment,{children:[d.jsx(`text`,{x:`160`,y:`18`,children:`Arachidonic acid`}),d.jsx(`path`,{d:`M160 25v37M155 57l5 5 5-5M160 87v12H80v16m160 0V99h-80M75 110l5 5 5-5m150 0 5 5 5-5`,stroke:v,fill:`none`}),d.jsx(`text`,{x:`138`,y:`47`,textAnchor:`end`,children:`COX`}),d.jsx(`path`,{d:`M150 39v10m0-5h33`,stroke:_,strokeWidth:`3`}),d.jsx(`text`,{x:`191`,y:`48`,fill:_,textAnchor:`start`,children:`Aspirin`}),d.jsx(`text`,{x:`160`,y:`81`,children:`Prostaglandin H₂`}),d.jsxs(`g`,{fill:_,children:[d.jsx(`text`,{x:`80`,y:`134`,children:`PGE₂`}),d.jsx(`text`,{x:`240`,y:`134`,children:`Thromboxane A₂`})]}),d.jsx(`text`,{x:`80`,y:`156`,children:`Pain sensitivity`}),d.jsx(`text`,{x:`240`,y:`156`,children:`Platelet clumping`})]})},`Aspirin inhibits COX before the prostaglandin and thromboxane pathways diverge`,`Aspirin acts upstream of two different responses. Less PGE₂ reduces pain sensitisation, while less platelet thromboxane A₂ reduces aggregation.`],blockade:[function(){return d.jsx(d.Fragment,{children:[[26,26,26,26],[46,32,21,12]].map((e,t)=>d.jsxs(`g`,{transform:`translate(0 ${t*80})`,children:[d.jsx(`text`,{x:`14`,y:`23`,textAnchor:`start`,children:t?`Competitive block`:`Phase I block`}),d.jsx(`path`,{d:`M15 71H305`,stroke:v}),e.map((e,t)=>d.jsx(`path`,{d:`M${50+t*70} 71 q6 0 9 -${e} q4 ${e} 19 ${e}`,stroke:_,strokeWidth:`3`,fill:`none`},t)),d.jsx(`text`,{x:`304`,y:`23`,textAnchor:`end`,fill:_,children:t?`Fade`:`Equal twitches`})]},t))})},`Train-of-four response with and without fade`,`Each peak represents a muscle twitch after one of four equal stimuli. Phase I succinylcholine block typically depresses all four equally. Competitive block progressively reduces twitch height.`],antifungals:[function(){return d.jsxs(d.Fragment,{children:[d.jsx(`circle`,{cx:`78`,cy:`86`,r:`64`,fill:`none`,stroke:v,strokeWidth:`11`,strokeDasharray:`8 2`}),d.jsx(`circle`,{cx:`78`,cy:`86`,r:`51`,fill:_,fillOpacity:`.07`,stroke:_,strokeWidth:`5`}),d.jsx(`circle`,{cx:`73`,cy:`91`,r:`23`,fill:v,fillOpacity:`.2`,stroke:v}),d.jsx(`path`,{d:`M58 88q9-16 15 0t15 0M58 94q9 16 15 0t15 0`,fill:`none`,stroke:_,strokeWidth:`2`}),d.jsx(`path`,{d:`M109 30h47M129 82h27M87 106l31 31h38`,fill:`none`,stroke:`var(--text)`}),d.jsxs(`g`,{textAnchor:`start`,children:[d.jsx(`text`,{x:`164`,y:`28`,children:`Glucan wall`}),d.jsx(`text`,{x:`164`,y:`46`,fill:_,children:`Caspofungin`}),d.jsx(`text`,{x:`164`,y:`80`,children:`Membrane sterol`}),d.jsx(`text`,{x:`164`,y:`98`,fill:_,children:`Amphotericin B`}),d.jsx(`text`,{x:`164`,y:`135`,children:`DNA / RNA`}),d.jsx(`text`,{x:`164`,y:`153`,fill:_,children:`Flucytosine`})]})]})},`Fungal cell wall, membrane and nucleic acid targets`,`Locate each target from the outside in. Caspofungin impairs wall synthesis, amphotericin B binds membrane ergosterol and activated flucytosine disrupts nucleic acid synthesis.`],cholinergic:[function(){return d.jsxs(d.Fragment,{children:[d.jsx(`path`,{d:`M48 6v17C-7 60 20 72 69 72s76-12 21-49V6M9 145h35v-16h10v16h37v-16h10v16h32`,stroke:v,strokeWidth:`3`,fill:`none`}),d.jsx(`circle`,{cx:`69`,cy:`50`,r:`16`,fill:`none`,stroke:_}),[[64,45],[76,50],[64,56],[48,87],[80,82],[68,103],[96,120],[50,121]].map(([e,t])=>d.jsx(`circle`,{cx:e,cy:t,r:`4`,fill:_},e)),d.jsx(`path`,{d:`M86 49h58M86 82h58M102 136h42`,stroke:v}),d.jsxs(`g`,{textAnchor:`start`,children:[d.jsx(`text`,{x:`152`,y:`52`,children:`Storage vesicle`}),d.jsx(`text`,{x:`152`,y:`86`,fill:_,children:`Acetylcholine`}),d.jsx(`text`,{x:`152`,y:`140`,children:`Muscle receptor`})]}),d.jsx(`text`,{x:`69`,y:`167`,children:`Muscle fibre`})]})},`Acetylcholine release from a nerve ending onto a muscle fibre`,`At the motor end plate, a nerve releases acetylcholine from vesicles. It crosses the gap and activates muscle nicotinic receptors (Nm). Acetylcholinesterase rapidly ends the signal.`]};function b({topic:e}){if(!Object.hasOwn(y,e))return null;let[t,n,a]=y[e];return d.jsxs(`figure`,{style:{margin:`1rem 0`,breakInside:`avoid`},children:[d.jsx(`svg`,{viewBox:`0 0 320 175`,role:`img`,"aria-label":n,fill:`var(--text)`,fontSize:`14`,fontWeight:`650`,textAnchor:`middle`,style:{display:`block`,width:`100%`,height:`auto`,maxWidth:480,margin:`0 auto 12px`},children:d.jsx(t,{})}),d.jsx(`figcaption`,{style:{maxWidth:`65ch`,margin:`.75rem auto 0`,color:v,lineHeight:1.6},children:a})]})}var x=`var(--mint)`,S=`var(--muted)`,C={antidepressants:[function(){return d.jsxs(d.Fragment,{children:[d.jsx(`path`,{d:`M12 8H328V31Q328 57 302 57H38Q12 57 12 31Z`,fill:x,fillOpacity:`.1`,stroke:x}),d.jsx(`text`,{x:`170`,y:`32`,children:`Presynaptic terminal`}),d.jsx(`path`,{d:`M12 168V155Q12 142 25 142H315Q328 142 328 155V168Z`,fill:S,fillOpacity:`.14`}),d.jsx(`path`,{d:`M54 56V78L48 72M54 78L60 72`,stroke:x,strokeWidth:`2`,fill:`none`}),[42,78,114,150].map((e,t)=>d.jsxs(`g`,{children:[d.jsx(`circle`,{cx:e,cy:96+t%2*14,r:`4.5`,fill:x}),d.jsx(`path`,{d:`M${e-9} 132q9 20 18 0`,fill:`none`,stroke:S,strokeWidth:`5`})]},e)),d.jsx(`text`,{x:`122`,y:`78`,children:`Serotonin`}),d.jsx(`path`,{d:`M234 43V72M258 43V72`,stroke:x,strokeWidth:`11`,strokeLinecap:`round`}),d.jsx(`text`,{x:`294`,y:`52`,children:`SERT`}),d.jsx(`path`,{d:`M246 117V84M240 90L246 84L252 90`,fill:`none`,stroke:S,strokeDasharray:`4 2`,strokeWidth:`2`}),d.jsx(`rect`,{x:`222`,y:`67`,width:`48`,height:`10`,rx:`5`,fill:`var(--text)`}),d.jsx(`text`,{x:`294`,y:`77`,children:`SSRI`}),d.jsx(`text`,{x:`246`,y:`134`,children:`Uptake ↓`}),d.jsx(`text`,{x:`170`,y:`162`,children:`Receiving cell`})]})},`Serotonin reuptake blockade`,`An SSRI blocks the serotonin transporter (SERT) on the releasing terminal. Serotonin remains available in the cleft for longer, although mood improvement takes time.`],local:[function(){return d.jsxs(d.Fragment,{children:[d.jsx(`text`,{x:`85`,y:`22`,children:`Outside the axon`}),d.jsx(`text`,{x:`245`,y:`22`,children:`Na⁺`}),d.jsx(`path`,{d:`M8 57H332M8 94H332`,stroke:S,strokeWidth:`3`}),d.jsx(`rect`,{x:`8`,y:`59`,width:`324`,height:`33`,fill:S,fillOpacity:`.13`}),d.jsx(`text`,{x:`145`,y:`81`,children:`Membrane`}),d.jsx(`circle`,{cx:`54`,cy:`40`,r:`11`,fill:x,fillOpacity:`.2`}),d.jsx(`text`,{x:`54`,y:`45`,children:`B`}),d.jsx(`path`,{d:`M54 52V114Q54 132 73 132H104L97 126M104 132L97 138M155 132H210Q245 132 245 105`,fill:`none`,stroke:x,strokeWidth:`2`}),d.jsx(`text`,{x:`130`,y:`137`,fill:x,children:`BH⁺`}),d.jsx(`text`,{x:`130`,y:`163`,children:`Inside the axon`}),d.jsx(`rect`,{x:`204`,y:`46`,width:`26`,height:`61`,rx:`9`,fill:x}),d.jsx(`rect`,{x:`260`,y:`46`,width:`26`,height:`61`,rx:`9`,fill:x}),d.jsx(`path`,{d:`M245 29V70L238 63M245 70L252 63`,stroke:S,strokeWidth:`2.5`,fill:`none`}),d.jsx(`rect`,{x:`221`,y:`78`,width:`48`,height:`25`,rx:`10`,fill:`var(--side)`,stroke:x,strokeWidth:`2`}),d.jsx(`text`,{x:`245`,y:`96`,children:`BH⁺`})]})},`Local anaesthetic access to a sodium channel`,`The uncharged base (B) diffuses through the axonal membrane. Its protonated form (BH⁺) binds inside the sodium channel and limits the inward current needed for an impulse.`],adjuncts:[function(){return d.jsxs(d.Fragment,{children:[d.jsx(`rect`,{x:`29`,y:`58`,width:`301`,height:`56`,rx:`4`,fill:x,fillOpacity:`.12`}),d.jsx(`path`,{d:`M29 58H330M29 114H330`,stroke:S,strokeDasharray:`4 4`}),d.jsx(`path`,{d:`M29 12V146H330`,stroke:S,strokeWidth:`1.5`,fill:`none`}),d.jsx(`text`,{transform:`translate(17 80) rotate(-90)`,children:`Drug effect`}),d.jsx(`path`,{d:`M32 140C55 140 49 26 88 26S171 140 204 140S230 79 262 79S297 98 328 117`,stroke:x,strokeWidth:`3`,fill:`none`}),d.jsx(`circle`,{cx:`88`,cy:`26`,r:`5`,fill:x}),d.jsx(`text`,{x:`121`,y:`22`,textAnchor:`start`,children:`Peak dyskinesia`}),d.jsx(`text`,{x:`121`,y:`86`,fill:x,children:`Useful range`}),d.jsx(`text`,{x:`213`,y:`129`,children:`Off`}),d.jsx(`text`,{x:`178`,y:`165`,children:`Time after dosing →`})]})},`Levodopa response across two illustrative doses`,`A high peak can produce involuntary movements. As the effect falls below the useful range, stiffness returns. The second peak illustrates a smoother response within the target range.`],status:[function(){return d.jsxs(d.Fragment,{children:[d.jsx(`circle`,{cx:`78`,cy:`85`,r:`64`,fill:x,fillOpacity:`.08`,stroke:x,strokeWidth:`3`}),Array.from({length:10},(e,t)=>d.jsx(`path`,{d:`M78 26V34`,stroke:x,strokeWidth:`2`,transform:`rotate(${t*36} 78 85)`},t)),d.jsx(`text`,{x:`78`,y:`87`,fontSize:`34`,fill:x,children:`5`}),d.jsx(`text`,{x:`78`,y:`107`,children:`minutes`}),d.jsxs(`g`,{textAnchor:`start`,children:[d.jsx(`text`,{x:`161`,y:`38`,children:`Convulsions persist`}),d.jsx(`text`,{x:`161`,y:`61`,fill:S,children:`or recur without`}),d.jsx(`text`,{x:`161`,y:`82`,fill:S,children:`recovery`}),d.jsx(`path`,{d:`M161 98H324`,stroke:S,strokeDasharray:`4 4`}),d.jsx(`text`,{x:`161`,y:`122`,fill:x,children:`Emergency care`}),d.jsx(`text`,{x:`161`,y:`143`,children:`Benzodiazepine`})]})]})},`Convulsive status emergency threshold`,`Start timing and protect the person immediately. Continuous convulsions for five minutes or repeated seizures without recovery require emergency treatment. Follow the prescribed rescue plan and call for emergency help.`]};function w({topic:e}){if(!Object.hasOwn(C,e))return null;let[t,n,a]=C[e];return d.jsxs(`figure`,{style:{margin:`1rem 0`,breakInside:`avoid`},children:[d.jsx(`svg`,{viewBox:`0 0 340 174`,role:`img`,"aria-label":n,style:{display:`block`,width:`100%`,height:`auto`,maxWidth:480,margin:`0 auto`,fill:`var(--text)`,fontSize:15,fontWeight:700,textAnchor:`middle`},children:d.jsx(t,{})}),d.jsx(`figcaption`,{style:{maxWidth:`65ch`,margin:`.75rem auto 0`,color:S,lineHeight:1.6},children:a})]})}var T=e(),E=[[`Wall`,`Penicillin`,`Inhibits the enzymes that cross-link strands of peptidoglycan. Growing cells lose mechanical support and can rupture.`],[`Membrane`,`Daptomycin`,`Disrupts membrane function in susceptible Gram-positive bacteria. Loss of the electrical gradient interferes with essential cell processes.`],[`Ribosome`,`Doxycycline`,`Binds the small (30S) subunit. Aminoacyl-tRNA cannot enter the A site, so the next amino acid cannot join the peptide.`],[`DNA`,`Ciprofloxacin`,`Traps DNA gyrase or topoisomerase IV on cut DNA. Broken strands accumulate and chromosome replication is disrupted.`],[`Folate`,`Trimethoprim`,`Inhibits bacterial dihydrofolate reductase. The cell loses the reduced folate needed to make thymidylate and purines.`]];function D(){let[e,t]=T.useState(0),[n,a,o]=E[e],s=t=>t===e?`var(--tone)`:`var(--muted)`;return d.jsxs(`figure`,{className:`target-map`,children:[d.jsx(`figcaption`,{children:`Where does the drug act?`}),d.jsxs(`div`,{className:`target-layout`,children:[d.jsxs(`svg`,{viewBox:`0 0 340 220`,role:`img`,"aria-label":`Bacterial cell highlighting `+n,children:[d.jsxs(`g`,{fill:`none`,strokeWidth:`2`,children:[d.jsx(`rect`,{x:`23`,y:`54`,width:`294`,height:`136`,rx:`68`,stroke:s(0),strokeWidth:`8`}),d.jsx(`rect`,{x:`34`,y:`65`,width:`272`,height:`114`,rx:`57`,stroke:s(1),strokeWidth:`4`}),d.jsx(`g`,{stroke:s(3),strokeWidth:`3`,children:d.jsx(`path`,{d:`M128 117 C97 55 222 97 189 135 S115 160 136 116 S209 78 186 142 S98 123 146 98 S223 141 169 155 S116 88 167 115 S169 155 148 138`})}),d.jsx(`g`,{fill:s(2),children:[[76,104],[99,135],[224,98]].map(([e,t])=>d.jsxs(`g`,{transform:`translate(${e} ${t}) rotate(-25)`,children:[d.jsx(`ellipse`,{rx:`12`,ry:`8`}),d.jsx(`ellipse`,{cy:`13`,rx:`10`,ry:`4`})]},e))}),d.jsxs(`g`,{stroke:s(4),children:[d.jsx(`path`,{d:`M214 145 h16 l-5 -5 m5 5 -5 5 M246 145 h16 l-5 -5 m5 5 -5 5`}),[207,239,271].map(e=>d.jsx(`circle`,{cx:e,cy:`145`,r:`5`},e))]})]}),[[55,30,55,62],[168,30,169,65],[288,30,228,92],[141,215,152,152],[248,215,239,151]].map(([e,t,n,a],o)=>d.jsxs(`g`,{fill:s(o),children:[d.jsx(`text`,{x:e,y:t,textAnchor:`middle`,fontSize:`14`,fontWeight:`750`,children:E[o][0]}),d.jsx(`path`,{stroke:s(o),d:`M${e} ${t<100?t+5:t-15} L${n} ${a}`})]},o))]}),d.jsxs(`div`,{children:[d.jsx(`div`,{className:`target-buttons`,role:`group`,"aria-label":`Explore a bacterial target`,children:E.map(([n],a)=>d.jsx(`button`,{className:`control`,"aria-pressed":e===a,onClick:()=>t(a),children:n},n))}),d.jsxs(`div`,{"aria-live":`polite`,children:[d.jsx(`strong`,{children:a}),d.jsx(`br`,{}),o]})]})]})]})}function O(e){return new Map(e.trim().split(/\n\n+/).map(e=>{let[t,...n]=e.split(`
+`);return[t,n]}))}var k=O([`sources
+Pharmacology links a substance to its effects in living systems.
+Identify the active ingredient separately from its formulation and brand.
+Explain each source with an example and a manufacturing consequence.
+Origin|Digoxin comes from foxglove, heparin can be isolated from porcine intestinal tissue, and penicillin was discovered in mould. Fermentation lets manufacturers grow a producing organism under controlled conditions and purify its product.
+Semisynthesis|Amoxicillin retains a penicillin nucleus derived from fermentation. Chemists attach a different side chain, changing properties such as antibacterial spectrum. A semisynthetic medicine therefore combines a biological starting material with chemical modification.
+Reading a label|The generic name identifies the active substance. Strength tells you how much is present per unit. Excipients help determine stability and release. Two tablets containing the same mass of active ingredient may release it at different rates.
+
+routes
+Choose the target site, desired onset and duration before choosing a route.
+Bioavailability (F) measures the fraction reaching systemic circulation unchanged.
+Bypassing the gut can prevent degradation and reduce first-pass loss.
+First-pass reasoning|A drug can cross the intestinal wall yet have low systemic availability. If 80% enters portal blood and the liver extracts half on the first pass, only 40% of the original dose reaches systemic blood unchanged.
+Speed versus persistence|A soluble IV preparation reaches blood immediately. A poorly soluble IM suspension dissolves gradually at the injection site. The slow release can prolong action even when the circulating drug itself is cleared quickly.
+Local delivery|An inhaler deposits drug on airway surfaces, limiting the amount needed for bronchodilation. Poor coordination sends more into the mouth and less into the lungs. Technique can therefore explain an apparently ineffective medicine.
+
+disposition
+Volume of distribution (Vd) links drug amount to plasma concentration.
+Clearance (CL) measures the volume of plasma cleared per unit time.
+For linear one-compartment kinetics, half-life equals 0.693 × Vd ÷ CL.
+Apparent volume|If 500 mg in the body gives a plasma concentration of 5 mg/L, Vd is 100 L. This calculated volume can exceed body water because tissue binding leaves little drug measurable in plasma.
+Predict accumulation|Halving clearance at unchanged Vd doubles the half-life. With linear kinetics and an unchanged input rate, average steady-state concentration also doubles. The initial loading requirement can stay the same while the maintenance requirement falls.
+Approach to steady state|With constant input from zero, each half-life closes half the remaining gap. Concentration reaches 50%, 75%, 87.5% and about 94% of its plateau after successive half-lives. Saturable elimination invalidates this simple prediction.
+
+monitoring
+Use a concentration when it can change a treatment decision.
+Interpret the result against the time of sampling and the clinical picture.
+Free drug can rise while total concentration appears reassuring.
+When a level helps|A useful assay measures exposure that predicts benefit or harm better than dose alone. Routine levels add little when the effect is easily measured directly, as with blood pressure during ordinary antihypertensive therapy.
+Sampling error|A sample taken during early distribution may overstate the concentration after equilibration. Digoxin enters tissues slowly, so a sample shortly after ingestion can appear misleadingly high. Check the assay’s recommended sampling window before interpreting it.
+Binding example|Phenytoin binds extensively to albumin. With low albumin, a greater fraction circulates unbound. A low total concentration can coexist with ataxia and nystagmus. A directly measured free concentration can clarify the discrepancy.
+
+metabolism
+Biotransformation may terminate action, activate a precursor or generate toxicity.
+Many oxidative reactions use CYP enzymes in smooth endoplasmic reticulum.
+Predict an interaction by tracing which molecule produces the effect.
+Microsomal oxidation|A CYP enzyme receives electrons from NADPH through a reductase. In a typical hydroxylation, one oxygen atom enters the substrate while the other forms water. The exposed hydroxyl group can then accept a conjugate.
+Beyond the microsome|Plasma esterases can hydrolyse drugs before hepatic metabolism. Cytosolic enzymes carry out many conjugations. Glucuronidation is an important exception because its transferases reside in the endoplasmic reticulum.
+Time course|Induction often requires synthesis of additional enzyme protein. Its effects build gradually and can persist after withdrawal while protein is degraded. Consequently, the concentration of an active substrate may rise several days after its inducer is stopped.
+
+interactions
+Locate the interaction before administration, during disposition or at the site of effect.
+Predict the direction of change in exposure and clinical effect separately.
+Stopping an interacting medicine can be as important as starting one.
+Warfarin example|S-warfarin is cleared largely through CYP2C9. Inhibition by fluconazole can increase anticoagulation and raise the INR. The clinical effect evolves as existing clotting factors disappear, so the first measurement may miss the full change.
+Different mechanism|An NSAID can damage gastric mucosa and impair platelet function. Bleeding risk with warfarin can therefore rise even if the INR stays unchanged. INR reflects coagulation factor activity and cannot capture every cause of bleeding.
+Useful interaction|Probenecid competes for proximal tubular secretion of penicillin. Less penicillin enters urine by this route, prolonging systemic exposure. This example shows how a predictable interaction can sometimes be used intentionally.
+
+receptors
+Affinity describes binding. Efficacy describes the capacity to generate a response.
+A receptor couples molecular recognition to a change in cell function.
+The signalling pathway helps predict onset and duration.
+Milliseconds|At a nicotinic acetylcholine receptor, agonist binding opens a cation channel. Inward current depolarises the motor end plate. The receptor and ion channel belong to the same molecular complex, allowing a rapid response.
+Seconds to minutes|A β₂ receptor activates Gs, which stimulates adenylyl cyclase and increases cyclic AMP. Downstream signalling promotes airway smooth muscle relaxation. By contrast, the insulin receptor uses intrinsic tyrosine kinase activity to recruit intracellular signalling proteins.
+Hours and beyond|Glucocorticoids cross the cell membrane and bind intracellular receptors. The complex changes gene transcription. New protein synthesis helps explain why major anti-inflammatory effects develop gradually and can persist after plasma concentrations fall.
+
+response
+A graded curve measures response magnitude in one preparation.
+A quantal curve measures the fraction of a population reaching a defined endpoint.
+Compare EC₅₀ horizontally and maximal effect vertically on the same axes.
+Reading a graph|Suppose A reaches half its own maximum at 2 units and B at 10. A is five times as potent by EC₅₀. If B reaches a higher plateau, B still has greater maximal efficacy in that preparation.
+Partial agonism|A partial agonist can stimulate an unoccupied receptor population. In the presence of a full agonist, it competes for binding but produces less activation per occupied receptor. The overall response can fall.
+Therapeutic index|Divide the median toxic dose (TD₅₀) by the median effective dose (ED₅₀) for specified population endpoints. A ratio of 10 describes the separation of medians. Individual patients can still experience toxicity within the effective dose range.
+
+reactions
+An adverse event follows exposure. An adverse reaction implies suspected causation.
+Distinguish predictable toxicity from immune injury using timing and phenotype.
+Anaphylaxis can present with airway compromise or shock even without a rash.
+Immediate reactions|In IgE-mediated allergy, antigen cross-links IgE on mast cells. Released mediators produce wheeze, urticaria, vasodilation and capillary leak. Suspected anaphylaxis requires emergency care and prompt intramuscular adrenaline. Antihistamines cannot reverse shock.
+Other immune patterns|Type II reactions involve antibodies against cell-associated antigens (immune haemolysis). Type III reactions involve immune complexes (serum sickness). Type IV reactions involve T cells (contact dermatitis). These mechanisms help explain why reactions can first appear days after exposure.
+Causality|Improvement after withdrawal supports a drug cause, although spontaneous recovery can mimic it. Review previous exposures, competing illnesses and other medicines. A deliberate repeat exposure after a severe reaction can be dangerous.
+
+toxicity
+Stabilisation takes priority over identifying the poison.
+A toxidrome is a pattern of findings that suggests a shared mechanism.
+Early absence of symptoms can conceal evolving organ injury.
+Pattern recognition|Both sympathomimetic and antimuscarinic poisoning can cause agitation, dilated pupils and tachycardia. Sweating favours sympathomimetic excess. Dry skin, reduced bowel sounds and urinary retention favour muscarinic blockade. Mixed exposures can blur these patterns.
+Antidote logic|Acetylcysteine helps restore glutathione after paracetamol overdose, limiting injury from its reactive metabolite. Fomepizole inhibits alcohol dehydrogenase, slowing conversion of methanol or ethylene glycol into toxic metabolites. One supports detoxification while the other blocks toxic activation.
+Limits of charcoal|Activated charcoal adsorbs selected substances still in the gut. It binds alcohols, iron and lithium poorly. Aspiration can cause serious harm, so use depends on substance, timing and airway safety under specialist guidance.
+
+genetics
+Inherited variation can affect drug clearance, activation or tissue vulnerability.
+Low enzyme activity has different consequences for active drugs and prodrugs.
+Genotype is one predictor alongside organ function and interacting medicines.
+Opposite predictions|A CYP2D6 poor metaboliser produces little morphine from codeine and may obtain inadequate analgesia. An ultrarapid metaboliser can generate high morphine concentrations and develop respiratory depression. A strong enzyme inhibitor can reduce activation even with a normal genotype.
+Red cell vulnerability|G6PD generates NADPH needed to maintain reduced glutathione. Oxidant stress can therefore damage haemoglobin and red cell membranes in deficient individuals. Dark urine, pallor and jaundice suggest haemolysis after a trigger.
+Testing pitfall|During acute haemolysis, the most vulnerable older cells disappear first. Remaining young red cells have higher enzyme activity and can give a deceptively normal G6PD result. Repeat assessment after recovery may be needed.
+
+dependence
+Tolerance can reflect faster clearance or weaker target response.
+Physical dependence becomes evident when exposure falls abruptly.
+Withdrawal symptoms often reveal the body’s compensatory response.
+Two mechanisms|Repeated enzyme induction can lower the concentration achieved by a fixed dose (pharmacokinetic tolerance). Receptor desensitisation can weaken the effect despite an unchanged concentration (pharmacodynamic tolerance). Measuring exposure helps separate these mechanisms.
+Rapid loss of response|Tachyphylaxis describes rapidly declining responses to repeated administration. Indirect sympathomimetics such as ephedrine release stored noradrenaline. Closely spaced doses can temporarily deplete the readily releasable pool, weakening the next response.
+Unequal adaptation|Tolerance to opioid analgesia may develop more readily than tolerance to constipation. After abstinence, tolerance to respiratory depression can diminish. Resuming a previously tolerated amount may then cause fatal respiratory depression, a key reason to address overdose prevention during recovery.
+
+essential
+An essential medicines list turns population health priorities into purchasing choices.
+Selection considers clinical benefit, preventable harm, feasibility and total cost.
+Promotional claims need a fair comparator and an absolute measure of benefit.
+From evidence to access|A medicine may perform well in trials yet require refrigeration or laboratory monitoring that a clinic cannot reliably provide. Selection should include the formulation, level of care and resources needed to deliver the expected benefit safely.
+Read the denominator|Imagine a one-year trial in which events fall from 4 in 100 to 3 in 100. A brochure may highlight a 25% relative reduction. The absolute reduction is one percentage point, equivalent to treating 100 similar people for one year to prevent one event on average.
+Audit the claim|Check whether the trial measured patient outcomes or a surrogate marker. Look for comparable doses, complete adverse event reporting and follow-up long enough to detect important harms.
+
+selection
+A personal drug is a preferred choice for a defined clinical problem.
+Compare drug classes first, then select a preparation and regimen.
+Verify that the choice still fits the individual before prescribing.
+Set the endpoint|For uncomplicated fever with distress, the immediate goal may be improved comfort and oral intake. Normalising every temperature reading is a poor substitute for assessing the underlying illness and checking for danger signs.
+Compare alternatives|Paracetamol provides analgesia and antipyresis with little anti-inflammatory activity. Ibuprofen adds anti-inflammatory action but raises gastrointestinal and renal concerns, especially with dehydration. The value of that additional action depends on the treatment objective.
+Recheck the choice|An apparently suitable paracetamol plan may duplicate a combination cold remedy. Review every active ingredient and relevant liver history. Agree on signs of improvement, when to reassess and which worsening symptoms should prompt earlier evaluation.
+
+prescribing
+Dose is the amount given each time. Strength describes the product supplied.
+Distinguish a weight-based daily total from a weight-based single dose.
+Make instructions understandable to the dispenser and the person taking the medicine.
+Calculation exercise|For a fictional liquid containing 100 mg in 5 mL, the concentration is 20 mg/mL. A prescribed 60 mg dose occupies 3 mL. Two doses daily for five days require 30 mL in total. Check by multiplying volume by concentration.
+Prevent decimal errors|Write 0.5 mg because the decimal point in .5 mg can be missed. Write 5 mg because 5.0 mg can be misread as 50 mg. Write micrograms in full to prevent confusion with milligrams.
+Pregnancy review|Establish gestational age and treatment urgency. Exposure during organ formation can affect structure, while later exposure may alter growth or neonatal adaptation. Check medicine-specific evidence and the consequences of leaving maternal disease untreated.
+
+counselling
+Start by asking what the person already understands and what worries them.
+Use familiar terms and connect each instruction to a daily activity.
+Confirm understanding with teach-back and practical demonstration.
+Explain the benefit|A preventive medicine may have no immediately perceptible effect. Explain how progress will be measured and when it will be reviewed. Ask about practical barriers such as shift work, cost, swallowing difficulty and access to refills.
+Demonstrate a skill|For a liquid medicine, show the dose mark on an oral syringe and ask the learner to draw up the intended volume. Check that the syringe scale matches the written instructions. Household teaspoons vary considerably in capacity.
+Close the visit|Ask, “How will you take this when you get home?” If the answer reveals confusion, explain it differently and check again. Provide a written plan distinguishing expected effects, problems needing review and emergencies such as sudden breathing difficulty.
+
+antimicrobials
+β-lactams weaken the cell wall. Polymyxins damage the membrane beneath it.
+Tetracyclines and aminoglycosides act on 30S. Macrolides and linezolid act on 50S.
+Bacteriostatic drugs inhibit growth. Bactericidal drugs kill susceptible bacteria under the conditions tested.
+Selective toxicity|Human cells lack peptidoglycan. Blocking its assembly weakens a growing bacterial wall while sparing that specific host target. Mycoplasma lacks a cell wall altogether, so a β-lactam has no useful target even at high exposure.
+Ribosome contrast|The bacterial 70S ribosome contains 30S and 50S subunits. Tetracyclines interrupt delivery of the next amino acid and usually arrest growth. Aminoglycosides distort decoding, producing abnormal proteins and contributing to bacterial killing despite acting on the same subunit.
+Read a culture result|The minimum inhibitory concentration (MIC) is the lowest tested concentration preventing visible growth under standard conditions. Demonstrating killing requires a separate viability assessment. Neither measurement alone establishes that adequate exposure will occur at the infected site.
+
+stewardship
+Empirical therapy targets likely pathogens while evidence is pending.
+Definitive therapy uses the organism, susceptibility result and clinical response.
+A new infection during treatment requires a fresh diagnosis.
+Selection pressure|Antibiotics suppress susceptible organisms and leave resistant populations with less competition. Exposure for a viral illness can therefore select resistant gut organisms without providing a corresponding benefit to the patient.
+Interpreting cultures|Bacteria in a sample can represent contamination, colonisation or invasive infection. A positive urine culture in a person without urinary symptoms often represents asymptomatic bacteriuria. Important exceptions where treatment may be indicated include pregnancy and selected invasive urological procedures.
+Failure analysis|Persistent fever despite an apparently active agent may reflect an undrained abscess, poor tissue penetration or an incorrect diagnosis. Recheck these possibilities before broadening treatment. New watery diarrhoea after antibiotic exposure raises a different question about C. difficile infection.
+
+sulfonamides
+Sulfonamides mimic PABA and interrupt bacterial folate synthesis.
+Trimethoprim limits regeneration of tetrahydrofolate at a later step.
+Sequential blockade restricts the supply of building blocks for DNA.
+Selective toxicity|Humans obtain folate from the diet and lack dihydropteroate synthase. Human cells do contain dihydrofolate reductase, but trimethoprim has much greater affinity for the bacterial enzyme. This selectivity becomes less protective at high exposure or with pre-existing folate deficiency.
+Why combine them|Sulfonamides reduce the supply of dihydrofolate while trimethoprim restricts use of what remains. The combination can produce greater inhibition than either component alone. Altered target enzymes or increased PABA production can weaken this effect.
+Potassium warning|Trimethoprim can reduce distal nephron sodium entry through epithelial sodium channels. The resulting fall in potassium secretion explains hyperkalaemia risk, especially with impaired renal function or another drug that promotes potassium retention.
+
+gram-negative
+Gram-negative activity requires entry across an outer membrane and survival inside it.
+Pseudomonas needs specific consideration when selecting empirical coverage.
+Aminoglycosides depend on energy-dependent entry and show concentration-dependent killing.
+Three barriers|A porin change reduces incoming drug, an efflux pump removes drug that enters, and a periplasmic β-lactamase can hydrolyse it before it reaches a penicillin-binding protein. Several barriers may operate in the same isolate.
+Aminoglycoside example|Gentamicin and amikacin bind the 30S subunit and promote misreading. Their polar structure limits oral absorption, and renal elimination makes accumulation likely when filtration declines. Monitoring is important because cochlear or vestibular injury can persist after treatment.
+Fluoroquinolone comparison|Ciprofloxacin inhibits bacterial DNA topoisomerases and has activity against some susceptible Pseudomonas isolates. Moxifloxacin lacks reliable antipseudomonal activity. Class membership alone cannot predict coverage, and resistance can emerge through target changes or efflux.
+
+penicillins
+The β-lactam ring reacts with enzymes that cross-link growing cell walls.
+Side chains influence acid stability, bacterial entry and susceptibility to hydrolysis.
+For penicillins, time above the MIC is a key predictor of activity.
+Structure and delivery|Penicillin G is acid labile, making oral exposure unreliable. Penicillin V has greater acid stability. Benzathine penicillin G forms a slowly absorbed intramuscular depot, giving prolonged low concentrations that are unsuitable for infections requiring high cerebrospinal fluid exposure.
+Resistance logic|A β-lactamase opens the ring before the drug reaches its target. Clavulanate can inhibit selected enzymes. An altered target such as PBP2a in MRSA still binds most β-lactams poorly even when hydrolysis is prevented.
+Allergy history|Ask how soon symptoms began and whether there were hives, breathing difficulty, blistering or organ injury. Isolated nausea suggests intolerance. An immediate systemic reaction or severe delayed skin reaction changes future antibiotic decisions substantially.
+
+cephalosporins
+Use generation to organise examples, then learn the exceptions by name.
+Access to the infected compartment matters as much as in-vitro activity.
+Check for intrinsic gaps such as Enterococcus and Listeria.
+Within one generation|Ceftriaxone and ceftazidime are both third-generation agents. Ceftriaxone is useful against susceptible pneumococci, whereas ceftazidime adds antipseudomonal activity and has weaker Gram-positive coverage. Substituting one for the other can leave the likely pathogen untreated.
+Meningitis reasoning|Inflammation increases penetration of selected drugs across the blood–brain barrier. Cefotaxime and ceftriaxone can attain useful cerebrospinal fluid levels against susceptible organisms. When Listeria is a concern, their intrinsic spectrum gap still requires separate consideration.
+Elimination and harm|Many cephalosporins rely heavily on renal clearance. Accumulated cefepime can cause confusion, myoclonus or seizures. Ceftriaxone also undergoes biliary excretion and can precipitate with calcium in bile, producing reversible sludge.
+
+tetracyclines
+Tetracyclines occupy the 30S A site and prevent addition of new amino acids.
+Intracellular distribution helps explain activity against rickettsiae and chlamydiae.
+Chelation links impaired gut absorption with deposition in mineralising tissues.
+Translation sequence|Normally a charged transfer RNA enters the acceptor site with its amino acid. Blocking that entry deprives the growing chain of its next residue. Translation pauses without the decoding errors characteristic of aminoglycosides.
+Resistance mechanisms|An efflux pump lowers the concentration reaching the ribosome. A ribosomal protection protein instead helps translation continue despite drug exposure. Both mechanisms reduce activity even when the organism possesses the usual 30S target.
+Choosing a member|Older tetracycline depends substantially on renal elimination. Doxycycline has significant intestinal elimination and is less prone to accumulation in renal impairment. When counselling, distinguish reduced absorption with mineral supplements from local oesophageal injury when a capsule lodges after swallowing.
+
+anaerobes
+Suspect anaerobes when infection follows mucosal disruption into poorly oxygenated tissue.
+Low oxygen favours metronidazole activation and limits aminoglycoside uptake.
+Abscess drainage can be decisive even when the organism is susceptible.
+Where to look|A perforated bowel can seed both facultative Gram-negative bacilli and obligate anaerobes such as Bacteroides fragilis. Tissue necrosis and reduced perfusion favour anaerobic growth. Gas or foul odour may provide clues, but their absence cannot exclude infection.
+Specimen quality|Deep aspirate or tissue collected with appropriate anaerobic transport preserves organisms vulnerable to oxygen. A superficial swab may capture colonising flora and miss the organisms driving a deep infection.
+Compare options|Metronidazole damages DNA after reductive activation. Clindamycin inhibits translation at 50S and covers some oral anaerobes, but resistance limits its reliability against B. fragilis. Its association with C. difficile colitis also matters when weighing alternatives.
+`,`antivirals
+Aciclovir depends on a herpes enzyme for its first activation step.
+HIV reverse transcriptase makes DNA, integrase inserts it and protease enables maturation.
+A falling HIV RNA level indicates suppression. Latent infection can persist.
+Selective activation|In HSV-infected cells, viral thymidine kinase starts phosphorylation. The active triphosphate competes with dGTP and lacks the group needed to extend DNA. Loss of viral kinase activity can therefore confer resistance even when the polymerase remains susceptible.
+Two routes to one target|Lamivudine mimics a nucleoside and tenofovir a nucleotide. Their active forms interrupt DNA elongation. Efavirenz binds a separate pocket on HIV-1 reverse transcriptase and changes its shape without entering the DNA strand.
+Why combine drugs?|A resistant variant that survives one drug may still be susceptible to another. For example, dolutegravir plus two active nucleoside or nucleotide analogues puts pressure on two separate replication steps. Missed doses and interactions can undermine that protection.
+
+malaria
+Blood-stage parasites produce the fever and organ complications of falciparum malaria.
+Travel prophylaxis depends on destination, resistance and individual risk.
+Severe malaria requires urgent parenteral therapy even if the patient can swallow.
+Prevention window|Doxycycline chiefly suppresses blood stages, so protection must continue while parasites can still emerge from the liver after travel. Atovaquone–proguanil also acts on developing liver stages of falciparum and has a shorter post-travel course.
+Why pair drugs?|Artemisinin derivatives act rapidly but disappear rapidly. In artemether–lumefantrine, lumefantrine persists to clear residual parasites. Reduced susceptibility to the partner drug compromises cure even after an early improvement in fever.
+Recurrence vocabulary|Survival of the original blood infection causes recrudescence. A new mosquito inoculation causes reinfection. Relapse from dormant liver forms occurs in vivax and ovale malaria. Primaquine can cause oxidative haemolysis in G6PD deficiency, so radical cure requires assessment of enzyme activity.
+
+parasites
+Microfilariae circulate in blood while adult lymphatic filariae inhabit lymphatic vessels.
+Coexisting filarial infections can change the safety of population treatment.
+Visceral leishmaniasis involves macrophages in the spleen, liver and marrow.
+Transmission versus disability|Lowering circulating microfilariae reduces the chance that mosquitoes acquire the parasite. Established lymphatic damage can persist after parasite clearance. Skin care, management of secondary infection and lymphoedema care therefore address a separate source of morbidity.
+Inflammatory reactions|Rapid killing of microfilariae may provoke fever and itching. Diethylcarbamazine can provoke serious ocular inflammation in onchocerciasis. Heavy Loa loa microfilaraemia raises the risk of neurological complications with certain microfilaricides, including ivermectin.
+Why a liposomal drug?|The macrophage system takes up lipid particles, helping deliver amphotericin B to infected tissues. The drug binds parasite membrane sterols. Liposomal delivery reduces renal exposure compared with conventional amphotericin, yet potassium loss and kidney injury remain possible.
+
+cancer
+S-phase cells are particularly vulnerable to depletion of DNA precursors.
+Folinic acid bypasses the enzyme blocked by methotrexate.
+Delayed renal clearance prolongs exposure and can turn a planned course into severe toxicity.
+Tissues at risk|Marrow progenitors and intestinal crypt cells also divide rapidly. Damage explains the combination of infection risk from neutropenia, bleeding from thrombocytopenia and painful mucosal ulceration. Different cell turnover times mean these effects may emerge after the infusion ends.
+A cycle of toxicity|Methotrexate and its metabolites can precipitate in acidic urine. Tubular injury impairs drug elimination, which increases systemic exposure and further injury. Rising creatinine and a concentration above the expected time curve are therefore linked warning signs.
+Match protection to injury|Leucovorin restores usable folates during methotrexate rescue. Mesna instead supplies a sulfhydryl group that binds the reactive metabolite acrolein in urine during ifosfamide treatment. Each protects against a particular mechanism of injury.
+
+immunosuppression
+Ciclosporin and tacrolimus both reduce production of IL-2.
+Sirolimus interferes with the proliferative response to IL-2.
+Rising creatinine in a transplant recipient requires assessment for both drug toxicity and rejection.
+Follow the signal|T-cell receptor activation raises intracellular calcium. Calcineurin then removes phosphate from NFAT, allowing this transcription factor to enter the nucleus. The ciclosporin–cyclophilin complex interrupts that step and reduces cytokine transcription.
+Compare binding partners|Tacrolimus binds FKBP12 to inhibit calcineurin. Sirolimus binds the same intracellular protein but the complex inhibits mTOR instead. The shared binding partner alone cannot predict which stage of T-cell activation the drug affects.
+Predict an interaction|Clarithromycin inhibits CYP3A and can raise ciclosporin exposure, worsening renal vasoconstriction and hypertension. Rifampicin induces metabolism and can reduce immunosuppression. Changes in concurrent treatment warrant specialist review of concentrations and graft function.
+
+nsaids
+Prostaglandins sensitise pain endings and help maintain renal and gastric protection.
+Aspirin’s platelet effect persists for the life of the affected platelet.
+COX-2 selectivity reduces some gastrointestinal toxicity while renal and vascular risks remain.
+Why inflamed tissue hurts|PGE₂ lowers the activation threshold of peripheral pain fibres. Suppressing its synthesis reduces the exaggerated response to pressure or movement. This explains why an NSAID can ease a swollen joint without correcting the underlying autoimmune process.
+Predict kidney injury|During volume depletion, local prostaglandins help dilate the afferent arteriole. NSAID exposure removes this support. A diuretic can worsen volume depletion and an ACE inhibitor can lower efferent resistance, further reducing glomerular filtration pressure.
+Explain ulceration|Loss of mucosal prostaglandins reduces mucus, bicarbonate and blood flow. Aspirin also impairs platelet aggregation, so an existing lesion can bleed more readily. Taking tablets with food may ease dyspepsia but cannot eliminate ulcer risk.
+
+gout
+Treat the painful inflammatory flare and the underlying urate excess as separate problems.
+Colchicine reduces neutrophil activity without lowering serum urate.
+A normal serum urate during a flare cannot exclude gout.
+From crystal to pain|Macrophages ingest monosodium urate crystals, activating the inflammasome and releasing IL-1β. Recruited neutrophils amplify swelling and tenderness. Colchicine disrupts microtubule assembly, impairing the migration and activity of these inflammatory cells.
+Why prevention takes time|Xanthine oxidase normally converts hypoxanthine to xanthine and then to uric acid. Inhibiting this enzyme lowers new urate production. Existing deposits dissolve slowly and early mobilisation can trigger flares, explaining temporary anti-inflammatory prophylaxis when starting urate lowering.
+Interaction to remember|Xanthine oxidase also inactivates mercaptopurine, an active product of azathioprine. Combining these medicines with a xanthine oxidase inhibitor can cause profound marrow suppression. Check for thiopurines before selecting preventive therapy.
+
+dmards
+Persistent synovitis can damage cartilage and bone despite adequate pain relief.
+Methotrexate for rheumatoid arthritis is generally taken once weekly.
+The target of treatment is remission or low disease activity, assessed repeatedly.
+Bridge versus maintenance|Glucocorticoids can quickly suppress swollen joints while a conventional disease-modifying drug takes effect. Prolonged glucocorticoid exposure increases infection, osteoporosis and metabolic risk. Joint counts, function and inflammatory markers help judge response beyond the immediate change in pain.
+Weekly dosing safety|Specify a single day of the week. New mouth ulcers, bruising or fever may signal methotrexate toxicity. Impaired renal clearance or additional antifolate exposure from trimethoprim can increase risk even at previously tolerated doses.
+Why screen for tuberculosis?|TNF helps maintain granulomas containing mycobacteria. Blocking it can release this restraint and allow latent infection to reactivate. A negative symptom history alone cannot rule out latent infection before starting a TNF inhibitor.
+
+blockade
+An agonist and an antagonist can both produce flaccid paralysis by different mechanisms.
+Train-of-four fade suggests competitive blockade or a phase II depolarising block.
+A paralysed patient may be fully conscious and able to feel pain.
+Normal transmission|Acetylcholine briefly opens nicotinic channels at the motor end plate. The resulting local potential recruits voltage-gated sodium channels to start a muscle action potential. Rapid acetylcholine hydrolysis allows the membrane to reset for the next impulse.
+Two ways to fail|Rocuronium reduces the number of available receptors so the potential may never reach threshold. Succinylcholine initially reaches threshold, but sustained depolarisation prevents sodium channels recovering from inactivation. This explains the initial visible twitching with succinylcholine.
+Locate the effect|Baclofen reduces spinal excitatory transmission and can ease spasticity. Dantrolene acts beyond the neuromuscular junction, reducing calcium release inside the muscle fibre. Neither mechanism depends on competing for the end-plate receptor.
+
+succinylcholine
+A brief depolarising block can become prolonged when plasma enzyme activity is low.
+Established denervation or major burns can greatly increase potassium release.
+Ventilation and adequate anaesthesia must continue throughout unexpected paralysis.
+Two different enzymes|Junctional acetylcholinesterase rapidly removes acetylcholine but poorly hydrolyses succinylcholine. The drug diffuses away from the junction and is broken down by plasma butyrylcholinesterase. An inherited enzyme variant may first become apparent as prolonged apnoea after anaesthesia.
+Interpreting a dibucaine number|Dibucaine inhibits typical plasma cholinesterase strongly. A low percentage of inhibition suggests an atypical enzyme. Measuring total enzyme activity separately helps distinguish altered enzyme quality from a reduced quantity of normal enzyme.
+Potassium versus heat|Depolarisation permits potassium efflux through many extra receptors after denervation. Malignant hyperthermia has a different mechanism involving uncontrolled muscle calcium release. Rising expired carbon dioxide and rigidity can precede marked fever during this anaesthetic emergency.
+
+pancuronium
+Pancuronium blocks muscle nicotinic receptors without activating them.
+Long duration and renal elimination make residual paralysis a concern.
+Cardiac vagal blockade can increase heart rate during anaesthesia.
+From receptor to twitch|A normal motor impulse releases more acetylcholine than is usually needed for contraction. As pancuronium occupies increasing numbers of receptors, this safety margin shrinks. Eventually the local depolarisation cannot initiate a propagated muscle action potential.
+Compare aminosteroids|Pancuronium acts for longer and has more prominent vagolytic effects than vecuronium. Rocuronium has a comparatively fast onset. These differences influence the choice of agent when rapid airway control, stable heart rate or predictable recovery is important.
+Why weakness can persist|Renal impairment slows elimination. Magnesium and aminoglycosides can also reduce acetylcholine release and intensify weakness. Visible breathing may return before pharyngeal strength, so unaided respiratory movement alone cannot establish safe recovery.
+
+reversal
+Neostigmine raises junctional acetylcholine and requires some spontaneous recovery.
+Glycopyrrolate limits unwanted muscarinic stimulation during reversal.
+A quantitative train-of-four ratio of at least 0.9 is a recovery criterion.
+Read the trace|Four stimuli are delivered to a peripheral motor nerve. Compare the fourth twitch amplitude with the first. Four visible twitches can still conceal significant residual block, for example when the fourth response is only 60% as strong as the first.
+Why reversal has a ceiling|Once acetylcholinesterase is extensively inhibited, further neostigmine provides little extra acetylcholine. In deep competitive block too few receptors are available. In phase I depolarising block, more agonist activity can sustain the problem.
+A different strategy|Sugammadex encapsulates free rocuronium or vecuronium in plasma. This favours movement of blocker away from the junction without raising acetylcholine. Its specificity explains why the same approach does not reverse atracurium or succinylcholine.
+
+myasthenia
+Fatigable weakness reflects impaired transmission at the motor end plate.
+Pyridostigmine improves transmission while immune therapy addresses ongoing injury.
+New difficulty swallowing, weak cough or breathlessness may signal impending crisis.
+Why repetition matters|In common antibody-positive disease, fewer functional acetylcholine receptors remain and junctional folds are damaged. The normal decline in transmitter release during repeated activity can then drop some end-plate potentials below threshold. Ptosis may worsen during sustained upward gaze.
+Two causes of worsening weakness|Disease progression and excessive cholinesterase inhibition can both impair strength. Profuse salivation, diarrhoea, small pupils and fasciculations suggest cholinergic excess. Respiratory deterioration needs urgent assessment before changing medication.
+Match treatment to timing|Plasma exchange removes circulating pathogenic antibodies. IV immunoglobulin modifies immune activity. Both can act faster than maintenance agents such as azathioprine. Their benefit is temporary, so longer-term disease control remains a separate goal.
+
+antihistamines
+H1 signalling contributes to the wheal, flare and itch of urticaria.
+Brain penetration predicts much of the difference in sedation between agents.
+Anaphylaxis with breathing or circulatory compromise requires immediate IM adrenaline.
+Explain the skin response|Histamine increases permeability of small venules, allowing plasma to enter tissue and form the raised wheal. Vasodilation and sensory nerve reflexes contribute to surrounding redness. Stimulation of sensory endings produces itch.
+Inverse agonism|H1 receptors can signal spontaneously. An inverse agonist favours their inactive state. It can reduce responses to released histamine while other mediators, such as leukotrienes, continue to act. This helps explain incomplete relief of nasal obstruction.
+Choosing by task|Promethazine enters the brain and dampens vestibular signals, which can help motion sickness but impairs alertness. Fexofenadine has little central activity and better suits daytime allergy. Older adults are especially vulnerable to confusion and falls with sedating antimuscarinic agents.
+
+antifungals
+Polyenes bind existing membrane sterol while azoles impair its production.
+Echinocandins weaken the glucan wall, a structure absent from human cells.
+Infection site, fungal species and host immunity all influence drug selection.
+Target versus toxicity|Fungal membranes contain ergosterol while human membranes contain cholesterol. Amphotericin B preferentially binds ergosterol, yet incomplete selectivity contributes to host injury. Renal tubular dysfunction can cause potassium and magnesium wasting even before major changes in filtration.
+Why tissue access matters|Swallowed nystatin has negligible systemic absorption, which suits local exposure in oral candidiasis. A bloodstream infection requires an agent that reaches the circulation. Echinocandins are useful in candidemia but have poor urinary concentrations for bladder infection.
+Combination example|Amphotericin B and flucytosine can be combined during induction for cryptococcal meningitis. Flucytosine resistance emerges readily during monotherapy. Reduced kidney function increases flucytosine exposure and the risk of marrow toxicity, linking renal monitoring to blood counts.
+
+leprosy
+Multidrug therapy combines rapid bacterial killing with protection against resistance.
+New nerve pain or weakness needs urgent assessment even during effective treatment.
+Dapsone can impair oxygen delivery through both haemolysis and methaemoglobinaemia.
+Classify before counting months|Under WHO operational criteria, one to five lesions without demonstrated bacilli or nerve involvement generally indicate paucibacillary disease. More extensive lesions, nerve involvement or bacilli on a slit-skin smear support multibacillary classification. Apply the current national programme criteria.
+Reaction or relapse?|A type 1 reaction may acutely inflame existing lesions and nerves. Type 2 reaction (erythema nodosum leprosum) often presents with tender new nodules and systemic symptoms. Immune reactions can occur after bacterial killing and do not alone establish resistance.
+Counselling by colour|Rifampicin can turn tears and urine orange. Clofazimine darkens skin over time. In contrast, blue lips or unexplained breathlessness during dapsone exposure warrant urgent evaluation for oxidised haemoglobin that cannot carry oxygen normally.
+
+scabies
+Scabies mites burrow into superficial skin. Head lice live on scalp hair.
+Permethrin preparations for scabies and lice differ in concentration and use.
+New burrows are more suggestive of active scabies than persistent itch alone.
+Why contacts matter|Itching largely reflects hypersensitivity to mite products. Symptoms can take several weeks to appear after a first infestation. An apparently well household contact can therefore carry mites and reinfest someone who has completed treatment.
+Explain the repeat application|A few eggs may survive the initial exposure. Appropriately timed retreatment targets newly hatched mites. Before assuming resistance, check whether hands were washed without reapplication, areas under nails were missed or close contacts remained untreated.
+Recognise high burden|Crusted scabies may cause extensive thick scale with surprisingly little itch. Large mite numbers increase spread through bedding and contact. Specialist management often combines oral ivermectin with topical therapy and measures to improve penetration through crusts.
+
+psoriasis
+Plaques reflect immune-driven inflammation with accelerated epidermal turnover.
+Skin thickness, treated area and vehicle all influence topical steroid exposure.
+Vitamin D analogues can help control plaques while limiting steroid exposure.
+Why plaques form|IL-23 sustains immune cells that release IL-17, a signal that drives skin inflammation. Keratinocytes proliferate rapidly and mature abnormally. Accumulated surface cells produce scale while dilated vessels and inflammation contribute to redness.
+Pair actions|A topical corticosteroid reduces inflammatory signalling. Calcipotriol binds the vitamin D receptor and helps regulate keratinocyte proliferation and differentiation. Their complementary effects explain combined preparations for suitable plaque sites. Calcipotriol may irritate delicate skin.
+Think beyond potency|A thick elbow plaque limits penetration, while thin flexural skin and natural occlusion increase absorption. Using the same potent ointment at both sites can cause avoidable damage in folds. New prolonged morning stiffness or swollen digits warrants assessment for associated arthritis.
+
+acne
+Follicular plugging produces comedones. Inflammation produces papules and pustules.
+Retinoids reduce formation of new microcomedones across acne-prone skin.
+Pregnancy risk must be assessed before choosing retinoids or tetracyclines.
+Build the mechanism|Androgens increase sebum production. Retained keratin and sebum obstruct the follicle and favour Cutibacterium acnes growth. Inflammatory signalling and rupture of the follicular wall can then produce deeper lesions with a greater risk of scarring.
+Why combine topical agents?|Adapalene helps clear follicular obstruction. Benzoyl peroxide releases reactive oxygen species that reduce bacterial numbers without the usual selection for antibiotic resistance. Combined irritation can reduce adherence, so gentle cleansing and a non-comedogenic moisturiser can support continued use.
+Escalation clues|Persistent painful nodules, scarring or severe psychological impact justify timely review. Oral isotretinoin reduces sebaceous gland size and sebum production. Dry lips are common, while changes in liver enzymes and lipids require appropriate monitoring.
+
+vitiligo
+Vitiligo involves loss of functional melanocytes and sharply demarcated depigmentation.
+Suppressing active disease and restoring pigment are distinct therapeutic goals.
+Hair follicles can supply cells for repigmentation, helping explain differences by site.
+Why pigment returns in dots|Surviving melanocyte precursors in follicles can migrate into nearby epidermis. Small islands of pigment may first appear around hairs and then enlarge. Fingertips and areas with white hairs often respond less readily than hair-bearing facial skin.
+Choose by site|Topical tacrolimus suppresses calcineurin-dependent T-cell signalling. It can cause transient burning but avoids steroid-induced skin thinning, an advantage around thin facial skin. Response is gradual and can be assessed with photographs under consistent lighting.
+Compare light treatments|Narrowband UVB can modulate local immunity and stimulate melanocyte activity without a photosensitiser. PUVA combines psoralen with UVA and requires additional precautions against phototoxic burns and eye exposure. Both require supervised treatment.
+
+cholinergic
+All autonomic preganglionic fibres release acetylcholine onto neuronal nicotinic receptors.
+Most parasympathetic effector responses and sympathetic sweating use muscarinic receptors.
+Acetylcholinesterase inhibition amplifies transmission wherever the drug reaches active cholinergic synapses.
+Trace the exceptions|A sympathetic fibre to an eccrine sweat gland releases acetylcholine at its target. The adrenal medulla receives preganglionic cholinergic input directly. Its chromaffin cells respond through Nn channels by releasing catecholamines into blood.
+Same receptor, different response|M3 signalling increases intracellular calcium. In bronchial smooth muscle this favours contraction. In vascular endothelium it activates nitric oxide synthesis. Nitric oxide then diffuses to adjacent smooth muscle and raises cyclic GMP, producing relaxation.
+Predict distribution|Neostigmine carries a permanent positive charge and enters the brain poorly. Donepezil reaches central cholinergic synapses. This difference helps explain why an enzyme inhibitor used for peripheral muscle weakness cannot simply substitute for one used in dementia.
+
+poisoning
+Respiratory failure can result from secretions, bronchospasm, muscle weakness and central depression together.
+Atropine treats muscarinic effects while respiratory muscle weakness may persist.
+Oxime benefit depends on the compound and how much inhibited enzyme remains reactivatable.
+Sort the findings|Wet lungs, sweating, diarrhoea and slow pulse point to muscarinic excess. Twitching followed by weakness suggests nicotinic involvement at the motor end plate. Confusion or seizures indicate central toxicity. A normal pulse cannot exclude serious poisoning.
+What ageing means|The phosphorylated enzyme can undergo a further chemical change that stabilises the bond. After this change, pralidoxime cannot restore that enzyme molecule. The rate varies between organophosphates, making early specialist input important.
+Monitor beyond secretions|Air entry may improve after atropine while neck flexion, cough and respiratory effort remain weak. An intermediate syndrome can appear over the following days after apparent improvement. Continued respiratory assessment is essential even when the chest sounds clearer.
+
+adrenergic
+α₁ stimulation constricts vessels, β₁ increases cardiac drive and β₂ relaxes airways.
+Indirect sympathomimetics depend on available neuronal transmitter.
+IM adrenaline addresses several life-threatening features of anaphylaxis simultaneously.
+Receptor to response|α₁ couples to Gq and raises smooth muscle calcium. Both β₁ and β₂ couple to Gs and raise cyclic AMP. Cardiac cells respond with increased calcium availability, whereas bronchial smooth muscle becomes less responsive to the contractile stimulus.
+Predict the pulse|Phenylephrine raises vascular resistance and arterial pressure. Baroreceptor activation can then increase vagal activity and slow the heart. A fall in pulse rate here reflects a reflex despite stimulation of an adrenergic receptor.
+Explain the emergency choice|An inhaled β₂ agonist may help persistent wheeze but cannot adequately reverse widespread vasodilation or laryngeal oedema. Adrenaline adds vasoconstriction and cardiac support. Its β₂ activity also helps limit further mediator release from mast cells.
+
+antagonists
+α₁ blockade lowers vascular tone and can impair compensation on standing.
+β₁ blockade slows the heart and reduces renin release.
+In pheochromocytoma, establish adequate α blockade before any required β blockade.
+Why sequence matters|A catecholamine-secreting tumour can generate intense α-mediated vasoconstriction. Starting a nonselective β blocker first removes β₂-mediated vasodilation while leaving vascular constriction intact. The resulting rise in resistance can precipitate a dangerous hypertensive crisis.
+Explain reflex tachycardia|Presynaptic α₂ receptors normally restrain noradrenaline release. Nonselective α antagonists remove this feedback as well as lowering vascular resistance. A selective α₁ antagonist preserves more of the feedback, although postural dizziness can still occur.
+Diabetes and asthma|β blockade can mask the palpitations and tremor of hypoglycaemia while cholinergic sweating persists. β₂ blockade can also impair glucose recovery and narrow airways. Relative β₁ selectivity reduces some of these concerns but declines at higher exposure.
+`,`atenolol
+β₁ blockade slows the sinus node and conduction through the AV node.
+Reduced contractility and rate lower oxygen demand in exertional angina.
+Renal impairment can prolong exposure and exaggerate bradycardia.
+Trace the signal|Cardiac β₁ receptors normally activate Gs and adenylyl cyclase. Blocking that signal reduces cyclic AMP, slowing pacemaker depolarisation and decreasing calcium entry into contracting cells.
+Explain the pressure fall|The immediate change is a fall in cardiac output. Reduced renin release from juxtaglomerular cells also limits angiotensin II formation and aldosterone secretion.
+Compare with propranolol|Atenolol is relatively hydrophilic and enters the brain less readily. Its preference for β₁ receptors reduces bronchial effects at usual exposure, but asthma still warrants caution.
+Recognise a withdrawal effect|Abrupt interruption after regular use can provoke rebound tachycardia and worsening angina. A supervised reduction is especially important in ischaemic heart disease.
+
+nicotine
+Neuronal nicotinic receptors are ligand-gated cation channels.
+Rapid peaks reinforce smoking behaviour. Slower delivery helps control withdrawal.
+Tobacco smoke induces CYP1A2 through combustion products.
+From puff to reward|Inhaled nicotine quickly reaches the brain. Activation of α4β2-containing receptors in reward circuits promotes dopamine release in the nucleus accumbens. Repeated pairing with activities such as eating creates learned triggers for craving.
+Why combine formulations?|A patch supplies background nicotine. Gum or lozenges add a shorter pulse for a specific craving. Rapid continuous chewing encourages swallowing and can produce hiccups or nausea.
+Partial agonism|Varenicline supplies some receptor stimulation during abstinence. Its high affinity also limits the extra reward from nicotine if smoking resumes. Nausea and vivid dreams can affect adherence.
+Interaction to remember|Stopping smoking can increase clozapine exposure even during nicotine replacement because smoke-related enzyme induction fades. Medication review may prevent toxicity.
+
+ocular
+Pupil diameter and lens accommodation depend on different muscles.
+Aqueous pressure reflects production and resistance to drainage.
+Topical eye drops can reach the systemic circulation.
+Follow the fluid|The ciliary processes secrete aqueous humour into the posterior chamber. It passes through the pupil into the anterior chamber and drains mainly through the trabecular meshwork and Schlemm canal. A second route runs through the ciliary muscle.
+Compare pressure treatments|Dorzolamide inhibits carbonic anhydrase in the ciliary epithelium. Reduced bicarbonate transport decreases fluid secretion. Prostaglandin analogues enhance outflow and may gradually darken the iris or lengthen lashes.
+Explain near blur|Ciliary muscle contraction relaxes zonular tension so the lens rounds for near vision. A muscarinic antagonist prevents this response. An isolated radial muscle stimulant preserves accommodation.
+Reduce systemic exposure|Gentle eyelid closure and pressure over the tear duct after administration limit drainage into the nose, where vascular mucosa can absorb the drug.
+
+ent
+Localise ear pain before selecting a preparation.
+Intranasal steroids target inflammation across several phases of allergic rhinitis.
+Suppressing vertigo for too long can delay vestibular compensation.
+Early versus late allergy|Mast-cell histamine stimulates sensory nerves and causes itching and sneezing. Later recruitment of inflammatory cells sustains congestion. H₁ blockade often relieves itching sooner, while regular nasal corticosteroids improve persistent obstruction over several days.
+Explain spray technique|Directing the spray away from the nasal septum reduces local trauma and bleeding. A gentle sniff limits runoff into the throat. Check technique before attributing persistent symptoms to treatment failure.
+Ear-drop safety|Pain on moving the pinna suggests external canal inflammation. A perforation or ventilation tube allows drops to enter the middle ear, making potentially ototoxic aminoglycoside preparations a concern.
+Positional vertigo|Brief spinning triggered by head movement may reflect displaced otoliths. Repositioning addresses the mechanical cause, whereas sedating antihistamines mainly blunt symptoms.
+
+antimuscarinics
+Organ effects depend on receptor subtype, local exposure and baseline cholinergic tone.
+Tertiary amines generally enter the brain more readily than quaternary compounds.
+Sweat glands receive sympathetic cholinergic fibres.
+Predict the organ response|M₃ activation normally raises intracellular calcium through Gq signalling. Blockade reduces gland secretion and detrusor contraction. The same mechanism that relieves bladder urgency can worsen incomplete emptying in someone with outlet obstruction.
+Why little vascular effect?|Many vessels have endothelial muscarinic receptors but little resting parasympathetic innervation. Blocking these receptors usually produces less direct change in vascular tone than blocking sympathetic α₁ receptors.
+Targeting by delivery|Inhaled ipratropium concentrates the effect in airways and reduces vagal bronchoconstriction. Its low lipid solubility also restricts central exposure. Aerosol reaching the eye can still cause local pupil dilation.
+Count the combined burden|A bladder drug, a sedating antihistamine and a tricyclic antidepressant can together cause confusion, constipation and blurred vision.
+
+atropine
+Atropine competes with acetylcholine at muscarinic receptors.
+In poisoning, clearing airway secretions is a key sign of response.
+Muscle weakness can persist after the lungs sound clearer.
+Read a poisoning vignette|A wet chest, pinpoint pupils, diarrhoea and fasciculations suggest excess acetylcholine. Bronchial secretion and bronchoconstriction arise through muscarinic receptors. Fasciculations reflect nicotinic transmission at the motor end plate.
+Separate the antidote roles|Atropine shields effector receptors while excess acetylcholine remains. An oxime may restore inhibited acetylcholinesterase before ageing in selected organophosphate exposures. Ventilatory support can be lifesaving regardless of antidote response.
+Recognise excessive blockade|Hot dry skin, dilated pupils, urinary retention, tachycardia and disorientation form an antimuscarinic pattern. Dryness helps distinguish it from sympathetic stimulant toxicity, which commonly causes sweating.
+Explain a cardiac limitation|Removing vagal restraint has little effect on a conduction lesion far below the AV node. Severe distal block may require pacing.
+
+gram-positive
+Species, infection site and susceptibility determine the value of Gram-positive coverage.
+MSSA and MRSA differ in susceptibility to standard antistaphylococcal penicillins.
+Vancomycin relies on access to the exposed cell wall precursor.
+Two routes to resistance|A staphylococcal penicillinase hydrolyses susceptible β-lactams. A penicillinase-resistant agent such as cloxacillin can overcome that mechanism. The altered binding protein PBP2a in MRSA retains cross-linking activity despite exposure to most β-lactams.
+Why binding matters|Some resistant enterococci replace the terminal D-Ala-D-Ala with D-Ala-D-Lac. The change weakens vancomycin binding and allows wall synthesis to continue. Gram-negative outer membranes also restrict entry of the bulky glycopeptide.
+Interpret a culture|When a blood isolate proves to be MSSA, a suitable antistaphylococcal β-lactam such as cefazolin is generally preferred over continuing empirical vancomycin. Look for an infected device or abscess that also needs source control.
+
+antidepressants
+Transporter inhibition begins quickly, while functional recovery takes longer.
+Off-target receptor actions explain many differences in tolerability.
+Clonus and hyperreflexia are important clues to serotonin toxicity.
+Match the symptom to the drug|A sedating antidepressant may help when depression includes insomnia and low appetite, yet daytime sedation and weight gain may be costly. Document baseline sleep, appetite and sexual function so later changes can be interpreted.
+Explain a bleeding interaction|Platelets acquire serotonin through uptake from plasma. SSRI exposure gradually reduces platelet serotonin stores and can impair aggregation. Concurrent NSAID use adds gastrointestinal mucosal injury and increases bleeding risk.
+Recognise an emergency|A new serotonergic combination followed by agitation, sweating, diarrhoea, tremor and inducible clonus warrants urgent assessment. Check recently added analgesics such as tramadol as well as antidepressants.
+Withdrawal or relapse?|Dizziness, electric-shock sensations and nausea soon after sudden interruption suggest discontinuation symptoms. A shorter elimination half-life generally increases this risk.
+
+bipolar
+Choose treatment by current episode and previous response.
+Lithium follows sodium handling in the kidney.
+Toxicity assessment combines symptoms, sampling time and renal function.
+Why levels change|Volume depletion increases proximal sodium reclamation. More filtered lithium is reabsorbed alongside sodium, so a previously stable dose can become toxic during an illness with fluid loss. Reduced glomerular filtration further limits clearance.
+Explain excessive thirst|Lithium can impair collecting-duct responsiveness to vasopressin. Dilute urine and compensatory thirst suggest nephrogenic diabetes insipidus. Restricted access to water can then aggravate dehydration and lithium accumulation.
+Distinguish tremors|A fine postural tremor may occur at therapeutic exposure. New coarse shaking with slurred speech or an unsteady gait raises concern for neurological toxicity and requires urgent evaluation.
+Why phase matters|Lamotrigine needs gradual titration to reduce the risk of serious rash. Its value in depressive relapse prevention does not translate into rapid control of acute mania.
+
+antipsychotics
+D₂ blockade has different consequences in motor, endocrine and limbic pathways.
+The timing and pattern of abnormal movements guide the differential diagnosis.
+Fever and widespread rigidity demand emergency assessment.
+Hours to days|Painful neck twisting, jaw spasm or sustained upward eye deviation soon after exposure suggests acute dystonia. Laryngeal involvement threatens the airway. Emergency treatment may include a parenteral antimuscarinic such as benztropine.
+Days to weeks|Akathisia combines distressing inner restlessness with movement. Mistaking pacing for worsening psychosis and escalating the dose may aggravate it. Slowness with rigidity and reduced arm swing instead suggests drug-induced parkinsonism.
+Months to years|Repeated tongue protrusion, chewing or lip movements after prolonged exposure suggest tardive dyskinesia. Antimuscarinics may worsen this syndrome. Specialist review can include a VMAT2 inhibitor.
+Beyond movement|Olanzapine has substantial weight and metabolic liabilities. Comparing agents requires assessment of diabetes risk alongside motor symptoms, prolactin effects and previous response.
+
+anxiety
+Time to relief and durability of benefit are separate treatment goals.
+Benzodiazepines need endogenous GABA to enhance inhibition.
+Physical dependence can arise during prescribed use.
+Link receptor to behaviour|Benzodiazepines bind at an allosteric site on susceptible GABA-A receptors. Enhanced inhibitory signalling in limbic circuits reduces anxiety, while effects in other circuits impair memory formation, coordination and alertness.
+Choose by context|A musician troubled mainly by tremor and palpitations has a different target from a student with pervasive worry, avoidance and poor sleep for months. Peripheral β blockade addresses physical symptoms, while persistent anxiety needs a broader treatment plan.
+Metabolic distinction|Diazepam undergoes oxidation and generates active metabolites. Lorazepam mainly undergoes glucuronidation to an inactive conjugate. This difference matters when oxidative metabolism is impaired, although sedation remains possible with either drug.
+Rebound symptoms|Anxiety emerging between doses can reflect falling drug concentrations. Abrupt cessation after sustained use can cause severe withdrawal, including seizures.
+
+obesity
+Compare treatments by site of action, sustained benefit and adverse effects.
+Appetite suppression and reduced intestinal fat absorption are distinct mechanisms.
+Assess metabolic health and physical function alongside weight.
+Central sympathetic effect|Increasing noradrenergic signalling can reduce hunger, yet the same pharmacology can disturb sleep and raise pulse or blood pressure. Extra stimulant exposure can increase toxicity even when appetite suppression has diminished.
+Gut enzyme inhibition|Orlistat inhibits gastric and pancreatic lipases, so less dietary triglyceride becomes absorbable fatty acids and monoglycerides. Unabsorbed fat explains oily stools and urgency. Reduced absorption of fat-soluble vitamins is another consideration.
+Incretin signalling|Semaglutide activates GLP-1 receptors, increasing satiety and reducing energy intake. Delayed gastric emptying contributes to early fullness. Nausea, vomiting and gallbladder complications influence suitability.
+Read the evidence|Compare the proportion achieving a meaningful change with the control group, follow-up duration and withdrawals due to adverse events. Short-term appetite ratings alone cannot establish durable benefit.
+
+general
+Blood–gas solubility helps predict inhaled induction speed.
+Minimum alveolar concentration (MAC) measures potency for immobility.
+Unconsciousness, analgesia and paralysis have different pharmacological targets.
+Explain uptake|A highly blood-soluble agent dissolves in a large blood reservoir before its partial pressure rises appreciably. With a less soluble agent such as sevoflurane, alveolar and brain partial pressures rise more quickly under comparable conditions.
+Interpret MAC|At one atmosphere, one MAC prevents movement in response to a standard surgical incision in half of subjects. A lower MAC indicates greater potency. This endpoint alone cannot establish amnesia or adequate pain control.
+Why an IV bolus wears off|Highly perfused brain tissue receives thiopental rapidly. Redistribution into muscle lowers the brain concentration before most drug has been metabolised. Repeated administration fills peripheral stores and can prolong recovery.
+Spot the crisis|An unexplained rise in expired carbon dioxide with tachycardia and rigidity during volatile anaesthesia suggests malignant hyperthermia. Fever may appear later.
+
+local
+Local anaesthetics bind most readily to open or inactivated sodium channels.
+Tissue pH influences how much drug crosses the axonal membrane.
+Loss of pain sensation can precede loss of motor function.
+Predict onset|Most local anaesthetics are weak bases. At the same tissue pH, a lower pKa generally provides more uncharged molecules for membrane diffusion. Acidification increases the charged fraction outside the nerve, slowing access to the internal binding site.
+Explain use dependence|Rapidly firing axons cycle more often through susceptible channel states and allow less time for drug dissociation. This creates cumulative block during a train of impulses. Fibre size, myelination and position in the nerve also affect sensitivity.
+Compare clearance|Plasma cholinesterases hydrolyse many ester agents. Most amides depend substantially on hepatic metabolism. Low liver blood flow can reduce lignocaine clearance, particularly during prolonged administration.
+Clinical distinction|A patient may feel pressure despite an effective pain block. Sharp pain warrants reassessment of anaesthetic coverage.
+
+premedication
+Select each premedication for a specific perioperative risk.
+Anterograde amnesia prevents new memory formation but leaves pain transmission possible.
+Sedative and opioid effects on breathing can reinforce one another.
+Compare antisecretory agents|Glycopyrrolate carries a permanent charge and enters the brain poorly. It can reduce salivation with fewer central effects than atropine. Neither reliably protects against aspiration of gastric contents.
+Separate volume from acidity|A nonparticulate antacid neutralises acid already present. An H₂ antagonist suppresses further acid secretion. Metoclopramide promotes gastric emptying in suitable patients, but mechanical obstruction precludes this strategy.
+Antiemetic reasoning|Ondansetron blocks 5-HT₃ signalling in vagal afferents and brainstem pathways. A history of postoperative vomiting raises the value of prophylaxis. Check concurrent QT-prolonging drugs and electrolyte abnormalities.
+Predict recovery|A frail patient with obstructive sleep apnoea may lose upper airway tone after sedation. Residual opioids also blunt ventilatory responses to carbon dioxide, increasing postoperative monitoring needs.
+
+hypnotics
+Benzodiazepines increase opening frequency. Barbiturates prolong opening duration.
+A shorter half-life can reduce residual sedation but favour rebound symptoms.
+Sleep quality includes next-day function and continuity as well as sleep duration.
+Why safety margins differ|At usual exposure benzodiazepine action depends on available GABA. Barbiturates at high concentrations can open channels directly. This helps explain their progression from hypnosis to profound respiratory depression in overdose.
+Match timing to symptoms|A rapidly cleared hypnotic may shorten the time taken to fall asleep while leaving early morning awakening unchanged. Slower elimination can prolong sleep yet impair reaction time the following morning.
+Flumazenil limitation|Flumazenil competes at the benzodiazepine recognition site. It cannot reverse barbiturate intoxication and may precipitate seizures after chronic benzodiazepine exposure or mixed overdose. Its use requires careful clinical selection.
+Interpret a sleep history|Loud snoring, witnessed pauses and daytime sleepiness point toward sleep-disordered breathing. Simply increasing sedation can aggravate airway obstruction.
+
+opioids
+μ-receptor signalling reduces nociceptive transmission and ventilatory drive.
+Tolerance develops unevenly across opioid effects.
+Recurrent respiratory depression is possible after initial naloxone response.
+Locate the analgesia|At spinal dorsal horn terminals, reduced calcium entry limits release of glutamate and substance P. Postsynaptic hyperpolarisation also reduces transmission. Supraspinal actions recruit descending pathways that dampen pain signalling.
+Connect gut and pupil|Enteric μ activation reduces propulsive motility and increases sphincter tone. Central activation of parasympathetic pathways constricts the pupil. Constipation and miosis often persist after tolerance develops to some sedating effects.
+Compare affinity and efficacy|Buprenorphine binds tightly but activates μ receptors less fully than morphine. If it replaces a full agonist while substantial receptor stimulation is still needed, net signalling falls and withdrawal can begin.
+Explain observation|Naloxone can leave receptors while a longer-acting opioid remains present. Reassess respiratory depth and rate repeatedly, even after the person initially wakes.
+
+nonopioids
+Fever involves a raised hypothalamic set point.
+Aspirin irreversibly suppresses platelet thromboxane production.
+Early wellbeing cannot exclude significant paracetamol poisoning.
+Fever versus hyperthermia|In infection, inflammatory cytokines promote hypothalamic prostaglandin synthesis. Lowering the set point permits sweating and skin vasodilation. Heat stroke involves failed heat balance and requires emergency cooling even when antipyretics are available.
+Duration of aspirin action|Platelets lack nuclei and cannot adequately replace acetylated cyclooxygenase. The effect therefore outlasts circulating aspirin and fades as new platelets enter circulation. Ibuprofen binding is reversible.
+Renal consequence|During volume depletion, local prostaglandins help maintain afferent arteriolar dilation. NSAIDs remove this protection and can lower glomerular filtration, especially with a diuretic and a renin–angiotensin system blocker.
+Toxic metabolite|A small fraction of paracetamol undergoes oxidative metabolism. When glutathione reserves fall, reactive NAPQI binds cellular proteins and damages centrilobular hepatocytes. Urgent evaluation should precede symptoms.
+
+alcohol
+Ethanol metabolism raises the hepatic NADH to NAD⁺ ratio.
+Withdrawal reflects compensatory excitation unmasked by falling alcohol exposure.
+Acute withdrawal management and long-term relapse prevention have different aims.
+Explain fasting hypoglycaemia|Excess NADH favours pyruvate conversion to lactate and oxaloacetate conversion to malate. This limits gluconeogenesis. Someone who has eaten little and depleted hepatic glycogen is particularly vulnerable.
+Why withdrawal is dangerous|With persistent exposure, neural circuits compensate for enhanced inhibition and reduced glutamatergic excitation. A sudden fall in alcohol exposure can reveal tremor, sweating and tachycardia, progressing in severe cases to seizures or delirium.
+Compare relapse medicines|Naltrexone blocks opioid-mediated reward and can reduce heavy drinking. Current opioid dependence creates a risk of precipitated withdrawal. Acamprosate supports abstinence and depends on renal clearance. Disulfiram relies on anticipation of an unpleasant reaction.
+Interpret apparent tolerance|Less obvious impairment at a given concentration does not protect against aspiration, trauma or chronic organ injury.
+
+dopamine
+Dopamine replacement improves bradykinesia and rigidity.
+Levodopa reaches the brain through an amino acid carrier.
+Carbidopa preserves peripheral levodopa for central conversion.
+Understand the circuit|Striatal dopamine normally favours movement by facilitating the direct pathway through D₁ receptors and restraining the indirect pathway through D₂ receptors. Dopamine loss increases inhibitory output from the basal ganglia to the thalamus, making movement harder to initiate.
+Explain a delayed response|Levodopa is absorbed mainly in the proximal small intestine. Delayed gastric emptying postpones absorption. Large neutral amino acids from food can also compete for transport into the brain, adding variability to a previously predictable response.
+Peripheral versus central toxicity|Carbidopa limits dopamine formation outside the brain. It can reduce nausea while leaving hallucinations and involuntary movements possible because central dopamine formation continues.
+Medication conflict|A central D₂ antagonist such as metoclopramide can worsen parkinsonian symptoms. A new prescription for nausea may explain deterioration despite unchanged levodopa dosing.
+
+adjuncts
+Match the adjunct to the timing and type of disability.
+COMT inhibition extends levodopa exposure. MAO-B inhibition slows dopamine breakdown.
+New compulsive behaviour may be a dopamine agonist adverse effect.
+Read the diary|A predictable return of stiffness before each dose suggests short duration of benefit. A long wait for benefit after breakfast suggests delayed absorption. Irregular writhing movements during best mobility suggest excess peak stimulation. These patterns require different reviews.
+Compare enzyme locations|Entacapone acts mainly outside the brain. Tolcapone inhibits COMT both centrally and peripherally but carries serious hepatic risk. Rasagiline acts on a separate enzyme that metabolises dopamine within the brain.
+Direct receptor stimulation|A dopamine agonist bypasses the need for conversion from a precursor. Effects outside motor circuits can include gambling, compulsive shopping and sudden sleep episodes. Family observations may uncover changes the patient has missed.
+Renal clue|New confusion or hallucinations after declining kidney function should prompt review of renally eliminated drugs such as amantadine.
+
+antiepileptics
+Classify seizure onset before choosing a maintenance drug.
+Pure typical absence and mixed generalised syndromes require different coverage.
+Protein binding and metabolic saturation complicate phenytoin monitoring.
+Follow the history|A brief stereotyped sensory warning followed by unilateral jerking and then bilateral convulsions suggests focal onset. Morning arm jerks with sudden dropping of objects raise suspicion of a generalised myoclonic syndrome and change drug selection.
+Link the network to the target|Thalamocortical oscillations contribute to typical absence seizures. Ethosuximide reduces low-threshold calcium currents involved in burst firing, but it does not provide reliable protection against generalised tonic-clonic seizures.
+Explain a concentration jump|As phenytoin-metabolising enzymes approach capacity, clearance falls relative to concentration. A small increase in maintenance exposure can produce disproportionate nystagmus and ataxia. A free concentration can clarify symptoms when albumin is low.
+Check for induction|Carbamazepine accelerates its own metabolism and can reduce exposure to other medicines, including several hormonal contraceptives. Review interactions before attributing recurrence to disease progression.
+
+valproate
+Several complementary mechanisms contribute to broad seizure coverage.
+Protein binding is concentration dependent.
+Reproductive risk assessment is essential before initiation and throughout treatment.
+Why a broad spectrum matters|A patient with brief staring spells, morning myoclonus and generalised convulsions needs coverage across several seizure networks. Valproate has activity across these types, but pregnancy-related harms and local prescribing restrictions can make alternatives preferable.
+Interpret the laboratory result|As albumin binding sites become occupied, a larger fraction circulates unbound. Hypoalbuminaemia can also raise the active fraction. A seemingly acceptable total concentration may coexist with toxicity, so consider symptoms and free levels when available.
+Important interaction|Valproate inhibits lamotrigine glucuronidation, slowing clearance and increasing exposure. Combined use requires a specific slow titration plan because rapid escalation can increase serious rash risk.
+Unexpected drowsiness|Vomiting, confusion or deteriorating consciousness warrants urgent assessment for hyperammonaemic encephalopathy. Liver enzymes may remain normal, so ammonia measurement can add important information.
+
+status
+Five minutes of continuing convulsions is an emergency treatment threshold.
+Recurrent seizures without recovery also qualify.
+Treat the seizure and investigate the precipitating cause in parallel.
+Why time matters|Sustained seizure activity increases metabolic demand and can impair oxygenation. Changes in surface GABA-A receptor availability during prolonged seizures may reduce benzodiazepine responsiveness. Delayed treatment can make control harder.
+Route versus onset|An IV drug acts rapidly once delivered, but establishing access can consume critical time. A suitable non-IV rescue route can shorten the interval to actual treatment. Include doses already given before arrival when assessing cumulative sedation.
+Choose the next agent|Levetiracetam has relatively few pharmacokinetic interactions. Fosphenytoin requires cardiovascular monitoring. Severe hepatic disease and reproductive considerations influence valproate selection. Follow the applicable emergency protocol.
+When shaking stops|Persistent impaired consciousness can reflect a postictal state, sedative exposure, a metabolic disturbance or continuing nonconvulsive seizures. Recheck ventilation and glucose and seek urgent EEG assessment when appropriate.
+
+analeptics
+Effective breathing requires respiratory drive, a patent airway and functioning muscles.
+Naloxone targets opioid receptors. Doxapram stimulates respiratory drive.
+A rapid shallow pattern may provide very little alveolar ventilation.
+Use the equation|Alveolar ventilation = respiratory rate × (tidal volume − dead space per breath). When tidal volume approaches dead space, most movement of air fails to refresh gas in the alveoli.
+Localise the failure|A patient with residual neuromuscular blockade may have intact central drive but weak respiratory muscles. Increasing chemical stimulation cannot restore motor transmission. Mechanical obstruction likewise requires airway intervention.
+Read the monitors|Supplemental oxygen can keep oxygen saturation relatively high while carbon dioxide accumulates. Respiratory effort, chest expansion, capnography and blood gases provide additional information about effective ventilation.
+A distinct indication|Caffeine citrate antagonises adenosine receptors and increases respiratory drive in apnoea of prematurity under neonatal supervision. This specialised role cannot be extrapolated to routine treatment of sedative overdose.
+`].map(e=>e.trim()).join(`
+
+`)),A=O(`sources
 From molecule to medicine
 Ch. 1 · p. 1
+Penicillium fermentation → isolate a penicillin → obtain the core nucleus → attach a new side chain → semisynthetic amoxicillin
 A drug modifies biological function. A medicine is a preparation used to prevent, diagnose or treat disease, formulated for a particular route and dose.
 Natural|Morphine is an opium alkaloid. Purification and standardisation reduce variability.
 Synthetic|Paracetamol is made by chemical synthesis, permitting reproducible large-scale manufacture.
@@ -10,7 +618,7 @@ Biological|Recombinant insulin uses engineered cells. Protein degradation limits
 routes
 Choosing a route
 Ch. 1 · pp. 1–14
-Swallow tablet → disintegration and dissolution → intestinal uptake → portal blood → first pass → systemic circulation
+Swallow a conventional tablet → drug dissolves → intestinal absorption → portal blood and hepatic first pass → systemic circulation
 Oral|Paracetamol tablets are convenient, cheap and suitable for self-use. Food, vomiting, gut disease and first-pass loss make exposure variable.
 Sublingual|Glyceryl trinitrate enters systemic veins rapidly and avoids initial hepatic extraction. Only small, potent doses fit.
 Rectal|Diazepam can be given when swallowing fails. Absorption varies and hepatic bypass is partial.
@@ -56,6 +664,7 @@ Predict the effect separately for active parent and active metabolite. Inducing 
 interactions
 Predict an interaction
 Ch. 71 · p. 987
+Fluconazole inhibits CYP2C9 → slower S-warfarin clearance → INR may rise → greater bleeding risk
 Pharmaceutical|Incompatible drugs precipitate or degrade before reaching the patient. Check IV compatibility.
 Pharmacokinetic|Calcium chelates tetracycline in the gut. Enzyme induction reduces exposure to many substrates. Inhibiting renal secretion can prolong exposure.
 Pharmacodynamic|Opioids and benzodiazepines add respiratory depression. NSAIDs and anticoagulants increase bleeding by different mechanisms.
@@ -75,6 +684,7 @@ Physical or chemical actions|Mannitol retains tubular water by osmosis. Antacids
 response
 Dose–response and physiological antagonism
 Ch. 4 · p. 45
+Atropine competes with acetylcholine → less muscarinic activation at a fixed agonist dose → more agonist needed for the same response → rightward curve shift
 Potency|A lower EC50 means less drug is needed for half-maximal effect. A right shift means reduced potency.
 Efficacy|The maximum effect is Emax. A partial agonist produces less maximal response than a full agonist in the same system.
 Competitive antagonism|Reversible competition at one receptor typically shifts the agonist curve right with preserved maximum.
@@ -85,6 +695,7 @@ Age, receptor desensitisation, disease and genetic variants can change sensitivi
 reactions
 Adverse drug reactions
 Chs. 5–6 · pp. 71, 92
+Insulin effect exceeds current need → blood glucose falls → sweating and tremor → possible confusion or loss of consciousness
 An ADR is a harmful, unintended response at doses normally used for prevention, diagnosis or treatment. Iatrogenic disease is illness caused by medical intervention.
 A · augmented|Predictable and dose related. Insulin causes hypoglycaemia and warfarin causes bleeding.
 B · bizarre|Unpredictable from ordinary pharmacology. Examples include penicillin anaphylaxis and haemolysis after primaquine in G6PD deficiency.
@@ -104,6 +715,7 @@ Severe agitation or seizures may require monitored benzodiazepines. Specialist u
 genetics
 Pharmacogenetic susceptibility
 Chs. 4, 6, 25, 30, 61
+Low CYP2D6 activity → less codeine converted to morphine → weak analgesia despite the usual dose
 G6PD deficiency|Reduced antioxidant defence makes erythrocytes susceptible to oxidant haemolysis with primaquine. Check enzyme activity before radical cure.
 CYP2C9|Reduced function decreases phenytoin clearance. Saturable metabolism amplifies toxicity. Monitor nystagmus, ataxia and levels.
 HLA-B*15:02|Increased severe cutaneous reaction risk with carbamazepine and phenytoin. Consider ancestry, testing guidance and alternatives.
@@ -123,6 +735,7 @@ Prevent complications, relieve symptoms, maintain engagement and plan long-term 
 essential
 Essential medicines
 Ch. 5 · p. 71
+Identify a priority illness → compare benefits and harms → assess cost and feasibility → list suitable formulations → track availability
 Essential medicines meet priority health needs and should be continuously available in appropriate dosage forms, assured quality and affordable quantities.
 Selection weighs disease burden, comparative benefit, safety, feasibility and cost-effectiveness. Use generic names and align the list with standard treatment guidance.
 A limited evidence-based list simplifies procurement, quality control, training, stock management and equitable access.
@@ -131,7 +744,7 @@ Update for changing resistance, evidence and local needs. A population list info
 selection
 Choosing a personal drug
 Chs. 5 and 50
-Define problem → set measurable objective → compare groups → select prototype → verify suitability → review outcome
+Define the problem and goal → compare drug classes → choose a prototype → verify individual suitability → review outcome
 Efficacy|Compare clinically meaningful outcomes, evidence quality and time to benefit against a relevant alternative.
 Safety|Check allergies, pregnancy, age, renal and hepatic function, interactions and predictable adverse reactions.
 Suitability|Check route, dosing frequency, adherence, available formulations and monitoring capacity.
@@ -141,6 +754,7 @@ A P-drug is a prescriber’s preselected option for a defined indication. Rechec
 prescribing
 Write a safe prescription
 Ch. 5 · p. 71
+Confirm indication and allergies → verify drug and dose → specify route and schedule → check total quantity → arrange review
 Identify patient, date, age and relevant weight. Confirm diagnosis, indication, allergy history and current medicines.
 Specify generic name, strength, dosage form, dose with unambiguous units, route, frequency, duration and total quantity. Include a maximum for as-needed medicines.
 Use a leading zero for fractions, omit trailing zeros and avoid ambiguous abbreviations. Check duplication, contraindications and organ function.
@@ -149,6 +763,7 @@ Provide directions, review date, prescriber identity, registration details and s
 counselling
 Close the communication loop
 Ch. 5 · p. 71
+Demonstrate inhaler use → ask for a return demonstration → correct technique → repeat until confident
 Explain purpose, expected onset, method, duration and condition-specific precautions in accessible language.
 Demonstrate technique, discuss likely adverse effects, urgent warning signs, storage and medicine-specific missed-dose instructions.
 Ask for teach-back. Agree on follow-up, what to monitor and when to seek help.
@@ -156,6 +771,7 @@ Ask for teach-back. Agree on follow-up, what to monitor and when to seek help.
 antimicrobials
 Antibacterials by site of action
 Chs. 50–55 · pp. 739–814
+Macrolide binds the 50S subunit → ribosomal translocation slows → protein synthesis falls → bacterial growth slows
 Cell wall|Penicillins and cephalosporins inhibit transpeptidation. Vancomycin binds D-Ala-D-Ala on peptidoglycan precursors.
 Membrane|Polymyxins disrupt Gram-negative membranes. Daptomycin depolarises susceptible Gram-positive membranes.
 30S ribosome|Tetracyclines prevent aminoacyl-tRNA entry. Aminoglycosides cause misreading and disturb initiation.
@@ -176,7 +792,7 @@ Examples include oral or vaginal candidiasis and C. difficile colitis. Reassess 
 sulfonamides
 Sequential folate blockade
 Ch. 51 · p. 755
-PABA → dihydropteroate synthase blocked by sulfonamide → reduced dihydrofolate → reductase blocked by trimethoprim → deficient tetrahydrofolate and DNA synthesis
+Sulfonamide competes with PABA → less dihydrofolate formed → trimethoprim limits conversion to tetrahydrofolate → nucleotide synthesis falls
 Sulfadiazine|Used with pyrimethamine in toxoplasmosis. Resistance limits single-agent systemic use.
 Silver sulfadiazine|Topical antimicrobial for selected burns. Assess wound healing and local protocols.
 Cotrimoxazole|Sulfamethoxazole plus trimethoprim produces synergistic blockade. Uses include Pneumocystis pneumonia and selected susceptible urinary infections.
@@ -185,6 +801,7 @@ Watch for rash, severe mucocutaneous reactions, crystalluria and G6PD-related ha
 gram-negative
 Gram-negative coverage
 Chs. 50–55
+Loss of an outer membrane porin → less antibiotic enters → lower exposure at its target → reduced susceptibility
 The outer membrane limits entry, efflux lowers intracellular exposure and beta-lactamases destroy susceptible drugs. Species and local susceptibility matter.
 Enterobacterales|Ceftriaxone covers many susceptible isolates but ESBL production can defeat it. Aminoglycosides act at 30S and risk renal and auditory injury.
 Pseudomonas|Potential options include piperacillin–tazobactam, ceftazidime, cefepime and meropenem if susceptible. Ceftriaxone and ertapenem lack reliable activity.
@@ -235,7 +852,7 @@ Broad spectrum does not imply anaerobic activity. Avoid duplicate anaerobic cove
 antivirals
 Herpes versus HIV
 Chs. 59–60 · pp. 849, 860
-Viral thymidine kinase activates aciclovir → host kinases form triphosphate → viral DNA polymerase inhibition and chain termination
+Herpesvirus thymidine kinase forms aciclovir monophosphate → host kinases form the triphosphate → viral DNA polymerase is inhibited → chain elongation stops
 Herpes|Aciclovir suppresses active HSV and VZV replication without clearing latency. Renal accumulation can cause crystal nephropathy and neurotoxicity.
 HIV reverse transcriptase|Tenofovir and lamivudine inhibit DNA synthesis after activation. Efavirenz acts allosterically.
 Integration and maturation|Dolutegravir blocks strand transfer. Protease inhibitors such as darunavir prevent normal viral protein processing.
@@ -244,6 +861,7 @@ Combine active agents to suppress replication and reduce selection of resistant 
 malaria
 Falciparum malaria
 Ch. 61 · p. 873
+Uncomplicated falciparum malaria → appropriate artemisinin combination → rapid fall in parasite burden → longer-acting partner clears residual parasites
 Prophylaxis|Prevent infection or symptomatic disease during travel. Choose by destination resistance, exposure dates, pregnancy and contraindications. Examples include atovaquone–proguanil, doxycycline and mefloquine.
 Uncomplicated falciparum|An effective locally recommended artemisinin combination pairs rapid parasite reduction with a longer-acting partner to eliminate survivors. Avoid oral artemisinin monotherapy.
 Severe malaria|Reduced consciousness, shock, severe anaemia, acidosis or kidney injury require emergency hospital treatment with parenteral artesunate and supportive care followed by a complete oral course when tolerated.
@@ -252,6 +870,7 @@ Confirm species and parasitaemia urgently. Check glucose and organ function. Fal
 parasites
 Filariasis and visceral leishmaniasis
 Chs. 62–63 · pp. 893, 906
+Diethylcarbamazine in lymphatic filariasis → microfilariae die → inflammatory response → possible fever and aches
 Lymphatic filariasis|Diethylcarbamazine is active against microfilariae and some adult worms. Reactions to dying parasites can cause fever and inflammation. Check for onchocerciasis and high Loa loa burden before treatment.
 Population control|Ivermectin, albendazole and diethylcarbamazine combinations depend on local co-endemic infections. Mass administration and individual treatment have different goals.
 Kala-azar|Liposomal amphotericin B is important in South Asia. Miltefosine and paromomycin have context-specific roles. Check regional resistance, pregnancy and immune status.
@@ -260,7 +879,7 @@ Monitor renal function and electrolytes with amphotericin. Miltefosine carries f
 cancer
 Methotrexate, rescue and prevention of chemotherapy toxicity
 Ch. 64 · p. 915
-Methotrexate inhibits dihydrofolate reductase → reduced folate depletion → less thymidylate and purine synthesis → impaired S-phase replication
+Methotrexate inhibits dihydrofolate reductase → tetrahydrofolate stores fall → less thymidylate and purine synthesis → impaired DNA replication in S phase
 Uses|Antifolate used in selected leukaemias, lymphomas, osteosarcoma and gestational trophoblastic disease. Low-dose immune modulation has separate indications.
 Leucovorin|Folinic acid supplies reduced folate downstream of the blocked enzyme. Normal tissues can resume nucleotide synthesis despite DHFR inhibition.
 Timing|Protocol-timed rescue after high-dose methotrexate limits mucositis and marrow injury. Premature rescue can reduce tumour killing. Serial methotrexate concentrations and renal function guide duration and intensity.
@@ -300,7 +919,7 @@ Allopurinol and febuxostat inhibit xanthine oxidase to prevent future attacks. T
 dmards
 Rheumatoid arthritis and low-dose methotrexate
 Chs. 15, 64 · pp. 227, 915
-Inhibit AICAR transformylase → increased extracellular adenosine → reduced inflammatory cell activity → slower joint damage
+Methotrexate metabolites inhibit AICAR transformylase → extracellular adenosine may increase → inflammatory cell activity falls
 Symptom relief|NSAIDs and short courses of glucocorticoids reduce symptoms while slower therapies take effect. NSAIDs alone do not prevent erosions.
 Conventional DMARDs|Methotrexate, sulfasalazine, hydroxychloroquine and leflunomide. Assess disease activity and functional response.
 Biological DMARDs|Etanercept binds TNF as a soluble receptor. Adalimumab and infliximab bind TNF as antibodies. Tocilizumab blocks IL-6 receptors, rituximab targets CD20 and abatacept limits T-cell costimulation.
@@ -312,6 +931,7 @@ Screen for relevant infections including TB and hepatitis B before biological tr
 blockade
 Skeletal muscle relaxants
 Ch. 25 · p. 373
+Dantrolene limits calcium release in skeletal muscle → less sustained contraction → less heat production during malignant hyperthermia
 Depolarising|Succinylcholine activates muscle nicotinic receptors. Fasciculations precede flaccid paralysis. Phase I shows little train-of-four fade and is prolonged by anticholinesterases.
 Non-depolarising|Pancuronium, vecuronium, rocuronium and atracurium competitively antagonise Nm receptors. Train-of-four fade occurs. Adequate spontaneous recovery permits anticholinesterase reversal.
 Central|Baclofen stimulates GABA-B receptors. Tizanidine stimulates central α₂ receptors. Both reduce spasticity.
@@ -377,6 +997,7 @@ Topical azoles treat superficial infection. Fluconazole covers susceptible Candi
 leprosy
 Multidrug therapy for leprosy
 Ch. 57 · p. 831
+Rifampicin binds bacterial RNA polymerase → RNA synthesis stops → susceptible leprosy bacilli die
 Combine drugs to suppress resistant subpopulations. Distinguish paucibacillary from multibacillary disease by clinical and bacteriological criteria. Check current national programme guidance.
 Rifampicin|Inhibits bacterial RNA polymerase. Bactericidal. Orange secretions, enzyme induction and hepatitis.
 Dapsone|Antagonises PABA in folate synthesis. Haemolysis, methaemoglobinaemia and hypersensitivity are important.
@@ -404,6 +1025,7 @@ Extensive or resistant disease may require phototherapy, methotrexate, ciclospor
 acne
 Acne vulgaris
 Ch. 66 · p. 946
+Topical adapalene → more orderly shedding of follicular cells → less plugging → fewer new comedones
 Comedones|Topical adapalene normalises follicular keratinisation. Irritation is common.
 Inflammatory acne|Benzoyl peroxide is antimicrobial. Combine with appropriate topical treatment and limit antibiotic exposure. Avoid antibiotic monotherapy.
 Severe disease|Oral doxycycline may be used for inflammatory disease. Specialist isotretinoin reduces sebaceous activity in severe scarring acne.
@@ -412,6 +1034,7 @@ Isotretinoin is strongly teratogenic and requires strict pregnancy prevention an
 vitiligo
 Restoring pigmentation
 Ch. 66 · p. 946
+Narrowband UVB treatment → surviving follicular melanocytes migrate into the epidermis → islands of pigment may appear around hairs
 Limited lesions may respond to supervised topical corticosteroids or calcineurin inhibitors such as tacrolimus, particularly on sensitive facial skin.
 Narrowband UVB can promote repigmentation in more extensive disease. Psoralen plus UVA is an older option with phototoxic and ocular precautions.
 Discuss variable response, slow repigmentation, sun protection and camouflage. Distinguish treatment of inflammatory pigment loss from antifungal treatment of superficial infection.
@@ -429,7 +1052,7 @@ Adverse effects include salivation, sweating, diarrhoea, cramps, urination, bron
 poisoning
 Organophosphate poisoning
 Chs. 7–8 · pp. 110–135
-Acetylcholinesterase phosphorylation → acetylcholine accumulation → muscarinic secretions, nicotinic weakness and CNS toxicity → respiratory failure
+Organophosphate inhibits acetylcholinesterase → acetylcholine accumulates → airway secretions, muscle weakness and CNS depression → risk of respiratory failure
 Protect rescuers, remove contaminated clothing and wash exposed skin. Activate emergency services and toxicology support. Suction secretions, oxygenate and support ventilation promptly.
 Atropine competitively blocks muscarinic receptors. Titrate under emergency monitoring to improving bronchial secretions, air entry and circulation. Pupil size alone is an unreliable endpoint.
 Atropine does not reactivate enzyme or directly reverse Nm paralysis. Early pralidoxime may reactivate phosphorylated enzyme before ageing in appropriate organophosphate poisoning. Seek agent-specific advice.
@@ -439,7 +1062,8 @@ Carbamates usually cause shorter reversible inhibition. Supportive care and atro
 adrenergic
 Sympathomimetics and anaphylaxis
 Chs. 6, 9 · pp. 92, 136
-α₁ vasoconstriction reduces oedema and raises pressure → β₁ supports cardiac output → β₂ relaxes bronchial muscle
+Adrenaline activates β₂ receptors in airway smooth muscle → cyclic AMP rises → bronchial muscle relaxes → airflow improves
+Parallel effects|During anaphylaxis, α₁-mediated vasoconstriction reduces mucosal swelling and supports blood pressure while β₁ stimulation increases cardiac rate and contractility.
 Direct|Adrenaline activates α and β receptors. Phenylephrine is mainly α₁, dobutamine mainly β₁ and salbutamol predominantly β₂.
 Indirect|Amphetamine increases transmitter release. Cocaine inhibits neuronal reuptake. Ephedrine has mixed direct and releasing actions.
 Anaphylaxis|Suspect with sudden airway, breathing or circulatory compromise after exposure, even without rash. Remove trigger if possible, call for emergency help and give IM adrenaline promptly in the anterolateral thigh.
@@ -449,6 +1073,7 @@ Antihistamines may ease skin symptoms after stabilisation. They cannot replace a
 antagonists
 Adrenergic antagonists
 Ch. 10 · p. 153
+Prazosin blocks vascular α₁ receptors → less vasoconstriction on standing → blood pressure may fall → dizziness or syncope
 Nonselective α|Phenoxybenzamine irreversibly blocks α receptors for specialist preoperative pheochromocytoma preparation. Establish adequate α blockade before adding β blockade.
 Selective α₁|Prazosin lowers vascular resistance and can cause first-dose syncope. Tamsulosin relaxes prostate and bladder neck smooth muscle in benign enlargement.
 Nonselective β|Propranolol reduces rate, contractility and renin release. Uses include angina, selected tachyarrhythmias, tremor, migraine prevention, thyrotoxic symptoms and portal hypertension.
@@ -474,6 +1099,7 @@ Pair behavioural support with appropriate pharmacotherapy. Patches provide stead
 ocular
 Pupil, pressure and infection
 Chs. 7–10, 53, 55
+Pilocarpine activates M₃ receptors → ciliary muscle contracts → trabecular outflow increases → intraocular pressure falls
 Pilocarpine|M3 stimulation contracts sphincter and ciliary muscle. Miosis and increased trabecular outflow can occur with accommodative spasm.
 Tropicamide or atropine|Muscarinic blockade produces mydriasis and cycloplegia. Tropicamide is shorter acting. Screen for angle closure risk.
 Phenylephrine|α₁ stimulation contracts radial muscle, dilating the pupil without substantial cycloplegia.
@@ -484,6 +1110,7 @@ Trachoma control combines trichiasis surgery, antibiotics such as azithromycin, 
 ent
 Common ENT presentations
 Chs. 8, 11, 50, 52
+Topical nasal decongestant → mucosal vasoconstriction → temporary relief → risk of rebound congestion with prolonged use
 Vertigo|Short-term vestibular suppressants such as cinnarizine may reduce nausea but cause sedation. Positional vertigo often needs repositioning manoeuvres.
 Rhinitis|Saline, intranasal corticosteroids and H1 antihistamines target allergic symptoms. Prolonged topical decongestant use causes rebound congestion.
 Pharyngitis or tonsillitis|Support viral illness with fluids and analgesia. Confirm likely streptococcal disease according to local criteria before selecting penicillin if appropriate.
@@ -492,6 +1119,7 @@ Ear infection|Distinguish external from middle-ear disease. Check tympanic membr
 antimuscarinics
 Classification and uses of anticholinergics
 Ch. 8 · p. 124
+Inhaled ipratropium blocks airway M₃ receptors → less vagal bronchoconstriction → wider airways → lower airflow resistance
 Natural tertiary alkaloids|Atropine for symptomatic bradycardia and cholinesterase inhibitor poisoning. Hyoscine for motion sickness.
 Semisynthetic|Homatropine for ocular cycloplegia. Ipratropium and tiotropium act predominantly in airways for bronchodilation.
 Synthetic tertiary drugs|Tropicamide for fundus examination, trihexyphenidyl for selected parkinsonian tremor and oxybutynin for detrusor overactivity.
@@ -502,7 +1130,7 @@ Check narrow angles, urinary retention, gut obstruction, tachyarrhythmia and cog
 atropine
 Atropine by organ system
 Chs. 7–8
-Competitive muscarinic blockade → reduced parasympathetic effector response → less secretion and vagal slowing
+Atropine blocks cardiac M₂ receptors → less vagal inhibition of the sinoatrial node → heart rate usually rises
 Heart|M2 blockade increases sinus rate and AV conduction in appropriate symptomatic bradycardia. Tachycardia can aggravate ischaemia.
 Glands and lungs|Reduces salivation and bronchorrhoea in organophosphate poisoning. Can reduce perioperative secretions. Sweat inhibition causes overheating.
 Eye|Mydriasis and prolonged cycloplegia assist selected refraction and uveitis management. Photophobia, blurred vision and angle closure risk limit use.
@@ -512,6 +1140,7 @@ Gut and bladder relaxation can cause constipation and urinary retention. Central
 gram-positive
 Gram-positive infection · comparing cell wall inhibitors
 Chs. 52, 55 · pp. 766, 801
+Vancomycin binds D-Ala-D-Ala → peptidoglycan assembly stalls → wall integrity fails in susceptible growing bacteria
 β-lactams|Bind penicillin-binding proteins and prevent peptide cross-linking. Cloxacillin treats susceptible MSSA. Penicillin V covers susceptible streptococci. MRSA expresses an altered target.
 Glycopeptides|Vancomycin binds terminal D-Ala-D-Ala on cell wall precursors. IV treatment has a role in serious MRSA infections. Oral delivery acts locally in the bowel.
 Check cultures, tissue penetration and true allergy history. Severe immediate β-lactam allergy requires emergency management and careful selection of an alternative.
@@ -562,6 +1191,7 @@ Pacing with inner restlessness after haloperidol suggests akathisia. Review dose
 anxiety
 Anxiolytics by onset and objective
 Chs. 29, 33 · pp. 424–437, 492–496
+Diazepam enhances GABA action at GABA-A receptors → more frequent chloride channel opening → reduced neuronal excitability → rapid anxiolysis with possible sedation
 Immediate relief|Diazepam, lorazepam and alprazolam enhance GABA-A inhibition. Rapid relief can help a selected short crisis. Sedation, amnesia, falls and dependence limit repeated use.
 Persistent worry|CBT and an SSRI such as sertraline or escitalopram, or an SNRI such as venlafaxine, support longer-term control. Benefit takes weeks and initial anxiety can increase.
 Buspirone|5-HT₁A partial agonist for generalised anxiety. Slow onset and low sedative liability. Unsuitable for immediate panic relief or benzodiazepine withdrawal.
@@ -584,7 +1214,7 @@ Verify ingredients, strength, manufacturer and regulator registration. Compare a
 general
 General anaesthesia and ketamine
 Ch. 27 · pp. 399–414
-I Analgesia → II Excitement → III Surgical anaesthesia → IV Medullary paralysis
+I · Analgesia → II · Excitement → III · Surgical anaesthesia → IV · Medullary paralysis (overdose)
 Guedel stages|I extends to loss of consciousness. II features irregular breathing and exaggerated reflexes. III gives progressively deeper relaxation and reflex suppression. IV is dangerous respiratory and circulatory failure. Modern balanced techniques obscure these ether stages.
 Inhaled|Nitrous oxide is a gaseous analgesic adjunct. Isoflurane, sevoflurane and halothane are volatile liquids. Inspired concentration and blood solubility affect onset and recovery.
 Four IV induction drugs|Propofol, thiopental, etomidate and ketamine. The first three facilitate GABA-A inhibition and provide little analgesia. Propofol can cause hypotension and apnoea, etomidate adrenal suppression.
@@ -658,7 +1288,7 @@ Overdose saturates normal conjugation routes. Excess reactive NAPQI exhausts glu
 alcohol
 Ethanol disposition and treatment goals
 Ch. 28 · pp. 415–423
-Ethanol → alcohol dehydrogenase → acetaldehyde → aldehyde dehydrogenase → acetate
+Ethanol → alcohol dehydrogenase forms acetaldehyde → aldehyde dehydrogenase forms acetate
 Kinetics|At low concentrations clearance is approximately first order. Alcohol dehydrogenase saturates, so a near-fixed amount is eliminated per hour at intoxicating concentrations. Chronic exposure induces CYP2E1.
 Acute exposure|Disinhibition progresses to impaired judgement, incoordination, coma and respiratory depression. Sedatives and opioids magnify risk. Consider aspiration, injury and hypoglycaemia.
 Chronic injury|Fatty liver, hepatitis, cirrhosis, pancreatitis, cardiomyopathy, peripheral neuropathy, cognitive injury, malnutrition, tolerance and dependence.
@@ -670,7 +1300,7 @@ Long-term relapse prevention includes psychosocial care and, where appropriate, 
 dopamine
 Why carbidopa accompanies levodopa
 Ch. 31 · pp. 452–461
-Nigrostriatal dopamine loss → impaired basal ganglia motor control → oral levodopa crosses the blood–brain barrier → cerebral decarboxylation restores dopamine
+Carbidopa reduces peripheral levodopa conversion → more levodopa reaches the brain → central decarboxylation forms dopamine → motor symptoms may improve
 Levodopa|A dopamine precursor carried into the brain by a large neutral amino acid transporter. Dopamine itself crosses poorly. Bradykinesia and rigidity often improve more consistently than tremor or balance.
 Carbidopa|Inhibits peripheral aromatic L-amino acid decarboxylase and enters the brain poorly. Less levodopa is wasted outside the CNS, allowing a lower oral dose and preserving central conversion.
 Peripheral benefit|Less peripheral dopamine reduces nausea, vomiting and cardiac effects. Orthostatic symptoms can still occur.
@@ -707,7 +1337,7 @@ Protect against injury, time the seizure and place on the side when safe. Never 
 valproate
 Valproic acid and sodium valproate
 Ch. 30 · pp. 439–449
-Sustained rapid firing reduced + enhanced inhibition → broader control of focal and generalised seizure networks
+Valproate favours sodium channel inactivation → fewer repetitive neuronal discharges → reduced seizure propagation
 Sodium channels|Favours inactivation of voltage-gated sodium channels, reducing repetitive high-frequency firing and seizure spread.
 GABA|Increases inhibitory GABA availability through effects on synthesis and degradation. Several pathways contribute to efficacy.
 Calcium channels|Reduction of low-threshold T-type calcium currents helps explain activity against absence seizures.
@@ -737,7 +1367,7 @@ Limitations|A narrow margin separates stimulation from agitation and convulsions
 Naloxone|Competitive opioid receptor antagonist that reverses opioid-mediated respiratory depression. It will not directly reverse isolated sedative or alcohol effects and may precipitate withdrawal.
 Compare breathing rate and depth, oxygenation, carbon dioxide, sedation and duration of response. A higher respiratory rate alone cannot establish adequate gas exchange.
 Prioritise airway protection, assisted ventilation and cause-specific treatment. Respiratory stimulants cannot substitute for emergency ventilatory support.
-`),s=t(`ospe-methanol
+`),j=O(`ospe-methanol
 Ch. 28 · Methanol poisoning
 Alcohol dehydrogenase converts methanol to formaldehyde, then aldehyde dehydrogenase generates formate. Formate impairs mitochondrial respiration, damaging the optic pathway and causing acidosis.
 Fomepizole directly inhibits alcohol dehydrogenase. Ethanol competes as its preferred substrate but complicates glucose and consciousness monitoring. Neither removes accumulated formate.
@@ -1293,7 +1923,7 @@ Protect the airway, support ventilation and circulation, check glucose immediate
 A rapidly acting benzodiazepine is first line. IV lorazepam suits established access. IM midazolam or an approved buccal or intranasal rescue route avoids waiting for a vein.
 Count prior doses to avoid excessive sedation. Monitor breathing, oxygenation, ECG and pressure continuously with assisted ventilation ready.
 Persistent convulsions require prompt escalation to a protocol-directed longer-acting agent such as levetiracetam and intensive care for refractory seizures.
-`),c=new Map(`sources|4|How can insulin be a biological drug without extraction from an animal pancreas?|Recombinant production uses cells carrying the relevant genetic instructions to make human insulin. The source is a production system, while the therapeutic product is still a protein.
+`),M=new Map(`sources|4|How can insulin be a biological drug without extraction from an animal pancreas?|Recombinant production uses cells carrying the relevant genetic instructions to make human insulin. The source is a production system, while the therapeutic product is still a protein.
 routes|7|Why might swallowing a sublingual dose change its effect?|Drug absorbed through oral mucosa enters systemic veins rapidly. Swallowed drug must reach the gut and traverse portal circulation. The same nominal dose can therefore give a different onset and systemic exposure.
 disposition|24|Can a single IV anaesthetic dose wear off before the liver eliminates it?|A lipid-soluble agent first reaches the highly perfused brain. Redistribution to muscle and fat lowers the brain concentration below the effective threshold. Repeated dosing changes this pattern as peripheral stores fill.
 monitoring|39–40|Why can a level measured after the first dose mislead you?|With repeated dosing, residual drug accumulates until average input and elimination match. Compare samples at the same point in the dosing interval and interpret them in light of the half-life.
@@ -1366,4 +1996,4 @@ antiepileptics|443|Why is ethosuximide a poor answer for a patient with multiple
 valproate|441|Why might total phenytoin mislead after valproate is added?|Valproate can displace phenytoin from protein and inhibit its metabolism. Free and total concentrations may move differently. Interpret clinical signs alongside the free concentration where available.
 status|449–450|Why plan beyond the first benzodiazepine in convulsive status?|Immediate seizure interruption and sustained prevention of recurrence are different tasks. Support airway and circulation, check reversible causes and arrange protocol-directed escalation if seizures continue.
 analeptics|515|Why is a respiratory stimulant a poor substitute for ventilation?|The margin between stimulation and convulsions can be narrow. A drug cannot remove an airway obstruction or restore a paralysed muscle by increasing central drive. Adequate gas exchange is the outcome to assess.`.split(`
-`).map(e=>{let[a,n,r,i]=e.split(`|`);return[a,{page:n,prompt:r,reason:i}]}));function l({topic:e}){let a=o.get(e);return a?i.jsxs(i.Fragment,{children:[i.jsx(u,{lines:a,topic:e}),i.jsx(n,{topic:e}),i.jsx(`small`,{children:`For exam revision. Check clinical decisions against current local guidance.`})]}):null}function u({lines:n,topic:r}){let t=r&&c.get(r),[o,s,...l]=n,u=l.filter(e=>e.includes(`|`));return i.jsxs(`section`,{children:[i.jsx(`h4`,{children:o}),l.filter(e=>e.includes(`→`)).map(a=>i.jsx(e,{line:a},a)),u.length>0&&i.jsx(`table`,{children:i.jsx(`tbody`,{children:u.map(e=>{let[a,n]=e.split(`|`);return i.jsxs(`tr`,{children:[i.jsx(`th`,{scope:`row`,children:a}),i.jsx(`td`,{children:n})]},a)})})}),i.jsx(`ul`,{children:l.filter(e=>!/[|→]/.test(e)).map(e=>i.jsx(`li`,{children:e},e))}),t&&i.jsxs(`details`,{className:`recall-check`,children:[i.jsxs(`summary`,{children:[i.jsx(a,{size:19}),t.prompt]}),i.jsx(`div`,{children:t.reason}),i.jsxs(`small`,{children:[`Tripathi, 8th ed. · `,/[–,]/.test(t.page)?`pp.`:`p.`,` `,t.page]})]}),i.jsxs(`small`,{children:[`K. D. Tripathi · Essentials of Medical Pharmacology, 8th ed. ·`,` `,s]})]})}function d({q:e}){let a=s.get(e.id),n=[...new Set(e.topics)],r={Q291:[`cancer`],Q145:[`dmards`],Q242:[`dmards`],C05:[`dmards`],Q395:[`pancuronium`,`reversal`],C03:[`blockade`,`pancuronium`,`reversal`],Q208:[`reactions`,`prescribing`],Q143:[`local`],Q017:[`antagonists`,`atenolol`]};return i.jsxs(i.Fragment,{children:[a&&i.jsx(u,{lines:[`Case reasoning`,a[0],...a.slice(1)]}),(r[e.id]??n).map(e=>o.has(e)&&(a?i.jsxs(`details`,{children:[i.jsxs(`summary`,{children:[`Review · `,o.get(e)[0]]}),i.jsx(u,{topic:e,lines:o.get(e)})]},e):i.jsx(u,{topic:e,lines:o.get(e)},e)))]})}export{l as Lesson,d as default};
+`).map(e=>{let[t,n,a,o]=e.split(`|`);return[t,{page:n,prompt:a,reason:o}]}));function N({topic:e}){let t=A.get(e);return t?d.jsxs(d.Fragment,{children:[d.jsx(P,{lines:t,topic:e}),d.jsx(i,{topic:e}),d.jsx(`small`,{children:`For exam revision. Check clinical decisions against current local guidance.`})]}):null}function P({lines:e,topic:t}){let s=t&&M.get(t),[i,r,...l]=e,f=l.filter(e=>e.includes(`|`)),p=t&&k.get(t),m=l.filter(e=>!/[|→]/.test(e));return d.jsxs(`section`,{className:`study-note`,children:[p&&d.jsxs(`div`,{className:`must-know`,children:[d.jsxs(`h4`,{children:[d.jsx(c,{}),` Must know`]}),d.jsx(`ol`,{children:p.slice(0,3).map(e=>d.jsx(`li`,{children:e},e))})]}),d.jsx(`h4`,{children:i}),t&&d.jsxs(`div`,{className:`lesson-figure`,children:[t===`antimicrobials`&&d.jsx(D,{}),d.jsx(g,{topic:t}),d.jsx(b,{topic:t}),d.jsx(w,{topic:t})]}),l.filter(e=>e.includes(`→`)).map(e=>d.jsx(n,{practice:!0,line:e},e)),f.length>0&&d.jsx(`table`,{children:d.jsx(`tbody`,{children:f.map(e=>{let[t,n]=e.split(`|`);return d.jsxs(`tr`,{children:[d.jsx(`th`,{scope:`row`,children:t}),d.jsx(`td`,{children:n})]},t)})})}),m.length>0&&d.jsx(`ul`,{children:m.map(e=>d.jsx(`li`,{children:e},e))}),p&&d.jsxs(`div`,{className:`reasoning`,children:[d.jsxs(`h4`,{children:[d.jsx(u,{}),` In depth`]}),d.jsx(`dl`,{children:p.slice(3).map(e=>{let[t,n]=e.split(`|`);return d.jsxs(`div`,{children:[d.jsx(`dt`,{children:t}),d.jsx(`dd`,{children:n})]},t)})})]}),s&&d.jsxs(`details`,{className:`recall-check`,children:[d.jsxs(`summary`,{children:[d.jsx(a,{size:19}),s.prompt]}),d.jsx(`div`,{children:s.reason}),d.jsxs(`small`,{children:[`Tripathi, 8th ed. · `,/[–,]/.test(s.page)?`pp.`:`p.`,` `,s.page]})]}),d.jsxs(`small`,{className:`reading-reference`,children:[d.jsx(o,{}),` Further reading · K. D. Tripathi · Essentials of Medical Pharmacology, 8th ed. · `,r]})]})}function F({q:e}){let t=j.get(e.id),n=[...new Set(e.topics)],a={Q291:[`cancer`],Q145:[`dmards`],Q242:[`dmards`],C05:[`dmards`],Q395:[`pancuronium`,`reversal`],C03:[`blockade`,`pancuronium`,`reversal`],Q208:[`reactions`,`prescribing`],Q143:[`local`],Q017:[`antagonists`,`atenolol`]};return d.jsxs(d.Fragment,{children:[t&&d.jsx(P,{lines:[`Case reasoning`,t[0],...t.slice(1)]}),(a[e.id]??n).map(e=>A.has(e)&&(t?d.jsxs(`details`,{children:[d.jsxs(`summary`,{children:[`Review · `,A.get(e)[0]]}),d.jsx(P,{topic:e,lines:A.get(e)})]},e):d.jsx(P,{topic:e,lines:A.get(e)},e)))]})}export{N as Lesson,F as default};
