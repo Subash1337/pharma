@@ -1,0 +1,278 @@
+{
+  "sources": [
+    1
+  ],
+  "routes": [
+    1
+  ],
+  "disposition": [
+    2,
+    3
+  ],
+  "monitoring": [
+    3,
+    5,
+    7
+  ],
+  "metabolism": [
+    3,
+    71
+  ],
+  "interactions": [
+    71
+  ],
+  "receptors": [
+    4
+  ],
+  "response": [
+    4
+  ],
+  "reactions": [
+    5,
+    6
+  ],
+  "toxicity": [
+    5,
+    6,
+    8
+  ],
+  "genetics": [
+    4,
+    6,
+    25,
+    30,
+    61
+  ],
+  "dependence": [
+    6,
+    28,
+    29,
+    34
+  ],
+  "essential": [
+    5
+  ],
+  "selection": [
+    5,
+    50
+  ],
+  "prescribing": [
+    5
+  ],
+  "counselling": [
+    5
+  ],
+  "antimicrobials": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "stewardship": [
+    50
+  ],
+  "sulfonamides": [
+    51
+  ],
+  "gram-negative": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "penicillins": [
+    52
+  ],
+  "cephalosporins": [
+    52
+  ],
+  "tetracyclines": [
+    53
+  ],
+  "anaerobes": [
+    50,
+    52,
+    55,
+    62
+  ],
+  "antivirals": [
+    59,
+    60
+  ],
+  "malaria": [
+    61
+  ],
+  "parasites": [
+    62,
+    63
+  ],
+  "cancer": [
+    64
+  ],
+  "immunosuppression": [
+    65
+  ],
+  "nsaids": [
+    14
+  ],
+  "gout": [
+    15
+  ],
+  "dmards": [
+    15,
+    64
+  ],
+  "blockade": [
+    25
+  ],
+  "succinylcholine": [
+    25
+  ],
+  "pancuronium": [
+    25
+  ],
+  "reversal": [
+    7,
+    8,
+    25
+  ],
+  "myasthenia": [
+    7,
+    25,
+    65
+  ],
+  "antihistamines": [
+    11
+  ],
+  "antifungals": [
+    58
+  ],
+  "leprosy": [
+    57
+  ],
+  "scabies": [
+    67
+  ],
+  "psoriasis": [
+    20,
+    66
+  ],
+  "acne": [
+    66
+  ],
+  "vitiligo": [
+    66
+  ],
+  "cholinergic": [
+    7
+  ],
+  "poisoning": [
+    7,
+    8
+  ],
+  "adrenergic": [
+    6,
+    9
+  ],
+  "antagonists": [
+    10
+  ],
+  "atenolol": [
+    10
+  ],
+  "nicotine": [
+    6,
+    7,
+    8
+  ],
+  "ocular": [
+    7,
+    8,
+    9,
+    10,
+    53,
+    55
+  ],
+  "ent": [
+    8,
+    11,
+    50,
+    52
+  ],
+  "antimuscarinics": [
+    8
+  ],
+  "atropine": [
+    7,
+    8
+  ],
+  "gram-positive": [
+    52,
+    55
+  ],
+  "antidepressants": [
+    33,
+    35
+  ],
+  "bipolar": [
+    32,
+    33
+  ],
+  "antipsychotics": [
+    32
+  ],
+  "anxiety": [
+    29,
+    33
+  ],
+  "obesity": [
+    9,
+    35
+  ],
+  "general": [
+    27
+  ],
+  "local": [
+    9,
+    26
+  ],
+  "premedication": [
+    27
+  ],
+  "hypnotics": [
+    29
+  ],
+  "opioids": [
+    34
+  ],
+  "nonopioids": [
+    12,
+    14
+  ],
+  "alcohol": [
+    28
+  ],
+  "dopamine": [
+    31
+  ],
+  "adjuncts": [
+    31
+  ],
+  "antiepileptics": [
+    30
+  ],
+  "valproate": [
+    30
+  ],
+  "status": [
+    30
+  ],
+  "analeptics": [
+    34,
+    35
+  ]
+}

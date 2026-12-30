@@ -1,3 +1,7 @@
+import { lazy, Suspense } from "react";
+import bookLinks from "./bookLinks.json";
+import "./book.css";
+const Book = lazy(() => import("./Book"));
 import { TopicLesson } from "./Answer";
 import { createRoot } from "react-dom/client";
 import {
@@ -385,6 +389,10 @@ function App() {
             Random chapter
           </button>
         </div>
+        <a className="book-banner" href="#/book">
+          <BookOpen /><span><strong>Tripathi · 8th edition</strong>
+          <small>71 chapters across 10 PDF parts · Read in book order</small></span><ArrowRight />
+        </a>
         <div className="tools">
           <div className="segments">
             {[undefined, ...systems].map((s, i) => (
@@ -669,6 +677,11 @@ function App() {
               <div key={hash} className="reading-content">
                 {selected === 0 && filter && (
                   <>
+                    <div className="book-links">
+                      <a href="#/book"><BookOpen /> Tripathi 8e</a>
+                      {bookLinks[filter as keyof typeof bookLinks].map(n =>
+                        <a key={n} href={"#/book/"+n}>Ch. {n} ↗</a>)}
+                    </div>
                     <TopicLesson topic={filter} />
                     <h2>Theory questions</h2>
                   </>
@@ -843,6 +856,7 @@ function App() {
             </a>
           ))}
         </nav>
+        <a href="#/book" aria-current={mode === "book"}><BookOpen />Tripathi chapters</a>
         <div className="sideLabel">Syllabus</div>
         <a href="#/study" aria-current={!group && mode === "study"}>
           <LayoutGrid />
@@ -957,7 +971,9 @@ function App() {
       </header>
       <main>
         <div hidden={!!term}>
-          {mode === "practice"
+          {mode === "book"
+            ? <Suspense fallback="Opening book…"><Book route={system} /></Suspense>
+            : mode === "practice"
             ? practicePage()
             : mode === "revision"
               ? revision()

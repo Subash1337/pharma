@@ -1,0 +1,29 @@
+.book-banner,.bk-row,.bk-nav,.bk-nav a,.book-links,.book-links :is(button,a) {
+ display:flex;align-items:center;gap:12px
+}
+.book-banner,.bk-sheet,.bk-test,.book-links :is(input,a,button) {
+ border:1px solid var(--line);border-radius:14px;background:var(--panel)
+}
+.book-banner {padding:18px;margin:0 0 22px;background:linear-gradient(115deg,color-mix(in srgb,var(--mint) 12%,var(--panel)),var(--panel))}
+.book-banner span,.bk-row span {flex:1}
+.book-banner svg,.bk b,.bk-row:hover,.bk-test summary,.bk-nav a:hover,.bk-row svg[aria-label],.book-links svg {color:var(--mint)}
+.book-banner small,.bk small {display:block;font-size:13px;color:var(--muted);font-weight:500;margin:4px 0}
+.bk {max-width:890px;margin:auto;overflow-wrap:anywhere}
+.bk progress {width:100%;accent-color:var(--mint);height:7px}
+.bk h1 {margin:12px 0 20px}
+.bk h2 {font-size:19px;margin:24px 0 6px}
+.bk b {font-size:12px;letter-spacing:.09em}
+.book-links {flex-wrap:wrap;gap:7px;margin:18px 0}
+.book-links :is(a,button,input) {padding:10px 13px;font-weight:700;gap:8px;font-size:14px;border-radius:10px}
+.book-links input {flex:1 1 270px;min-width:0;font-weight:500}
+.book-links :is([aria-current=true],[aria-pressed=true],a:hover,button:hover),.book-banner:hover {border-color:var(--mint);color:var(--mint)}
+.bk-row {padding:18px 4px;border-bottom:1px solid var(--line);font-weight:750}
+.bk-row b {width:36px;font-size:16px}
+.bk-sheet {padding:clamp(16px,4vw,48px)}
+.bk-sheet p {font-size:17px;line-height:1.75;margin:10px 0 20px}
+.bk-flow {border-left:3px solid var(--mint);padding-left:16px}
+.bk-test {background:var(--bg);padding:20px;margin:24px 0}
+.bk-test summary {font-weight:bold}
+.bk-nav {justify-content:space-between;margin:24px 0;font-weight:700}
+.bk-nav a {max-width:48%;font-size:14px}
+.bk-nav a:last-child {text-align:right}
