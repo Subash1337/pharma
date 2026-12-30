@@ -1,4 +1,11 @@
-import { useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -65,17 +72,75 @@ function Tasks({ station }: { station: Station }) {
   );
 }
 
+function StationClock({
+  id,
+  deadline,
+  advance,
+  children,
+}: {
+  id: string;
+  deadline: number;
+  advance: (id: string) => void;
+  children: ReactNode;
+}) {
+  const [remaining, setRemaining] = useState(() =>
+    Math.max(0, Math.ceil((deadline - Date.now()) / 1000)),
+  );
+  useEffect(() => {
+    let timer: number;
+    function tick() {
+      window.clearTimeout(timer);
+      if (document.hidden) return;
+      const ms = deadline - Date.now();
+      if (ms <= 0) return advance(id);
+      const left = Math.ceil(ms / 1000);
+      setRemaining(left);
+      // Align to the next displayed second, even after a delayed wakeup.
+      timer = window.setTimeout(tick, ms - (left - 1) * 1000);
+    }
+    tick();
+    document.addEventListener("visibilitychange", tick);
+    window.addEventListener("pageshow", tick);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", tick);
+      window.removeEventListener("pageshow", tick);
+    };
+  }, [id, deadline, advance]);
+
+  return (
+    <>
+      <div className="pr-head">
+        {children}
+        <span
+          role="timer"
+          aria-label="Time remaining"
+          className={"pr-time" + (remaining <= 15 ? " pr-urgent" : "")}
+        >
+          <Clock3 size={19} aria-hidden="true" />
+          {time(remaining)}
+        </span>
+      </div>
+      <progress
+        aria-label="Time remaining"
+        value={remaining}
+        max={seconds(id)}
+      />
+    </>
+  );
+}
+
 export default function Practice() {
   const [session, setSession] = useState(restore);
   const [filter, setFilter] = useState("");
   const [limit, setLimit] = useState(5);
   const [shuffle, setShuffle] = useState(true);
-  const [now, setNow] = useState(Date.now);
   const [volatile, setVolatile] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const id = session?.ids[session.index];
   const station = id ? stations.get(id) : undefined;
-  const deadline = session?.deadline;
+  const screen = session ? (id ?? "review") : "setup";
+  const previousScreen = useRef(screen);
 
   useEffect(() => {
     if (!session) return;
@@ -87,9 +152,8 @@ export default function Practice() {
     }
   }, [session]);
 
-  function advance(current: string, end = false) {
+  const advance = useCallback((current: string, end = false) => {
     const timestamp = Date.now();
-    setNow(timestamp);
     setSession((prev) => {
       // Expiry, visibility changes and the advance button may race.
       if (!prev || prev.ids[prev.index] !== current) return prev;
@@ -101,37 +165,30 @@ export default function Practice() {
         deadline: next ? timestamp + seconds(next) * 1000 : 0,
       };
     });
-  }
+  }, []);
 
   useEffect(() => {
-    if (!id || deadline === undefined) return;
-    function tick() {
-      if (document.hidden) return;
-      const timestamp = Date.now();
-      if (timestamp >= deadline!) advance(id!);
-      else setNow(timestamp);
+    if (screen === previousScreen.current) return;
+    previousScreen.current = screen;
+    const title = heading.current;
+    if (!title) return;
+    title.focus({ preventScroll: true });
+    const headerBottom =
+      document.querySelector("header")?.getBoundingClientRect().bottom ?? 0;
+    if (title.getBoundingClientRect().top < headerBottom) {
+      title.scrollIntoView({ block: "nearest" });
     }
-    tick();
-    const interval = window.setInterval(tick, 250);
-    document.addEventListener("visibilitychange", tick);
-    window.addEventListener("pageshow", tick);
-    return () => {
-      clearInterval(interval);
-      document.removeEventListener("visibilitychange", tick);
-      window.removeEventListener("pageshow", tick);
-    };
-  }, [id, deadline]);
+  }, [screen]);
 
-  useEffect(() => {
-    if (session) {
-      heading.current?.focus({ preventScroll: true });
-      window.scrollTo(0, 0);
-    }
-  }, [id, !!session]);
-
-  const available = Array.from(stations.values()).filter(
-    (q) =>
-      !filter || q.chapter === filter || chapter(q.chapter).system === filter,
+  const available = useMemo(
+    () =>
+      Array.from(stations.values()).filter(
+        (q) =>
+          !filter ||
+          q.chapter === filter ||
+          chapter(q.chapter).system === filter,
+      ),
+    [filter],
   );
   const count = Math.min(limit, available.length);
   function start() {
@@ -143,7 +200,6 @@ export default function Practice() {
       }
     }
     const startTime = Date.now();
-    setNow(startTime);
     setSession({
       ids: ids.slice(0, count),
       index: 0,
@@ -163,7 +219,9 @@ export default function Practice() {
         <a href="#/practice/browse" className="library">
           Browse untimed stations <ArrowUpRight />
         </a>
-        <h1>Practice</h1>
+        <h1 ref={heading} tabIndex={-1}>
+          Practice
+        </h1>
         <section className="pr-panel">
           <h2>
             <Timer aria-hidden="true" /> Timed OSPE
@@ -231,29 +289,20 @@ export default function Practice() {
 
   const { ids, drafts, index } = session;
   if (station && id) {
-    const remaining = Math.max(0, Math.ceil((session.deadline - now) / 1000));
     const draft = drafts[id] ?? "";
     return (
       <div className="practice">
-        <div className="pr-head">
+        <StationClock
+          key={id}
+          id={id}
+          deadline={session.deadline}
+          advance={advance}
+        >
           <h1 ref={heading} tabIndex={-1}>
             Station {index + 1} of {ids.length}
           </h1>
-          <span
-            role="timer"
-            aria-label="Time remaining"
-            className={"pr-time" + (remaining <= 15 ? " pr-urgent" : "")}
-          >
-            <Clock3 size={19} aria-hidden="true" />
-            {time(remaining)}
-          </span>
-        </div>
-        <progress
-          aria-label="Time remaining"
-          value={remaining}
-          max={seconds(id)}
-        />
-        <section className="pr-panel" key={id}>
+        </StationClock>
+        <section className="pr-panel" key={"panel-" + id}>
           <h2>{station.prompt}</h2>
           <Tasks station={station} />
           <label className="pr-label" htmlFor="pr-draft">
@@ -359,7 +408,6 @@ export default function Practice() {
               setVolatile(true);
             }
             setSession(null);
-            window.scrollTo(0, 0);
           }}
         >
           New session <ArrowRight size={18} />

@@ -257,3 +257,20 @@
     font-size: 18px;
   }
 }
+.practice h1 {
+  scroll-margin-top: 96px;
+}
+.practice :is(button, summary, .pr-shuffle) {
+  touch-action: manipulation;
+}
+.practice .pr-primary {
+  min-width: 160px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .practice summary svg {
+    transition: transform 160ms ease;
+  }
+  .practice progress::-webkit-progress-value {
+    transition: width 180ms linear;
+  }
+}

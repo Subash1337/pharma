@@ -1,7 +1,7 @@
 import { createRoot } from "react-dom/client";
 import {
-  lazy,
-  Suspense,
+  useLayoutEffect,
+  useMemo,
   useState,
   useEffect,
   useRef,
@@ -46,7 +46,7 @@ import { catalog, syllabus, questions, type Question } from "./study";
 import QuestionList, { useProgress } from "./QuestionList";
 import "@fontsource-variable/manrope";
 import "./style.css";
-const Practice = lazy(() => import("./Practice"));
+import Practice from "./Practice";
 const { chapters, systems } = syllabus;
 const icons = [
   Bug,
@@ -87,7 +87,8 @@ const nav = [
 function App() {
   const [hash, setHash] = useState(location.hash);
   const [query, search] = useState("");
-  const term = useDeferredValue(query.trim());
+  const deferred = useDeferredValue(query.trim());
+  const term = query.trim() ? deferred : "";
   const [drawer, open] = useState(false);
   const [light, setLight] = useState(localStorage.theme === "light");
   const [priority, setPriority] = useState("All priorities");
@@ -98,16 +99,91 @@ function App() {
   const [, mode = "study", system, chapter, topic, tab] = hash.split("/");
   const active = chapters.find((c) => c.id === chapter);
   const group = systems.find((s) => s.id === system);
-  const recent = chapters.find((c) => c.id === localStorage.lastChapter);
+  const recent =
+    active ?? chapters.find((c) => c.id === localStorage.lastChapter);
   const clear = () => {
     open(false);
     search("");
   };
+  // Keep filter changes in place. History entries own their scroll position,
+  // including two separate visits to the same chapter.
+  const positions = useRef(new Map<number, number>());
+  const entry = useRef(0);
+  const previous = useRef({ hash, searching: false });
+  const searching = !!term;
+  const gridRef = useRef<HTMLDivElement>(null);
+  const cardPositions = useRef(new Map<HTMLElement, number[]>());
+  useLayoutEffect(() => {
+    const old = previous.current;
+    previous.current = { hash, searching };
+    if (old.hash !== hash) {
+      const backTo = history.state?.pharmaEntry;
+      const withinView = (url: string) => {
+        const [, area = "study", , id] = url.split("/");
+        return area === "study"
+          ? id || "grid"
+          : area === "revision"
+            ? area
+            : url;
+      };
+      const same = withinView(old.hash) === withinView(hash);
+      const y =
+        backTo == null
+          ? same && !old.searching
+            ? scrollY
+            : 0
+          : (positions.current.get(backTo) ?? 0);
+      if (backTo == null) {
+        entry.current++;
+        history.replaceState({ pharmaEntry: entry.current }, "");
+      }
+      if (scrollY !== y) window.scrollTo(0, y);
+      positions.current.set(history.state.pharmaEntry, scrollY);
+    } else if (old.searching !== searching) {
+      window.scrollTo(
+        0,
+        searching ? 0 : (positions.current.get(history.state.pharmaEntry) ?? 0),
+      );
+    }
+  }, [hash, searching]);
+
+  // Animate only short moves of surviving grid items. Never fade the whole page.
+  useLayoutEffect(() => {
+    const grid = gridRef.current;
+    const before = cardPositions.current;
+    const after = new Map<HTMLElement, number[]>();
+    cardPositions.current = after;
+    if (
+      !grid ||
+      searching ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
+      return;
+    for (const card of grid.querySelectorAll<HTMLElement>(".card")) {
+      after.set(card, [card.offsetLeft, card.offsetTop]);
+    }
+    for (const [card, [x, y]] of after) {
+      const last = before.get(card);
+      if (!last) continue;
+      const dx = last[0] - x,
+        dy = last[1] - y;
+      if ((dx || dy) && Math.hypot(dx, dy) < grid.clientWidth) {
+        card.animate(
+          [{ translate: dx + "px " + dy + "px" }, { translate: "0 0" }],
+          { duration: 195, easing: "cubic-bezier(.2,.75,.25,1)" },
+        );
+      }
+    }
+  }, [hash, priority, sort, searching]);
+
   useEffect(() => {
+    const original = history.scrollRestoration;
+    history.scrollRestoration = "manual";
+    history.replaceState({ pharmaEntry: 0 }, "");
+    positions.current.set(0, scrollY);
     const navigate = () => {
       clear();
       setHash(location.hash);
-      window.scrollTo(0, 0);
     };
     function keys(e: KeyboardEvent) {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
@@ -121,11 +197,20 @@ function App() {
         input.current?.blur();
       }
     }
-    const scroll = () => show(scrollY > 500);
+    const scroll = () => {
+      if (
+        !previous.current.searching &&
+        history.state?.pharmaEntry != null &&
+        location.hash === previous.current.hash
+      )
+        positions.current.set(history.state.pharmaEntry, scrollY);
+      show(scrollY > 500);
+    };
     window.addEventListener("hashchange", navigate);
     window.addEventListener("keydown", keys);
     window.addEventListener("scroll", scroll);
     return () => {
+      history.scrollRestoration = original;
       window.removeEventListener("hashchange", navigate);
       window.removeEventListener("keydown", keys);
       window.removeEventListener("scroll", scroll);
@@ -141,9 +226,10 @@ function App() {
     document.documentElement.dataset.theme = light ? "light" : "dark";
     localStorage.theme = light ? "light" : "dark";
   }, [light]);
-  function list(items: Question[]) {
+  const limits = useMemo(() => new Map<string, number>(), []);
+  function list(items: Question[], view = hash) {
     return items.length ? (
-      <QuestionList items={items} />
+      <QuestionList items={items} limits={limits} view={view} />
     ) : (
       <div className="blank">No questions here yet. Try another selection.</div>
     );
@@ -219,13 +305,9 @@ function App() {
             Clear priority filter
           </button>
         )}
-        <div className="grid">
-          {visible.map(({ Icon, ...c }, i) => (
-            <section
-              key={c.id}
-              className={"card " + c.color}
-              style={{ animationDelay: Math.min(i, 8) * 28 + "ms" }}
-            >
+        <div className="grid" ref={gridRef}>
+          {visible.map(({ Icon, ...c }) => (
+            <section key={c.id} className={"card " + c.color}>
               <div className="captop">
                 <span className="tile">
                   <Icon />
@@ -386,13 +468,9 @@ function App() {
           {list(catalog.playableStations as Question[])}
         </>
       );
-    return (
-      <Suspense fallback={<p>Loading practice…</p>}>
-        <Practice />
-      </Suspense>
-    );
+    return <Practice />;
   }
-  const results = term ? catalog.search(term) : null;
+  const results = useMemo(() => (term ? catalog.search(term) : null), [term]);
   return (
     <>
       {drawer && (
@@ -454,7 +532,7 @@ function App() {
         {recent && (
           <>
             <div className="sideLabel">Continue studying</div>
-            <a className="resume" href={localStorage.resume}>
+            <a className="resume" href={active ? hash : localStorage.resume}>
               <History />
               {recent.title}
             </a>
@@ -486,7 +564,6 @@ function App() {
             value={query}
             onChange={(e) => {
               search(e.target.value);
-              window.scrollTo(0, 0);
             }}
           />
           {query ? (
@@ -513,7 +590,7 @@ function App() {
           <Bookmark />
         </a>
       </header>
-      <main key={hash}>
+      <main>
         <div hidden={!!term}>
           {mode === "practice"
             ? practicePage()
@@ -540,7 +617,7 @@ function App() {
                 </a>
               ))}
             </div>
-            {list(results.questions as Question[])}
+            {list(results.questions as Question[], "search")}
           </>
         )}
         <footer>

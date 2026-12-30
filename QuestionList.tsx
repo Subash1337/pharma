@@ -1,4 +1,5 @@
 import {
+  memo,
   useEffect,
   useId,
   useMemo,
@@ -96,13 +97,10 @@ const actions = [
 const topicById = new Map(syllabus.topics.map((t) => [t.id, t]));
 const batchSize = 15;
 
-function QuestionRow({
+const QuestionRow = memo(function QuestionRow({
   q,
-  progress,
-}: {
-  q: Question;
-  progress: ReturnType<typeof useProgress>;
-}) {
+  ...progress
+}: { q: Question } & Record<Group, boolean>) {
   const id = useId();
   const [notice, setNotice] = useState("");
   const history = papers.occurrences.filter((r) => r.questionId === q.id);
@@ -199,7 +197,7 @@ function QuestionRow({
       )}
       <div className="ql-actions">
         {actions.map(({ group, label, Icon }) => {
-          const active = progress[group].includes(q.id);
+          const active = progress[group];
           return (
             <button
               key={group}
@@ -211,7 +209,13 @@ function QuestionRow({
                 size={16}
                 fill={active && group !== "reviewed" ? "currentColor" : "none"}
               />
-              {group === "saved" && active ? "Saved" : label}
+              {group === "saved" ? (
+                <span className="ql-label" data-width="Saved">
+                  {active ? "Saved" : label}
+                </span>
+              ) : (
+                label
+              )}
             </button>
           );
         })}
@@ -222,34 +226,63 @@ function QuestionRow({
           aria-label="Copy question and tasks"
         >
           {copied ? <Check size={16} /> : <Copy size={16} />}
-          <span>{copied ? "Copied" : "Copy"}</span>
+          <span className="ql-label" data-width="Copied">
+            {copied ? "Copied" : "Copy"}
+          </span>
         </button>
       </div>
-      <div className="ql-note" role="status">
+      <div className={copied ? "ql-announcement" : "ql-note"} role="status">
         {notice}
       </div>
     </article>
   );
-}
+});
 
-export default function QuestionList({ items }: { items: Question[] }) {
-  const progress = useProgress();
-  const [limit, setLimit] = useState(batchSize);
-  const first = items[0]?.id;
-  useEffect(() => setLimit(batchSize), [first]);
+export default function QuestionList({
+  items,
+  limits,
+  view,
+}: {
+  items: Question[];
+  limits: Map<string, number>;
+  view: string;
+}) {
+  const { saved, difficult, reviewed } = useProgress();
+  const flags = useMemo(
+    () => ({
+      saved: new Set(saved),
+      difficult: new Set(difficult),
+      reviewed: new Set(reviewed),
+    }),
+    [saved, difficult, reviewed],
+  );
+  // Restore expanded batches before the parent restores its scroll position.
+  const [expanded, setExpanded] = useState({
+    view,
+    limit: limits.get(view) ?? batchSize,
+  });
+  const limit =
+    expanded.view === view ? expanded.limit : (limits.get(view) ?? batchSize);
+  function showMore() {
+    const next = limit + batchSize;
+    limits.set(view, next);
+    setExpanded({ view, limit: next });
+  }
   if (!items.length)
     return <p className="ql-empty">No questions in this selection.</p>;
   return (
     <div className="ql-list">
       {items.slice(0, limit).map((q) => (
-        <QuestionRow key={q.id} q={q} progress={progress} />
+        <QuestionRow
+          key={q.id}
+          q={q}
+          saved={flags.saved.has(q.id)}
+          difficult={flags.difficult.has(q.id)}
+          reviewed={flags.reviewed.has(q.id)}
+        />
       ))}
       {limit < items.length && (
-        <button
-          type="button"
-          className="ql-more"
-          onClick={() => setLimit(limit + batchSize)}
-        >
+        <button type="button" className="ql-more" onClick={showMore}>
           Show {Math.min(batchSize, items.length - limit)} more ·{" "}
           {items.length - limit} remaining
         </button>
