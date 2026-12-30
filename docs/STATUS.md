@@ -8,3 +8,8 @@ Next steps are independent visual reviews in docs/OSPE.md, REVISION.md and TRIPA
 corresponding curated JSON transcriptions, subject C import, web cases, topic linkage,
 independent validation and coverage report. Use docs/PHASE-1.md as the acceptance checklist.
 UI development waits for that gate. Answers and media remain out of scope.
+
+Checkpoint 2. Draft topic vocabulary in curated/topics.txt. The 41 rows of
+curated/objectives.tsv follow the three theory sections and practical list in source order.
+Each has a stable key, topic links and original written and oral prompts. PDF transcriptions
+are in progress. NICE, WHO and CDC access currently denied by the environment proxy.

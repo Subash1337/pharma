@@ -1,0 +1,1384 @@
+[
+  {
+    "id": "tripathi-pneumonia-route",
+    "kind": "case",
+    "chapter": "kinetics",
+    "prompt": "A five-year-old has high fever, rapid breathing, chest indrawing and mild dehydration. The clinician suspects pneumonia and has ordered cultures. The chosen antibiotic has oral, intramuscular and intravenous formulations.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 31,
+        "printedPage": 14,
+        "exercise": "1.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which route would you choose in this setting and why?",
+        "marks": null
+      },
+      {
+        "prompt": "How should the timing of the first dose relate to the investigations?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-iron-absorption",
+    "kind": "case",
+    "chapter": "kinetics",
+    "prompt": "An adult with iron deficiency takes an antacid with each ferrous fumarate capsule because of stomach discomfort. After a month, haemoglobin has barely changed.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 44,
+        "printedPage": 27,
+        "exercise": "2.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How could the timing of these medicines affect the response to oral iron?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-aspirin-glibenclamide",
+    "kind": "case",
+    "chapter": "metabolism",
+    "prompt": "A patient taking glibenclamide uses repeated doses of aspirin for dental pain. Sweating, tremor and confusion follow and settle after glucose.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 44,
+        "printedPage": 27,
+        "exercise": "2.2"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How might the two medicines interact to produce this episode?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you select a different analgesic?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-contraception-failure",
+    "kind": "case",
+    "chapter": "metabolism",
+    "prompt": "A patient using a combined contraceptive pill becomes pregnant after starting isoniazid, rifampicin, pyrazinamide and ethambutol for tuberculosis.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 61,
+        "printedPage": 44,
+        "exercise": "3.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which pharmacokinetic change could account for contraceptive failure?",
+        "marks": null
+      },
+      {
+        "prompt": "What counselling was needed when treatment began?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-oral-loading",
+    "kind": "case",
+    "chapter": "kinetics",
+    "prompt": "A 60 kg adult with tonic-clonic seizures is to start a hypothetical oral antiseizure medicine. Target steady-state concentration is 6 mg/L, bioavailability 70%, volume of distribution 1.4 L/kg, clearance 80 mL/h/kg and half-life 15 h.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 61,
+        "printedPage": 44,
+        "exercise": "3.2"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What oral loading dose follows from these parameters?",
+        "marks": null
+      },
+      {
+        "prompt": "What daily maintenance dose would you calculate before rounding?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-folate-rescue",
+    "kind": "case",
+    "chapter": "targets",
+    "prompt": "A patient receiving methotrexate develops mouth ulcers and megaloblastic anaemia. The drug occupies the substrate site of dihydrofolate reductase with much higher affinity than dihydrofolate.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 87,
+        "printedPage": 70,
+        "exercise": "4.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you classify the inhibition?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you choose between folic and folinic acid for rescue on mechanistic grounds?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-cirrhosis-monitoring",
+    "kind": "case",
+    "chapter": "safety",
+    "prompt": "After brisk diuresis on furosemide for cirrhotic ascites, a patient becomes confused and faints on standing as urine output starts to fall. Potassium is 2.8 mEq/L and blood pH is 7.6.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 108,
+        "printedPage": 91,
+        "exercise": "5.1"
+      },
+      {
+        "source": "tripathi6",
+        "page": 48,
+        "printedPage": 638,
+        "exercise": "42.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What adverse effects could explain this presentation?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you explain the falling diuretic response and reassess treatment and monitoring?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-jaundice-suspects",
+    "kind": "case",
+    "chapter": "safety",
+    "prompt": "A patient develops jaundice, a tender liver and raised transaminases in the fourth week of combined isoniazid, rifampicin, pyrazinamide and ethambutol therapy.",
+    "refs": [
+      {
+        "source": "tripathi1",
+        "page": 118,
+        "printedPage": 101,
+        "exercise": "6.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What determines whether treatment should be interrupted?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you assess causality and plan an alternative regimen under current guidance?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-fatigable-weakness",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "A patient reports intermittent double vision, drooping eyelids and weakness when chewing. Myasthenia gravis is suspected.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 11,
+        "printedPage": 123,
+        "exercise": "7.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What role and limitations do pharmacological tests have here?",
+        "marks": null
+      },
+      {
+        "prompt": "What can drug treatment achieve over time?",
+        "marks": null
+      },
+      {
+        "prompt": "When might surgical assessment be relevant?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-vertigo-retention",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "An older adult with a longstanding weak urinary stream develops acute urinary retention two days after starting dimenhydrinate for vertigo.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 23,
+        "printedPage": 135,
+        "exercise": "8.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Could this medicine precipitate the episode and through what receptor action?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-pupil-dilation",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "A patient seeing halos around lights has raised intraocular pressure. A retinal examination is proposed.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 40,
+        "printedPage": 152,
+        "exercise": "9.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What should be assessed before pupil dilation and how would that affect the choice of mydriatic?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-terazosin-collapse",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "An older man with prostatic enlargement faints when getting out of bed after his first dose of terazosin. He recovers on lying down.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 59,
+        "printedPage": 171,
+        "exercise": "10.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Why might terazosin improve his urinary symptoms?",
+        "marks": null
+      },
+      {
+        "prompt": "How could the drug account for the collapse?",
+        "marks": null
+      },
+      {
+        "prompt": "What precautions should accompany initiation?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-glaucoma-wheeze",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "A patient with occasional asthma develops severe wheeze shortly after starting timolol eye drops for raised intraocular pressure.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 59,
+        "printedPage": 171,
+        "exercise": "10.2"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How could a topical medicine precipitate this reaction?",
+        "marks": null
+      },
+      {
+        "prompt": "What would you consider before selecting an alternative for glaucoma?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-driver-rhinitis",
+    "kind": "case",
+    "chapter": "skin",
+    "prompt": "A taxi driver experiences recurrent springtime sneezing, watery eyes and nasal itching. Seasonal allergic rhinitis is diagnosed.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 72,
+        "printedPage": 184,
+        "exercise": "11.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which oral antihistamines are appropriate or unsuitable given the occupation, and why?",
+        "marks": null
+      },
+      {
+        "prompt": "How would your approach differ for prevention throughout the season?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-recurrent-headache",
+    "kind": "case",
+    "chapter": "anaesthesia",
+    "prompt": "A patient experiences increasingly frequent disabling attacks of unilateral pulsating headache with visual symptoms and vomiting. Paracetamol and ibuprofen no longer work.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 84,
+        "printedPage": 196,
+        "exercise": "12.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What history and assessment should precede a new analgesic strategy?",
+        "marks": null
+      },
+      {
+        "prompt": "Which acute therapy and timing could be considered?",
+        "marks": null
+      },
+      {
+        "prompt": "What would justify preventive medication?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-knee-pain-aspirin",
+    "kind": "case",
+    "chapter": "arthritis",
+    "prompt": "A patient with knee osteoarthritis takes daily low-dose aspirin following a myocardial infarction and coronary stenting.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 114,
+        "printedPage": 226,
+        "exercise": "14.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How does cardiovascular history affect analgesic selection?",
+        "marks": null
+      },
+      {
+        "prompt": "Which NSAIDs raise particular concerns alongside aspirin?",
+        "marks": null
+      },
+      {
+        "prompt": "What role might topical therapy have?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-hand-stiffness",
+    "kind": "case",
+    "chapter": "arthritis",
+    "prompt": "A patient has persistent symmetrical hand swelling and hours of morning stiffness despite diclofenac and pantoprazole. Rheumatoid arthritis has been confirmed without radiographic erosions.",
+    "refs": [
+      {
+        "source": "tripathi2",
+        "page": 123,
+        "printedPage": 235,
+        "exercise": "15.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What would changing the NSAID achieve?",
+        "marks": null
+      },
+      {
+        "prompt": "Which additional drug class should be considered and why?",
+        "marks": null
+      },
+      {
+        "prompt": "What pretreatment checks and response timeline would you discuss?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you reassess the need for pantoprazole?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-frequent-inhaler",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "An adult with asthma relies on inhaled salbutamol for daily attacks and now wakes with wheeze several nights a week. Spirometry improves after inhalation.",
+    "refs": [
+      {
+        "source": "tripathi3",
+        "page": 17,
+        "printedPage": 254,
+        "exercise": "16.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How does the drug produce rapid relief?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you reassess the roles of reliever and controller medicines under current guidance?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-theophylline-interaction",
+    "kind": "case",
+    "chapter": "metabolism",
+    "prompt": "An adult with COPD taking sustained-release theophylline and inhaled ipratropium starts erythromycin and paracetamol. Three days later the fever settles but tremor, palpitations, insomnia and vomiting develop.",
+    "refs": [
+      {
+        "source": "tripathi3",
+        "page": 17,
+        "printedPage": 254,
+        "exercise": "16.2"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How might a change in clearance explain these symptoms?",
+        "marks": null
+      },
+      {
+        "prompt": "What prescribing and monitoring steps could prevent this problem?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-delayed-response",
+    "kind": "case",
+    "chapter": "targets",
+    "prompt": "A patient with Graves disease waits several weeks for relief on carbimazole. A year later, while still taking it, neck swelling returns with fatigue, high TSH and low free thyroxine.",
+    "refs": [
+      {
+        "source": "tripathi3",
+        "page": 42,
+        "printedPage": 279,
+        "exercise": "18.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How could onset of effect lag behind drug action?",
+        "marks": null
+      },
+      {
+        "prompt": "What could relieve adrenergic symptoms early in therapy?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you interpret the later findings and review treatment?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-steroid-surgery",
+    "kind": "case",
+    "chapter": "safety",
+    "prompt": "A patient has been tapering prednisolone after several weeks of high-dose therapy. An open fracture now requires surgery under general anaesthesia.",
+    "refs": [
+      {
+        "source": "tripathi3",
+        "page": 82,
+        "printedPage": 319,
+        "exercise": "20.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What perioperative risks arise from recent corticosteroid exposure?",
+        "marks": null
+      },
+      {
+        "prompt": "How should the team assess whether to interrupt or adjust treatment after surgery?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-prostate-pain",
+    "kind": "case",
+    "chapter": "chemotherapy",
+    "prompt": "A patient with prostate cancer and a painful bone lesion declines surgery. Bone pain and obstructive urinary symptoms worsen in the first week of triptorelin therapy.",
+    "refs": [
+      {
+        "source": "tripathi3",
+        "page": 92,
+        "printedPage": 329,
+        "exercise": "21.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How could the drug account for this early change and does it establish treatment failure?",
+        "marks": null
+      },
+      {
+        "prompt": "What might reduce this risk?",
+        "marks": null
+      },
+      {
+        "prompt": "What options address the skeletal pain?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-tamoxifen-monitoring",
+    "kind": "case",
+    "chapter": "chemotherapy",
+    "prompt": "A postmenopausal patient receives tamoxifen after surgery for oestrogen receptor-positive breast cancer. Ultrasound shows endometrial thickening after a year without bleeding.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 3,
+        "printedPage": 353,
+        "exercise": "22.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How could receptor actions explain the finding and what is its significance?",
+        "marks": null
+      },
+      {
+        "prompt": "What information would guide continuing or changing adjuvant therapy?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-contraceptive-screening",
+    "kind": "case",
+    "chapter": "safety",
+    "prompt": "A parent nine months after delivery requests oral contraception for birth spacing.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 3,
+        "printedPage": 353,
+        "exercise": "22.2"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which history and examination findings affect suitability and formulation choice?",
+        "marks": null
+      },
+      {
+        "prompt": "Which investigations, if any, are necessary before prescribing?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-burn-intubation",
+    "kind": "case",
+    "chapter": "blockers",
+    "prompt": "An adult with burns over 40% of the body needs intubation and brief surgery under general anaesthesia. The interval since injury is unclear.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 35,
+        "printedPage": 385,
+        "exercise": "25.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would time since the burn affect your choice of neuromuscular blocker and why?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-labour-analgesia",
+    "kind": "case",
+    "chapter": "anaesthesia",
+    "prompt": "A healthy patient in uncomplicated labour at term requests pain relief while planning a vaginal delivery.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 47,
+        "printedPage": 397,
+        "exercise": "26.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which regional technique could be considered?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you select a local anaesthetic for this purpose?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-breakthrough-seizures",
+    "kind": "case",
+    "chapter": "seizures",
+    "prompt": "A teenager taking carbamazepine has been seizure-free for a year. Two seizures occur after a night of drinking alcohol and little sleep.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 73,
+        "printedPage": 423,
+        "exercise": "28.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How might these exposures affect seizure control?",
+        "marks": null
+      },
+      {
+        "prompt": "What should be reviewed before changing maintenance treatment?",
+        "marks": null
+      },
+      {
+        "prompt": "What counselling would you offer?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-late-night-hypnotic",
+    "kind": "case",
+    "chapter": "anaesthesia",
+    "prompt": "An older adult with intermittent difficulty falling asleep requests a sleeping tablet for use late at night. Daytime concentration is already poor.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 87,
+        "printedPage": 437,
+        "exercise": "29.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess whether occasional hypnotic use is appropriate?",
+        "marks": null
+      },
+      {
+        "prompt": "Which pharmacokinetic and age-related risks influence next-day impairment?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-new-seizures",
+    "kind": "case",
+    "chapter": "seizures",
+    "prompt": "A young adult has two convulsive episodes a week apart, each beginning with right arm movements. There was a previous head injury. EEG and imaging are pending.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 101,
+        "printedPage": 451,
+        "exercise": "30.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What should a witness do if another episode occurs?",
+        "marks": null
+      },
+      {
+        "prompt": "What factors affect the decision to start therapy before results return?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you select an initial agent and decide between single and combined therapy?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-levodopa-fluctuations",
+    "kind": "case",
+    "chapter": "parkinson",
+    "prompt": "After years of levodopa with carbidopa, a patient has marked stiffness on waking and again before lunch. Facial twitching peaks one to two hours after each dose.",
+    "refs": [
+      {
+        "source": "tripathi4",
+        "page": 111,
+        "printedPage": 461,
+        "exercise": "31.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How do the symptoms relate to dose timing?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you weigh changing the schedule, substituting therapy or adding another drug?",
+        "marks": null
+      },
+      {
+        "prompt": "How might an adjunct affect levodopa requirements?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-pacing-haloperidol",
+    "kind": "case",
+    "chapter": "psychiatry",
+    "prompt": "Psychotic symptoms improve after haloperidol titration. The patient then develops an irresistible need to pace without fear or aggression.",
+    "refs": [
+      {
+        "source": "tripathi5",
+        "page": 13,
+        "printedPage": 480,
+        "exercise": "32.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you distinguish a drug effect from relapse?",
+        "marks": null
+      },
+      {
+        "prompt": "How should this affect dose and agent review?",
+        "marks": null
+      },
+      {
+        "prompt": "What symptomatic therapy could be considered?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-sertraline-first-week",
+    "kind": "case",
+    "chapter": "psychiatry",
+    "prompt": "After one week of sertraline for major depression, a patient reports persistent low mood with new restlessness, nausea and headache.",
+    "refs": [
+      {
+        "source": "tripathi5",
+        "page": 29,
+        "printedPage": 496,
+        "exercise": "33.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you interpret this early response?",
+        "marks": null
+      },
+      {
+        "prompt": "Which safety checks and treatment considerations should guide adjustment, switching or adding medication?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-crush-analgesia",
+    "kind": "case",
+    "chapter": "anaesthesia",
+    "prompt": "A teenager with severe leg crush injuries had intense pain before becoming semiconscious. The pulse is rapid and weak and the patient is pale.",
+    "refs": [
+      {
+        "source": "tripathi5",
+        "page": 47,
+        "printedPage": 514,
+        "exercise": "34.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How do consciousness and circulatory status affect the timing, agent and route of emergency analgesia during resuscitation?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-donepezil-tolerance",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "An older patient with dementia develops abdominal cramps, diarrhoea and muscle discomfort during the first week of donepezil. The family sees no functional improvement yet.",
+    "refs": [
+      {
+        "source": "tripathi5",
+        "page": 53,
+        "printedPage": 520,
+        "exercise": "35.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What receptor effects could explain these symptoms?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you evaluate benefit, tolerability and alternatives at this point?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-captopril-collapse",
+    "kind": "case",
+    "chapter": "safety",
+    "prompt": "A patient with heart failure begins furosemide and captopril together. Several hours of increased urine output are followed by syncope and severe hypotension.",
+    "refs": [
+      {
+        "source": "tripathi5",
+        "page": 72,
+        "printedPage": 539,
+        "exercise": "36.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How might the medicines interact to produce this event?",
+        "marks": null
+      },
+      {
+        "prompt": "What immediate assessment and management are required?",
+        "marks": null
+      },
+      {
+        "prompt": "How could the risk have been reduced when initiating therapy?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-beta-blocker-timing",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "A patient with congestive symptoms and a left ventricular ejection fraction of 28% starts enalapril and furosemide. The team is considering a beta blocker.",
+    "refs": [
+      {
+        "source": "tripathi5",
+        "page": 102,
+        "printedPage": 569,
+        "exercise": "38.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How do the acute and longer-term cardiac actions of beta blockade affect this decision?",
+        "marks": null
+      },
+      {
+        "prompt": "What clinical conditions should guide initiation and titration?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-angina-bronchodilator",
+    "kind": "case",
+    "chapter": "autonomic",
+    "prompt": "A patient with exertional angina uses ipratropium and salbutamol for COPD. Regular preventive medication for angina is being considered alongside sublingual nitrate.",
+    "refs": [
+      {
+        "source": "tripathi6",
+        "page": 13,
+        "printedPage": 603,
+        "exercise": "40.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would airway disease and inhaled therapy influence the choice of beta blocker or alternative?",
+        "marks": null
+      },
+      {
+        "prompt": "How do symptom prevention and long-term risk reduction differ?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-iron-route",
+    "kind": "case",
+    "chapter": "kinetics",
+    "prompt": "An adult with persistent iron deficiency despite a daily ferric ammonium citrate mixture also takes long-term rabeprazole. No ongoing blood loss is evident.",
+    "refs": [
+      {
+        "source": "tripathi6",
+        "page": 68,
+        "printedPage": 658,
+        "exercise": "44.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you evaluate the formulation, elemental dose and effect of acid suppression?",
+        "marks": null
+      },
+      {
+        "prompt": "What would determine whether to change oral therapy or use a parenteral route?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-bleeding-antibiotic",
+    "kind": "case",
+    "chapter": "metabolism",
+    "prompt": "A patient on stable warfarin develops bleeding, dark urine and a falling haemoglobin three days after ceftriaxone is started. INR is now 5.4.",
+    "refs": [
+      {
+        "source": "tripathi6",
+        "page": 91,
+        "printedPage": 681,
+        "exercise": "45.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What could account for this change in anticoagulation?",
+        "marks": null
+      },
+      {
+        "prompt": "How might the complication have been anticipated and monitored?",
+        "marks": null
+      },
+      {
+        "prompt": "How does the severity of bleeding affect immediate management?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-ulcer-antibiotic",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A recurrent duodenal ulcer is confirmed after earlier acid suppression. The patient recently took metronidazole and norfloxacin for diarrhoea. Local testing for H. pylori is unavailable.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 8,
+        "printedPage": 708,
+        "exercise": "47.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How should diagnostic uncertainty and prior antibiotic exposure influence a plan for healing and recurrence prevention?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-antiemetic-reaction",
+    "kind": "case",
+    "chapter": "safety",
+    "prompt": "Two hours after an injection for vomiting, a young child develops a twisted neck, clenched jaw, abnormal facial movements and fixed gaze.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 20,
+        "printedPage": 720,
+        "exercise": "48.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which drug reaction and possible antiemetic would you suspect?",
+        "marks": null
+      },
+      {
+        "prompt": "What immediate steps would be appropriate?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-febrile-diarrhoea",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "An adult develops fever, cramping and frequent small loose stools after eating street food. There are no signs of dehydration. Invasive infection is suspected.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 37,
+        "printedPage": 737,
+        "exercise": "49.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess fluid needs?",
+        "marks": null
+      },
+      {
+        "prompt": "What findings would justify or preclude antibiotics and guide selection?",
+        "marks": null
+      },
+      {
+        "prompt": "How do these findings affect the safety of antimotility and other symptomatic drugs?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-surgical-prophylaxis",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A 60 kg adult with asymptomatic gallstones is scheduled for elective cholecystectomy.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 54,
+        "printedPage": 754,
+        "exercise": "50.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which patient and procedure factors determine the need for antibiotic prophylaxis?",
+        "marks": null
+      },
+      {
+        "prompt": "If indicated, how would you decide the agent, route, dose, timing and duration?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-sinusitis-antidepressant",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A patient taking amitriptyline develops fever, purulent discharge and frontal pain after a cold. Empirical moxifloxacin is proposed for sinusitis.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 65,
+        "printedPage": 765,
+        "exercise": "51.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Is an antibiotic indicated at this stage?",
+        "marks": null
+      },
+      {
+        "prompt": "How would concomitant treatment affect the safety of moxifloxacin and the choice of an alternative?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-suspected-enteric-fever",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A child weighing 25 kg has worsening fever and abdominal symptoms for a week despite unidentified tablets. Enteric fever is suspected and a blood culture is pending.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 83,
+        "printedPage": 783,
+        "exercise": "52.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What would determine whether to treat before the result?",
+        "marks": null
+      },
+      {
+        "prompt": "How would severity and local resistance guide drug choice, dose and duration?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you justify single or combined therapy?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-cervicitis-partner",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A patient has mucopurulent cervical discharge, dyspareunia and pelvic tenderness. Testing and follow-up are difficult to access. Chlamydial and gonococcal infection are both possible.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 92,
+        "printedPage": 792,
+        "exercise": "53.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How should the extent of infection and diagnostic uncertainty shape empirical coverage?",
+        "marks": null
+      },
+      {
+        "prompt": "What partner evaluation and treatment should be discussed?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-renal-antibiotic-dosing",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A ventilated older patient develops fever and a suspected chest infection. Weight is 60 kg and estimated creatinine clearance is 50 mL/min. Cefotaxime and gentamicin have been proposed while cultures are pending.",
+    "refs": [
+      {
+        "source": "tripathi7",
+        "page": 100,
+        "printedPage": 800,
+        "exercise": "54.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What should be checked before accepting this combination?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you use renal function and drug monitoring to determine doses and intervals?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-recurrent-cystitis",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A patient with recurrent urinary symptoms now has dysuria, fever and suprapubic tenderness. A urine sample has been sent and pregnancy is possible.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 12,
+        "printedPage": 814,
+        "exercise": "55.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What further assessment should guide empirical treatment while awaiting culture?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you assess options for symptom relief?",
+        "marks": null
+      },
+      {
+        "prompt": "What factors determine whether prophylaxis is appropriate?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-interrupted-therapy",
+    "kind": "case",
+    "chapter": "antibiotics",
+    "prompt": "A patient stopped pulmonary tuberculosis treatment after three months. A year later, cough and fever recur with a lung cavity and a positive sputum smear. Rapid molecular testing is unavailable locally.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 28,
+        "printedPage": 830,
+        "exercise": "56.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which tests and referral options should be considered and how urgent is treatment?",
+        "marks": null
+      },
+      {
+        "prompt": "How should previous exposure and susceptibility information influence drug selection under current programme guidance?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-leprosy-recurrence",
+    "kind": "case",
+    "chapter": "skin",
+    "prompt": "Years after completing rifampicin, clofazimine and dapsone, a patient develops new nodules with sensory loss and a thickened ulnar nerve. A skin smear is positive for M. leprae.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 35,
+        "printedPage": 837,
+        "exercise": "57.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which possibilities should be investigated before attributing recurrence to treatment failure?",
+        "marks": null
+      },
+      {
+        "prompt": "How would the findings guide multidrug therapy?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-candida-diabetes",
+    "kind": "case",
+    "chapter": "skin",
+    "prompt": "A patient with poorly controlled diabetes taking glibenclamide has painful swallowing and endoscopic findings consistent with oesophageal candidiasis.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 46,
+        "printedPage": 848,
+        "exercise": "58.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you select an antifungal, route and duration?",
+        "marks": null
+      },
+      {
+        "prompt": "How should the existing diabetes therapy affect interaction checks and monitoring?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-occupational-exposure",
+    "kind": "case",
+    "chapter": "chemotherapy",
+    "prompt": "During dental work a clinician sustains a puncture through a glove from a blood-contaminated needle. The source patient has HIV and is taking no antiretrovirals.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 70,
+        "printedPage": 872,
+        "exercise": "60.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess the need and urgency for post-exposure prophylaxis?",
+        "marks": null
+      },
+      {
+        "prompt": "Where would you verify the current regimen, doses and duration, and what would determine your selection?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-vivax-recurrence",
+    "kind": "case",
+    "chapter": "chemotherapy",
+    "prompt": "A patient with confirmed vivax malaria initially improves on chloroquine and primaquine after G6PD testing. Within two weeks fever returns and the smear is again positive despite reported adherence.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 90,
+        "printedPage": 892,
+        "exercise": "61.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What could explain this early recurrence?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you evaluate options for the second episode?",
+        "marks": null
+      },
+      {
+        "prompt": "What factors determine whether primaquine should continue?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-liver-abscess-route",
+    "kind": "case",
+    "chapter": "chemotherapy",
+    "prompt": "A patient with a presumed amoebic liver abscess receives intravenous metronidazole while vomiting and later takes it orally. Symptoms resolve but a smaller cavity remains on imaging.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 103,
+        "printedPage": 905,
+        "exercise": "62.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess the route change and drug choice?",
+        "marks": null
+      },
+      {
+        "prompt": "Does the residual cavity warrant extending or repeating treatment?",
+        "marks": null
+      },
+      {
+        "prompt": "What determines the need for additional medication?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "tripathi-neurocysticercosis",
+    "kind": "case",
+    "chapter": "seizures",
+    "prompt": "An adult develops new tonic-clonic seizures and headaches. MRI shows four viable cortical cysticerci.",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 112,
+        "printedPage": 914,
+        "exercise": "63.1"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What further assessment is needed before deciding on antiparasitic treatment?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you sequence seizure control and any antiparasitic therapy?",
+        "marks": null
+      },
+      {
+        "prompt": "What determines the regimen, duration and need for adjuncts?",
+        "marks": null
+      }
+    ]
+  }
+]

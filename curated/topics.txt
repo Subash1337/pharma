@@ -1,0 +1,87 @@
+[antibiotics]
+antimicrobials|Antibacterial classification|antibiotics,antimicrobials
+stewardship|Selection, misuse and superinfection|resistance,antibiotic stewardship
+sulfonamides|Sulfonamides and trimethoprim|sulphonamides|trimethoprim,sulfamethoxazole,co-trimoxazole=cotrimoxazole
+gram-positive|Gram-positive cover||vancomycin,erythromycin,azithromycin
+gram-negative|Gram-negative bacteria and Pseudomonas|aminoglycosides|gentamicin,ciprofloxacin,amikacin
+penicillins|Penicillins|beta-lactams|penicillin,amoxicillin=amoxycillin,ampicillin,cloxacillin
+cephalosporins|Cephalosporins||ceftriaxone,cefixime
+tetracyclines|Broad-spectrum antibiotics|tetracyclines|tetracycline,doxycycline
+anaerobes|Anaerobic infections||metronidazole,clindamycin
+[chemotherapy]
+essential|Essential medicines and promotion|EML,rational therapy
+selection|Personal drug selection|P-drug,P drug
+antivirals|Viral infections and HIV|AIDS,antiretroviral|aciclovir=acyclovir,zidovudine
+malaria|Malaria and chemoprophylaxis|falciparum|primaquine,chloroquine,artesunate
+parasites|Filariasis and kala-azar|leishmaniasis|diethylcarbamazine,amphotericin B
+cancer|Antineoplastic drugs and rescue|antimetabolites|methotrexate=MTX,leucovorin=folinic acid,cyclophosphamide
+immunosuppression|Immunosuppressants||ciclosporin=cyclosporine
+[safety]
+reactions|Adverse reactions and hypersensitivity|ADR,anaphylaxis,allergy,idiosyncrasy
+toxicity|Toxicity and overdose|iatrogenic disease
+prescribing|Safe prescribing|prescription,pregnancy
+counselling|Patient communication and follow-up|counseling,precautions
+dependence|Dependence and withdrawal|addiction,substance misuse
+[kinetics]
+sources|Definitions and drug sources||insulin
+routes|Routes of administration|oral,parenteral,intravenous
+disposition|Absorption, distribution and elimination|ADME,pharmacokinetics,bioavailability,clearance,half-life,first-order,zero-order
+monitoring|Therapeutic drug monitoring|TDM,drug concentrations
+[metabolism]
+metabolism|Biotransformation and enzyme modulation|induction,inhibition,CYP450,drug metabolism
+interactions|Drug interactions||warfarin
+genetics|Inherited variation in drug response|pharmacogenetics,G6PD|primaquine,succinylcholine,phenytoin,nitroglycerin=GTN,phenobarbital,estradiol,furazolidine
+[targets]
+receptors|Drug targets and mechanisms|pharmacodynamics,receptors,antagonism|omeprazole
+response|Dose–response and modifying factors|potency,efficacy,therapeutic index
+[arthritis]
+nsaids|Anti-inflammatory drugs|NSAIDs,soft-tissue swelling|aspirin=acetylsalicylic acid,ibuprofen,diclofenac,indomethacin,celecoxib
+gout|Gout||colchicine,allopurinol,febuxostat
+dmards|Rheumatoid arthritis|DMARDs,biologics|methotrexate,hydroxychloroquine,etanercept
+[blockers]
+blockade|Neuromuscular blockade|muscle relaxants
+succinylcholine|Depolarising block|depolarizing|succinylcholine=suxamethonium
+pancuronium|Competitive block|non-depolarising|pancuronium,vecuronium,rocuronium
+reversal|Reversal of blockade||neostigmine,atropine
+myasthenia|Myasthenia gravis||pyridostigmine,neostigmine
+[skin]
+antihistamines|Histamine and H1 antagonists|antihistamines|cetirizine,loratadine,chlorpheniramine=chlorphenamine,promethazine
+antifungals|Antifungals|azoles|amphotericin B,fluconazole,clotrimazole,terbinafine
+leprosy|Leprosy multidrug therapy|MDT|dapsone,rifampicin=rifampin,clofazimine
+scabies|Scabies and pediculosis|lice|permethrin,ivermectin
+psoriasis|Psoriasis and topical corticosteroids||hydrocortisone,betamethasone
+acne|Acne||isotretinoin,tretinoin
+vitiligo|Vitiligo||methoxsalen
+[autonomic]
+cholinergic|Autonomic transmission and cholinomimetics|ANS,parasympathomimetics,acetylcholine|pilocarpine,neostigmine
+poisoning|Organophosphate and carbamate toxicity|organophosphorus,cholinesterase,OP poisoning|atropine,pralidoxime
+adrenergic|Sympathomimetics|adrenergic agonists|adrenaline=epinephrine,noradrenaline=norepinephrine,salbutamol=albuterol
+antagonists|Alpha and beta antagonists|antiadrenergic,beta blockers|propranolol,prazosin,timolol
+atenolol|Atenolol||atenolol
+nicotine|Nicotine and smoking||nicotine
+ocular|Eye drugs and glaucoma|miotics,mydriatics,trachoma,conjunctivitis|pilocarpine,atropine,adrenaline,timolol
+ent|Ear, nose and throat|ENT,vertigo,rhinitis,pharyngitis,tonsillitis,otitis|xylometazoline
+antimuscarinics|Parasympathetic antagonists|anticholinergics,antimuscarinics|hyoscine=scopolamine,ipratropium
+atropine|Atropine||atropine
+[psychiatry]
+antidepressants|Antidepressants|SSRI,TCA,tricyclics|fluoxetine,imipramine,amitriptyline,sertraline
+bipolar|Bipolar illness|mania,mood stabilisers|lithium,valproate
+antipsychotics|Antipsychotics|neuroleptics,phenothiazines|chlorpromazine,haloperidol,clozapine,risperidone
+anxiety|Anxiolytics|anxiety|buspirone,diazepam
+obesity|Appetite suppression|obesity
+[anaesthesia]
+general|General anaesthesia|induction,anesthesia|ketamine,propofol,thiopental=thiopentone,halothane
+local|Local anaesthesia||lidocaine=lignocaine,bupivacaine,adrenaline
+premedication|Pre-anaesthetic medication|premedication|atropine,midazolam
+hypnotics|Sedation and sleep|insomnia,Z-drugs,benzodiazepines,barbiturates|zolpidem,diazepam,phenobarbital=phenobarbitone
+opioids|Opioid analgesia and replacement|opioids|morphine,pethidine=meperidine,pentazocine,buprenorphine,dextropropoxyphene,methadone,naloxone
+nonopioids|Non-opioid pain relief|antipyretics|paracetamol=acetaminophen,aspirin
+alcohol|Alcohol and detoxification|ethanol|disulfiram
+[parkinson]
+dopamine|Parkinsonism and dopamine replacement|Parkinson disease|levodopa=L-dopa,carbidopa
+adjuncts|Adjuncts and alternative targets|COMT|entacapone,selegiline,bromocriptine
+[seizures]
+antiepileptics|Seizure types and drug selection|anticonvulsants,antiepileptics,epilepsy|phenytoin=diphenylhydantoin,carbamazepine,lamotrigine,levetiracetam
+valproate|Valproate||valproate=valproic acid=sodium valproate
+status|Status epilepticus||lorazepam,diazepam,phenytoin
+analeptics|Analeptics||doxapram

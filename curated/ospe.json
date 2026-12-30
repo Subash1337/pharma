@@ -1,0 +1,739 @@
+[
+  {
+    "id": "ospe-atenolol",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "Examine the pack of atenolol 25 mg tablets.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 2
+      },
+      {
+        "source": "ospe2",
+        "page": 2
+      }
+    ],
+    "markSource": "Task 4 per docs/CONTENT.md, Practical and viva coverage",
+    "tasks": [
+      {
+        "prompt": "State the therapeutic group.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Explain its mechanism of action.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Name four common adverse effects.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "List three other drugs in this therapeutic group.",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Hipres-25 pack and blister",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-co-amoxiclav",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "prompt": "Inspect the co-amoxiclav 875 mg/125 mg tablets.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 3
+      },
+      {
+        "source": "ospe2",
+        "page": 3
+      },
+      {
+        "source": "ospe3",
+        "page": 14
+      },
+      {
+        "source": "ospe4",
+        "page": 14
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Explain the rationale for this combination and state its route of administration.",
+        "marks": 2
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Co-amoxiclav tablet carton",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-nasal-spray",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "A patient brings an Otrivin Advance metered nasal spray.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 4
+      },
+      {
+        "source": "ospe2",
+        "page": 4
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Write instructions for using this spray.",
+        "marks": 1.5
+      },
+      {
+        "prompt": "How can systemic absorption be reduced?",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Otrivin Advance bottle and box",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-rational-prescribing",
+    "chapter": "safety",
+    "kind": "ospe",
+    "prompt": "Plan a rational prescription.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 5
+      },
+      {
+        "source": "ospe2",
+        "page": 5
+      },
+      {
+        "source": "ospe3",
+        "page": 5
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 5
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Write the steps of rational prescribing in order.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-adrenaline",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "Consider the adrenaline (epinephrine) 1 mg/mL injection shown.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 6
+      },
+      {
+        "source": "ospe2",
+        "page": 6
+      },
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Discuss the minimum dilution and route of administration for a specified clinical use.",
+        "marks": 1
+      },
+      {
+        "prompt": "Give an indication other than anaphylactic shock.",
+        "marks": 1
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Adrenalin vial and carton",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-shared-itch",
+    "chapter": "skin",
+    "kind": "ospe",
+    "prompt": "A man aged 30 and his partner have intense generalised itching. He has papules, vesicles and scratch marks between his fingers and firm genital nodules. Plan his management.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 7
+      },
+      {
+        "source": "ospe2",
+        "page": 7
+      },
+      {
+        "source": "ospe3",
+        "page": 1
+      },
+      {
+        "source": "ospe3",
+        "page": 6
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 1
+      },
+      {
+        "source": "ospe4",
+        "page": 6
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Set the therapeutic objective.",
+        "marks": 1
+      },
+      {
+        "prompt": "Prepare a P-drug inventory for this patient.",
+        "marks": 2
+      },
+      {
+        "prompt": "Write the information, instructions and warnings you would give him.",
+        "marks": 2
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "durationSeconds": 300,
+    "clinical": true
+  },
+  {
+    "id": "ospe-aspirin",
+    "chapter": "arthritis",
+    "kind": "ospe",
+    "prompt": "Examine the enteric-coated aspirin 75 mg pack.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 9
+      },
+      {
+        "source": "ospe2",
+        "page": 9
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify the therapeutic group.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Explain its mechanism of action.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "List four common adverse effects.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Name other drugs from the same group.",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Aspimed 75 mg carton",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-co-trimoxazole",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "prompt": "Inspect the co-trimoxazole forte tablets.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 10
+      },
+      {
+        "source": "ospe2",
+        "page": 10
+      },
+      {
+        "source": "ospe3",
+        "page": 13
+      },
+      {
+        "source": "ospe4",
+        "page": 13
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "State the composition of this preparation.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Explain the basis for combining these agents.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Embartrim Forte carton"
+  },
+  {
+    "id": "ospe-cholinesterase",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "A 35-year-old farmer with a history of depression develops breathlessness at work in a field. She is drowsy and sweating, with pinpoint pupils, tearing, vomiting and faecal soiling. Her pulse is 53/min, respiratory rate 32/min, blood pressure 90/65 mmHg and room-air oxygen saturation 87%.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 11
+      },
+      {
+        "source": "ospe1",
+        "page": 12
+      },
+      {
+        "source": "ospe2",
+        "page": 11
+      },
+      {
+        "source": "ospe2",
+        "page": 12
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What is the likely diagnosis?",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Interpret a plasma cholinesterase activity of 1,200 U/L in this setting.",
+        "marks": 1.5
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "clinical": true
+  },
+  {
+    "id": "ospe-p-drug",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "prompt": "Describe personal drug (P-drug) selection.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 13
+      },
+      {
+        "source": "ospe2",
+        "page": 13
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "List only the criteria for choosing a P-drug.",
+        "marks": 1
+      },
+      {
+        "prompt": "Outline the selection procedure.",
+        "marks": 1
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-cannula",
+    "chapter": "kinetics",
+    "kind": "ospe",
+    "prompt": "Examine the instrument in OSPE 2, question 5.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 14
+      },
+      {
+        "source": "ospe2",
+        "page": 14
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify the instrument.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Name its parts.",
+        "marks": 1
+      },
+      {
+        "prompt": "List its uses.",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Green ported IV cannula",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-valproate-monitoring",
+    "chapter": "seizures",
+    "kind": "ospe",
+    "prompt": "Review the sustained-release sodium valproate and valproic acid preparation for a patient on long-term treatment for epilepsy.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 15
+      },
+      {
+        "source": "ospe2",
+        "page": 15
+      },
+      {
+        "source": "ospe3",
+        "page": 5
+      },
+      {
+        "source": "ospe3",
+        "page": 8
+      },
+      {
+        "source": "ospe3",
+        "page": 9
+      },
+      {
+        "source": "ospe3",
+        "page": 12
+      },
+      {
+        "source": "ospe4",
+        "page": 5
+      },
+      {
+        "source": "ospe4",
+        "page": 8
+      },
+      {
+        "source": "ospe4",
+        "page": 9
+      },
+      {
+        "source": "ospe4",
+        "page": 12
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "State the usual therapeutic plasma concentration range.",
+        "marks": 1
+      },
+      {
+        "prompt": "What are the advantages of the sustained-release form?",
+        "marks": 2
+      },
+      {
+        "prompt": "How would you improve long-term adherence?",
+        "marks": 1
+      },
+      {
+        "prompt": "Interpret a plasma concentration of 200 micrograms/mL at follow-up.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Epiwil SR Chrono 200 carton",
+    "durationSeconds": 300,
+    "clinical": true
+  },
+  {
+    "id": "ospe-epilepsy-choice",
+    "chapter": "seizures",
+    "kind": "ospe",
+    "prompt": "Use one of the two preparations shown, sustained-release carbamazepine or phenytoin sodium.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 17
+      },
+      {
+        "source": "ospe2",
+        "page": 17
+      },
+      {
+        "source": "ospe3",
+        "page": 3
+      },
+      {
+        "source": "ospe3",
+        "page": 4
+      },
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 3
+      },
+      {
+        "source": "ospe4",
+        "page": 4
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Explain how the selected drug acts.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Give four common adverse effects.",
+        "marks": 1
+      },
+      {
+        "prompt": "List other drugs for epilepsy with a similar mechanism.",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Carbamazepine and phenytoin packs",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-lignocaine-adrenaline",
+    "chapter": "anaesthesia",
+    "kind": "ospe",
+    "prompt": "Inspect the injectable combination of lignocaine and adrenaline.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 18
+      },
+      {
+        "source": "ospe2",
+        "page": 18
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Explain why these drugs are combined.",
+        "marks": 1.5
+      },
+      {
+        "prompt": "State the route of administration.",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Xicaine 2% with adrenaline 1 in 80,000",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-latanoprost",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "Counsel a patient using latanoprost eye drops.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 19
+      },
+      {
+        "source": "ospe2",
+        "page": 19
+      },
+      {
+        "source": "ospe3",
+        "page": 11
+      },
+      {
+        "source": "ospe4",
+        "page": 11
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Write instructions for instilling the drops.",
+        "marks": 1.5
+      },
+      {
+        "prompt": "How can systemic absorption be reduced?",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Latanoprost eye drop pack",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-prescription-format",
+    "chapter": "safety",
+    "kind": "ospe",
+    "prompt": "Prepare a prescription layout.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 20
+      },
+      {
+        "source": "ospe2",
+        "page": 20
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Show the prescription format and label its parts.",
+        "marks": 2
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-syringe",
+    "chapter": "kinetics",
+    "kind": "ospe",
+    "prompt": "Examine the instrument in OSPE 3, question 5.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 21
+      },
+      {
+        "source": "ospe2",
+        "page": 21
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify the instrument.",
+        "marks": 0.5
+      },
+      {
+        "prompt": "Name its parts.",
+        "marks": 1
+      },
+      {
+        "prompt": "List its uses.",
+        "marks": 0.5
+      }
+    ],
+    "exhibitRequired": true,
+    "exhibit": "Graduated syringe with needle",
+    "durationSeconds": 120
+  },
+  {
+    "id": "ospe-osteoarthritis",
+    "chapter": "arthritis",
+    "kind": "ospe",
+    "prompt": "A 54-year-old woman weighing 85 kg has idiopathic osteoarthritis. She reports knee and hip pain after long walks, 45 minutes of morning stiffness, muscle spasms and intermittent inflammation, especially at the left knee.",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 22
+      },
+      {
+        "source": "ospe2",
+        "page": 22
+      },
+      {
+        "source": "ospe3",
+        "page": 2
+      },
+      {
+        "source": "ospe3",
+        "page": 6
+      },
+      {
+        "source": "ospe3",
+        "page": 7
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 2
+      },
+      {
+        "source": "ospe4",
+        "page": 6
+      },
+      {
+        "source": "ospe4",
+        "page": 7
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "State the therapeutic objective.",
+        "marks": 1
+      },
+      {
+        "prompt": "Prepare an inventory of effective drug groups.",
+        "marks": 1
+      },
+      {
+        "prompt": "List only the criteria for selecting a P-drug.",
+        "marks": 2
+      },
+      {
+        "prompt": "Write the information, instructions and warnings for this patient.",
+        "marks": 1
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "durationSeconds": 300,
+    "clinical": true
+  }
+]
