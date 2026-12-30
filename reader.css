@@ -1,0 +1,142 @@
+.chapter-order,
+.order-choice,
+.outline-row > a,
+.outline-row > details > summary,
+.lesson-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.chapter-order,
+.lesson-nav {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.chapter-order h2 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+.order-choice {
+  padding: 4px;
+  gap: 2px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--side);
+  width: fit-content;
+}
+.order-choice button {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 700;
+  padding: 8px 13px;
+  border-radius: 8px;
+}
+.order-choice button:is(:hover, [aria-pressed="true"]) {
+  background: color-mix(in srgb, var(--ink) 12%, var(--panel));
+  color: var(--ink);
+}
+.order-caption {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 12px 0 24px;
+}
+.index-heading .order-choice {
+  margin-top: 14px;
+  clear: both;
+}
+.topic-options a {
+  scroll-margin-top: 170px;
+}
+.outline-row {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.outline-row > a {
+  gap: 18px;
+  padding: 14px 6px;
+  border-radius: 12px;
+}
+.outline-row > a:hover {
+  background: var(--panel);
+}
+.outline-row > a:hover strong {
+  color: var(--ink);
+}
+.outline-row > a b {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: color-mix(in srgb, var(--ink) 9%, var(--side));
+  border-radius: 12px;
+  font-size: 15px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.outline-row > a svg {
+  margin-left: auto;
+  color: var(--ink);
+}
+.outline-row strong {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+.outline-row small {
+  display: block;
+  color: var(--muted);
+  font-weight: 550;
+  font-size: 13px;
+  margin-top: 5px;
+}
+.outline-row > details > summary {
+  margin-left: 61px;
+  gap: 6px;
+  padding: 6px;
+  width: fit-content;
+  font-size: 13px;
+  list-style: none;
+}
+.outline-row > details > summary svg {
+  width: 16px;
+  transition: transform 0.18s;
+}
+.outline-row > details[open] > summary svg {
+  transform: rotate(180deg);
+}
+.outline-row > details[open] > summary {
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+.lesson-nav {
+  margin-block: 28px;
+}
+.lesson-nav .next-lesson {
+  margin: 0;
+}
+@container (max-width:520px) {
+  .outline-row > a {
+    padding-inline: 0;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .outline-row > a b {
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+  .outline-row strong {
+    font-size: 1.06rem;
+  }
+  .outline-row > details > summary {
+    margin-left: 38px;
+  }
+  .lesson-nav a {
+    width: 100%;
+  }
+  .order-choice button {
+    font-size: 12px;
+    padding-inline: 9px;
+  }
+}

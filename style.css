@@ -832,24 +832,6 @@ html:has(dialog[open]) {
   margin: 24px 0 12px;
   font-size: 19px;
 }
-.theory-section h2 a,
-.theory-section h2 span {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-.theory-section h2 a {
-  justify-content: space-between;
-  flex-wrap: wrap;
-}
-.theory-section h2 a:hover {
-  color: var(--mint);
-}
-.theory-section h2 span {
-  color: var(--mint);
-  font-size: 13px;
-  padding: 6px 0;
-}
 .next-lesson {
   justify-content: space-between;
   margin: 18px 0;
@@ -1045,13 +1027,6 @@ header .circle {
 }
 .topic-options span {
   margin-left: 31px;
-}
-.theory-section {
-  margin: 38px 0;
-}
-.theory-section h2 {
-  border-left: 3px solid var(--ink);
-  padding-left: 14px;
 }
 @container (max-width:600px) {
   .chapter-actions {

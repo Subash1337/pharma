@@ -57,6 +57,7 @@ import {
 import QuestionList, { useProgress } from "./QuestionList";
 import "@fontsource-variable/manrope";
 import "./style.css";
+import "./reader.css";
 import Practice from "./Practice";
 const { chapters, systems } = syllabus;
 const icons = [
@@ -226,6 +227,7 @@ function App() {
   const entry = useRef(0);
   const previous = useRef({ hash, searching: false });
   const searching = !!term;
+  const [byExam, setByExam] = useState(localStorage.topicOrder !== "syllabus");
   const topicMenu = useRef<HTMLDialogElement>(null);
   useLayoutEffect(() => {
     topicMenu.current?.close();
@@ -495,14 +497,45 @@ function App() {
     const current = topics.find((t) => t.id === topic);
     const filter = current?.id;
     const page = catalog.study(c.id, filter);
-    // Count linked occurrences, never reassign board marks between chapters.
-    const ranked = topics
-      .map((t) => ({
-        t,
-        count: catalog.study(c.id, t.id).past.length,
-        theory: catalog.study(c.id, t.id).theory,
-      }))
-      .sort((a, b) => b.count - a.count);
+    const ranked = topics.map((t) => {
+      const { past, theory } = catalog.study(c.id, t.id);
+      const years = [
+        ...new Set(
+          past
+            .filter((row) => row.type === "board")
+            .map((row) => row.year)
+            .filter((year) => year != null),
+        ),
+      ].sort((a, b) => b - a);
+      return { t, years, count: past.length, theory };
+    });
+    if (byExam)
+      ranked.sort(
+        (a, b) => b.years.length - a.years.length || b.count - a.count,
+      );
+    const orderControl = (
+      <div className="order-choice" aria-label="Topic order" role="group">
+        {["Exam priority", "Syllabus order"].map((label, i) => (
+          <button
+            key={label}
+            aria-pressed={byExam === (i === 0)}
+            onClick={() => {
+              setByExam(i === 0);
+              localStorage.topicOrder = i === 0 ? "exam" : "syllabus";
+            }}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+    );
+    const serial = (i: number) => String(i + 1).padStart(2, "0");
+    const frequency = (n: number) =>
+      n === 0
+        ? "No board record"
+        : n === 1
+          ? "1 board year"
+          : n + " board years";
     const groups = [
       page.theory,
       page.past.map((r) => r.question),
@@ -545,10 +578,12 @@ function App() {
             >
               <BookOpen /> Topics ({topics.length}) <ChevronDown />
             </button>
-            <a
-              href={current && following ? topicPath(following.id) : path(next)}
-            >
-              {current && following ? "Next topic" : "Next chapter"}
+            <a href={following ? topicPath(following.id) : path(next)}>
+              {!current
+                ? "Start chapter"
+                : following
+                  ? "Next topic"
+                  : "Next chapter"}
               <ArrowRight />
             </a>
           </div>
@@ -575,25 +610,25 @@ function App() {
                     <X />
                   </button>
                   <strong id="topic-title">{c.title}</strong>
-                  <small>By past paper frequency</small>
+                  {orderControl}
                 </div>
                 <div className="topic-options" role="group" aria-label="Topic">
                   <a href={path(c)} aria-current={!filter && selected === 0}>
                     Chapter overview
                   </a>
-                  {ranked.map(({ t, count, theory }, i) => (
+                  {ranked.map(({ t, years, theory }, i) => (
                     <a
                       key={t.id}
                       aria-current={filter === t.id}
                       href={topicPath(t.id)}
                     >
                       <strong>
-                        {String(i + 1).padStart(2, "0")}　{t.title}
+                        {serial(i)}　{t.title}
                       </strong>
                       <span>
                         {theory.length}{" "}
-                        {theory.length === 1 ? "question" : "questions"}
-                        {count ? " · " + count + " past" : ""}
+                        {theory.length === 1 ? "question" : "questions"}·{" "}
+                        {frequency(years.length)}
                       </span>
                     </a>
                   ))}
@@ -610,7 +645,7 @@ function App() {
                     Chapter {String(number + 1).padStart(2, "0")} · {c.priority}{" "}
                     priority ·{" "}
                     {current
-                      ? "Topic " + (index + 1) + " of " + topics.length
+                      ? "Topic " + serial(index) + " of " + topics.length
                       : topics.length + " topics"}
                   </span>
                   <h1>{current?.title ?? c.title}</h1>
@@ -644,9 +679,18 @@ function App() {
                   </h2>
                 )}
                 {selected === 1 && !year && <h2>Past questions</h2>}
-                {selected === 0 && !filter
-                  ? ranked.map(({ t }) => {
-                      // Multi-topic questions appear once, under their first matching syllabus topic.
+                {selected === 0 && !filter ? (
+                  <>
+                    <div className="chapter-order">
+                      <h2>Chapter outline</h2>
+                      {orderControl}
+                    </div>
+                    <p className="order-caption">
+                      {byExam
+                        ? "Ranked by distinct board exam years, then by past question count. Ties follow the syllabus."
+                        : "Topics follow the syllabus. The years shown are from past board papers."}
+                    </p>
+                    {ranked.map(({ t, years, count }, i) => {
                       const items = page.theory.filter(
                         (q) =>
                           q.topics.find((id) =>
@@ -654,31 +698,58 @@ function App() {
                           ) === t.id,
                       );
                       return (
-                        items.length > 0 && (
-                          <section key={t.id} className="theory-section">
-                            <h2>
-                              <a href={topicPath(t.id)}>
-                                {t.title}
-                                <span>
-                                  <BookOpen /> Read topic
-                                </span>
-                              </a>
-                            </h2>
-                            {list(items as Question[], hash + ":" + t.id)}
-                          </section>
-                        )
+                        <section className="outline-row" key={t.id}>
+                          <a href={topicPath(t.id)}>
+                            <b>{serial(i)}</b>
+                            <div>
+                              <strong>{t.title}</strong>
+                              <small>
+                                {frequency(years.length)}
+                                {years.length
+                                  ? " (" + years.join(", ") + " BS)"
+                                  : ""}{" "}
+                                · {count} past{" "}
+                                {count === 1 ? "question" : "questions"}
+                              </small>
+                            </div>
+                            <ArrowRight />
+                          </a>
+                          {items.length > 0 && (
+                            <details>
+                              <summary>
+                                <ChevronDown /> {items.length} theory{" "}
+                                {items.length === 1 ? "question" : "questions"}
+                              </summary>
+                              {list(items as Question[], hash + ":" + t.id)}
+                            </details>
+                          )}
+                        </section>
                       );
-                    })
-                  : list(shown as Question[])}
+                    })}
+                  </>
+                ) : (
+                  list(shown as Question[])
+                )}
                 {current && selected === 0 && (
-                  <a
-                    className="next-lesson control"
-                    href={following ? topicPath(following.id) : path(next)}
-                  >
-                    {following ? "Next topic" : "Next chapter"} ·{" "}
-                    {following?.title ?? next.title}
-                    <ArrowRight />
-                  </a>
+                  <div className="lesson-nav">
+                    <a
+                      className="control"
+                      href={
+                        index > 0 ? topicPath(ranked[index - 1].t.id) : path(c)
+                      }
+                    >
+                      <ArrowLeft />{" "}
+                      {index > 0 ? "Previous topic" : "Chapter outline"}
+                    </a>
+                    <a
+                      className="next-lesson control"
+                      href={following ? topicPath(following.id) : path(next)}
+                    >
+                      {following ? "Next topic" : "Next chapter"} ·{" "}
+                      {following?.title ?? next.title}
+                      <ArrowRight />
+                    </a>
+                  </div>
                 )}
               </div>
             </div>
