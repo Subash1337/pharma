@@ -43,3 +43,29 @@ footer{margin-top:34px}
 textarea{width:100%}
 .station-plot{width:100%;height:auto}
 @media(max-width:620px){.selectors{grid-template-columns:1fr}header strong{font-size:15px}header strong svg{display:none}header a{font-size:12px}button,select{padding:9px;font-size:13px}.row{display:grid;grid-template-columns:1fr auto}.row>div:nth-child(2){grid-row:2;width:100%}.buttons{gap:6px}.buttons select{flex:auto}h3{font-size:17px}}
+:root:not([data-theme=light]){--bg:#101113;--panel:#1a1b1f;--side:#17181b;--line:#2c2e33;--mint:#83dcc4;--muted:#b4bbc6}
+main,header>div{width:min(1380px,94%)}
+main:has(.hero){max-width:960px}
+.matrix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:24px 0}
+.chapter{margin:0;padding:clamp(16px,2vw,28px);display:flex;flex-direction:column}
+.chapter:hover{border-color:var(--mint);background:color-mix(in srgb,var(--panel) 94%,var(--mint))}
+.meta,.years a{color:var(--muted);font-size:14px}
+.meta b,.overview b{color:var(--mint)}
+.chapter h2{margin:12px 0 20px;font-size:clamp(20px,1.7vw,26px)}
+.years{display:flex;align-items:end;gap:5px;margin-top:auto;height:94px;flex-shrink:0}
+.years a{flex:1;text-align:center;font-size:13px}
+.years b{display:grid;place-items:center;background:var(--mint);border-radius:5px 5px 0 0;color:var(--bg);margin-bottom:5px}
+.years a:not([href]) b{background:var(--muted);opacity:.25}
+.years a[href]:hover b{outline:2px solid var(--text)}
+.chapter p{border-bottom:1px solid var(--line);padding-bottom:14px}
+.series{display:grid;grid-template-columns:90px 1fr 26px;align-items:center;gap:10px;font-size:14px;padding:5px 0}
+.series b{text-align:right}
+.series i,.series em{display:block;height:8px;border-radius:6px;background:var(--line)}
+.series em{background:var(--mint)}
+.series:nth-last-child(2) em{background:#639df0}
+.series:last-child em{background:#bb90ee}
+.overview a{background:var(--panel);border:1px solid var(--line);padding:10px 16px;border-radius:12px}
+.overview select{margin-left:auto}
+.papers{margin-bottom:12px}
+@media(max-width:1050px){.matrix{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.matrix{grid-template-columns:1fr}.overview select{margin:0}header>div{gap:8px}header button{padding:5px}header strong{font-size:13px}}

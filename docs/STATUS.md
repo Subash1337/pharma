@@ -38,3 +38,6 @@ Open #/book for the searchable chapter register. book.json follows the printed c
 
 ## OSPE planner
 Planner.tsx replaces the chapter reader as the entry point. The 394 bank questions, 73 topic recall prompts and 73 original case stations in scenarios.json share the existing local review, difficult and saved (plan) keys. Only historical board occurrences contribute to marks. Chapter views include questions linked through secondary topic tags. Cases and OSPE overlap. Generated stations are practice material pending clinical review. Keep all 21 exhibits available to Vite when building.
+
+## Past papers dashboard
+The home route and #/bank show the 14 chapter cards. Board bars use assigned marks, with drill-downs for each available year. Horizontal bars open linked past papers, OSPE and viva. Historical items show the archive wording. The paper bank separates 37 board and 22 internal questions.
