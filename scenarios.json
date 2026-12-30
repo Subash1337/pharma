@@ -1,0 +1,367 @@
+[
+  {
+    "topic": "antimicrobials",
+    "prompt": "A ward tray holds amoxicillin and doxycycline. 1. Classify each by target. 2. Name the cellular process each interrupts.",
+    "answer": "1. Amoxicillin targets penicillin-binding proteins. Doxycycline binds the 30S ribosomal subunit. 2. They inhibit cell-wall cross-linking and protein synthesis, respectively."
+  },
+  {
+    "topic": "stewardship",
+    "prompt": "A stable patient on broad empirical antibiotics has a confirmed single pathogen susceptible to a narrower agent. 1. Name the review strategy. 2. Give two checks before switching.",
+    "answer": "1. De-escalation. 2. Confirm adequate penetration at the infection site and check the patient's allergy history."
+  },
+  {
+    "topic": "sulfonamides",
+    "prompt": "The label on a co-trimoxazole packet lists two drugs. 1. Name their enzyme targets. 2. Explain the rationale for combining them.",
+    "answer": "1. Sulfamethoxazole inhibits dihydropteroate synthase and trimethoprim inhibits dihydrofolate reductase. 2. Sequential blockade limits bacterial tetrahydrofolate production."
+  },
+  {
+    "topic": "gram-positive",
+    "prompt": "A blood culture report reads MRSA, vancomycin susceptible. 1. Expand MRSA. 2. Explain why vancomycin can retain activity despite methicillin resistance.",
+    "answer": "1. Methicillin-resistant Staphylococcus aureus. 2. Altered penicillin-binding proteins confer resistance to methicillin. Vancomycin binds D-Ala-D-Ala on cell-wall precursors instead."
+  },
+  {
+    "topic": "gram-negative",
+    "prompt": "A Pseudomonas report lists cefepime susceptible and ceftriaxone resistant. 1. Identify the active agent on this report. 2. Explain why class membership alone is insufficient.",
+    "answer": "1. Cefepime. 2. Cephalosporins differ in spectrum. Ceftriaxone lacks reliable antipseudomonal activity, and resistance can also occur to cefepime."
+  },
+  {
+    "topic": "penicillins",
+    "prompt": "A packet contains amoxicillin with clavulanate. 1. Identify the protective ingredient. 2. Explain one mechanism of resistance it cannot overcome.",
+    "answer": "1. Clavulanate inhibits susceptible β-lactamases, protecting amoxicillin from hydrolysis. 2. It cannot restore binding to an altered target with low affinity for amoxicillin."
+  },
+  {
+    "topic": "cephalosporins",
+    "prompt": "A pharmacy shelf has cefalexin, ceftriaxone and cefepime. 1. Arrange them by generation. 2. Which has antipseudomonal activity when the isolate is susceptible?",
+    "answer": "1. Cefalexin is first generation, ceftriaxone third and cefepime fourth. 2. Cefepime."
+  },
+  {
+    "topic": "tetracyclines",
+    "prompt": "A patient takes oral tetracycline with an iron supplement each morning. 1. Predict the effect on antibiotic absorption. 2. Explain the interaction.",
+    "answer": "1. Absorption decreases. 2. Iron forms poorly absorbed complexes with tetracycline in the gut, reducing systemic exposure."
+  },
+  {
+    "topic": "anaerobes",
+    "prompt": "An abdominal abscess report lists Bacteroides fragilis and Escherichia coli. 1. Which organism is the expected target of metronidazole? 2. Why is its spectrum incomplete here?",
+    "answer": "1. Susceptible Bacteroides fragilis. 2. Anaerobic reduction activates metronidazole. It does not reliably cover the facultative organism E. coli."
+  },
+  {
+    "topic": "essential",
+    "prompt": "A sales leaflet calls a costly new medicine essential because it is popular. 1. Define an essential medicine. 2. Give two criteria for reviewing this claim.",
+    "answer": "1. It meets a priority health need of the population. 2. Review comparative efficacy and safety evidence and assess cost-effectiveness against available alternatives."
+  },
+  {
+    "topic": "selection",
+    "prompt": "Your usual preferred medicine for a condition is listed under a patient's previous severe allergies. 1. Name the selection criterion that fails. 2. State the next step.",
+    "answer": "1. Individual suitability and safety. 2. Verify the reaction and choose an appropriate alternative after reviewing efficacy, safety, suitability and cost."
+  },
+  {
+    "topic": "antivirals",
+    "prompt": "After treatment for HIV, a patient's viral load is undetectable. They ask whether the virus is gone. 1. Interpret the result. 2. Explain why treatment continues.",
+    "answer": "1. Plasma HIV RNA is below the assay's detection limit. 2. Latent infection can persist and viral replication can resume if effective therapy stops."
+  },
+  {
+    "topic": "malaria",
+    "prompt": "A traveller wants the malaria tablets a friend used abroad. 1. Ask two questions before selecting prophylaxis. 2. Give one additional preventive measure.",
+    "answer": "1. Ask for the exact itinerary to assess local risk and resistance, and ask about pregnancy or other contraindications. 2. Use an insecticide-treated bed net."
+  },
+  {
+    "topic": "parasites",
+    "prompt": "A patient with fever and splenomegaly has confirmed visceral leishmaniasis. 1. Give the common disease name and one drug used. 2. Contrast its tissue distribution with lymphatic filariasis.",
+    "answer": "1. Kala-azar. Liposomal amphotericin B is one option. 2. Leishmania infects macrophages in organs including the spleen. Adult lymphatic filarial worms inhabit lymphatic vessels."
+  },
+  {
+    "topic": "cancer",
+    "prompt": "An oncology chart schedules folinic acid after high-dose methotrexate. 1. Give the other name for folinic acid. 2. Explain its rescue action.",
+    "answer": "1. Leucovorin. 2. It provides reduced folate downstream of blocked dihydrofolate reductase, helping normal cells resume nucleotide synthesis."
+  },
+  {
+    "topic": "immunosuppression",
+    "prompt": "A kidney transplant recipient taking tacrolimus has rising creatinine. 1. Give two possible explanations. 2. Name one drug-related measurement to review.",
+    "answer": "1. Tacrolimus nephrotoxicity and graft rejection both require assessment. 2. Review the correctly timed whole-blood tacrolimus trough alongside kidney function and clinical findings."
+  },
+  {
+    "topic": "reactions",
+    "prompt": "Two incident cards describe hypoglycaemia after insulin and anaphylaxis after penicillin. 1. Classify each as type A or B. 2. Justify the difference.",
+    "answer": "1. Insulin hypoglycaemia is type A. Penicillin anaphylaxis is type B. 2. The first exaggerates the expected effect. The second reflects immune hypersensitivity."
+  },
+  {
+    "topic": "toxicity",
+    "prompt": "A patient reports a large paracetamol ingestion but feels well. 1. Does this exclude serious toxicity? 2. State the immediate priority and two history details.",
+    "answer": "1. No. Liver injury can appear later. 2. Arrange emergency assessment immediately. Establish the time and amount ingested without delaying care."
+  },
+  {
+    "topic": "prescribing",
+    "prompt": "A draft prescription reads ‘oral liquid, 5 mL twice daily’ with the drug name present but no concentration or duration. 1. Identify both omissions. 2. Explain the dose risk.",
+    "answer": "1. Specify strength in mg per mL and treatment duration. 2. Different concentrations deliver different amounts in the same volume. Confirm the intended dose in mg before dispensing."
+  },
+  {
+    "topic": "counselling",
+    "prompt": "A patient nods after an inhaler demonstration but seems uncertain. 1. Give a teach-back prompt. 2. State how you would check progress at follow-up.",
+    "answer": "1. ‘Please show me how you will use this inhaler at home.’ 2. Recheck technique and ask about symptom control, missed doses and adverse effects."
+  },
+  {
+    "topic": "dependence",
+    "prompt": "After months of regular diazepam use, a patient stops abruptly and develops tremor and insomnia. 1. Identify the likely syndrome. 2. Name a serious complication and a prevention principle.",
+    "answer": "1. Benzodiazepine withdrawal after physical dependence. 2. Seizures can occur. A clinician-supervised gradual taper reduces withdrawal risk."
+  },
+  {
+    "topic": "sources",
+    "prompt": "Two specimen labels read digoxin from Digitalis lanata and human insulin produced by engineered yeast. 1. Classify each source. 2. Explain why human insulin need not come from human tissue.",
+    "answer": "1. Plant-derived glycoside and recombinant biotechnology product, respectively. 2. Engineered cells express genetic instructions encoding an insulin precursor that is processed into insulin."
+  },
+  {
+    "topic": "routes",
+    "prompt": "A patient swallows a nitroglycerin tablet labelled sublingual. 1. Demonstrate the intended placement verbally. 2. Explain the pharmacokinetic advantage.",
+    "answer": "1. Place it under the tongue and allow it to dissolve. 2. Absorption through oral mucosa delivers drug into systemic veins and largely avoids initial hepatic first-pass metabolism."
+  },
+  {
+    "topic": "disposition",
+    "prompt": "A chart shows 300 mg of drug in the body and a plasma concentration of 6 mg/L after distribution. 1. Calculate apparent volume of distribution. 2. Interpret the result.",
+    "answer": "1. Vd = 300 mg ÷ 6 mg/L = 50 L. 2. Drug distributes beyond plasma. The calculated volume is hypothetical and need not equal an anatomical compartment."
+  },
+  {
+    "topic": "monitoring",
+    "prompt": "A tacrolimus sample labelled trough was collected an hour after the morning dose. 1. Identify the error. 2. Explain how to obtain an interpretable trough.",
+    "answer": "1. The sample is post-dose and cannot be compared directly with a trough target. 2. Collect immediately before the next scheduled dose and document dose and collection times."
+  },
+  {
+    "topic": "metabolism",
+    "prompt": "A patient stable on warfarin starts rifampicin. Two weeks later the INR falls from 2.5 to 1.5. 1. Identify the metabolic change. 2. Explain the INR trend.",
+    "answer": "1. Rifampicin induces hepatic drug-metabolising enzymes, including CYP2C9. 2. Faster warfarin clearance reduces anticoagulation, lowering the INR."
+  },
+  {
+    "topic": "interactions",
+    "prompt": "A medication diary shows oral tetracycline and calcium supplements taken together every morning. 1. Name the interaction. 2. Predict its effect on antibiotic exposure.",
+    "answer": "1. Calcium chelates tetracycline in the gut. 2. Poorly absorbed complexes reduce oral bioavailability and systemic exposure."
+  },
+  {
+    "topic": "genetics",
+    "prompt": "After primaquine exposure, a patient develops jaundice, dark urine and falling haemoglobin. The smear shows bite cells. 1. Suspect which inherited deficiency? 2. Explain the red cell injury.",
+    "answer": "1. G6PD deficiency. 2. Reduced NADPH production limits glutathione regeneration, leaving red cells vulnerable to oxidative haemolysis."
+  },
+  {
+    "topic": "receptors",
+    "prompt": "An isolated tissue contracts with agonist A. Adding X shifts the curve parallel to the right without reducing the maximum. 1. Identify the likely antagonism. 2. Explain the preserved maximum.",
+    "answer": "1. Reversible competitive antagonism. 2. Higher agonist concentrations outcompete X at the same binding site."
+  },
+  {
+    "topic": "response",
+    "prompt": "In one preparation, A has EC₅₀ 2 nM and maximum response 60 units. B has EC₅₀ 10 nM and maximum 100 units. 1. Which has the lower half-maximal concentration? 2. Which has higher maximal efficacy?",
+    "answer": "1. A reaches half its own maximum at one fifth the concentration required by B. 2. B produces the larger maximum, 100 versus 60 units."
+  },
+  {
+    "topic": "nsaids",
+    "prompt": "A platelet sample still shows suppressed thromboxane production a day after aspirin has disappeared from plasma. 1. Identify the molecular target. 2. Explain the persistence.",
+    "answer": "1. Aspirin irreversibly acetylates platelet COX-1. 2. Platelets have little ability to replace the enzyme, so function recovers mainly as new platelets enter circulation."
+  },
+  {
+    "topic": "gout",
+    "prompt": "A gout chart lists colchicine and allopurinol. 1. Which reduces neutrophil-driven inflammation during a flare? 2. Which reduces urate production, and how?",
+    "answer": "1. Colchicine disrupts microtubule assembly and impairs neutrophil activity. 2. Allopurinol inhibits xanthine oxidase, reducing uric acid formation."
+  },
+  {
+    "topic": "dmards",
+    "prompt": "A rheumatoid arthritis prescription reads “oral methotrexate daily” while the clinic plan specifies weekly use. 1. Identify the error. 2. State a serious consequence and the dispensing action.",
+    "answer": "1. Daily instead of once-weekly dosing. 2. Repeated excess doses can cause marrow suppression. Withhold dispensing and clarify urgently with the prescriber."
+  },
+  {
+    "topic": "blockade",
+    "prompt": "A nerve stimulator displays four twitch heights of 100, 80, 60 and 40 units after a muscle relaxant. 1. Calculate the train-of-four ratio. 2. Identify the pattern and a compatible drug.",
+    "answer": "1. Fourth divided by first gives 0.40. 2. Progressive fade is consistent with residual non-depolarising blockade, for example rocuronium."
+  },
+  {
+    "topic": "succinylcholine",
+    "prompt": "A patient remains apnoeic long after a single dose of succinylcholine. A sibling had a similar event. 1. Suspect which enzyme deficiency? 2. Why is paralysis prolonged?",
+    "answer": "1. Plasma butyrylcholinesterase deficiency. 2. Slower succinylcholine hydrolysis prolongs neuromuscular blockade, including paralysis of respiratory muscles."
+  },
+  {
+    "topic": "pancuronium",
+    "prompt": "A patient with severe renal impairment has prolonged weakness after pancuronium. 1. Identify the receptor and action. 2. Explain the longer effect.",
+    "answer": "1. Competitive antagonism at muscle nicotinic Nm receptors. 2. Impaired renal elimination slows clearance of this long-acting blocker."
+  },
+  {
+    "topic": "reversal",
+    "prompt": "As spontaneous recovery from a competitive block begins, the anaesthetic chart records neostigmine and glycopyrrolate. 1. Explain reversal. 2. Explain the companion drug.",
+    "answer": "1. Neostigmine inhibits acetylcholinesterase, increasing acetylcholine competition at Nm receptors. 2. Glycopyrrolate limits muscarinic effects such as bradycardia and increased secretions."
+  },
+  {
+    "topic": "myasthenia",
+    "prompt": "A patient with myasthenia gravis reports less fatigable ptosis after pyridostigmine. 1. Identify the inhibited enzyme. 2. Explain why improvement is temporary.",
+    "answer": "1. Acetylcholinesterase. 2. More acetylcholine reaches remaining functional receptors while the drug acts. The underlying autoimmune process persists."
+  },
+  {
+    "topic": "antihistamines",
+    "prompt": "A bus driver with urticaria brings diphenhydramine and fexofenadine labels. 1. Which usually causes less sedation? 2. Explain the difference.",
+    "answer": "1. Fexofenadine. 2. It penetrates the blood–brain barrier poorly and causes less central H₁ blockade than diphenhydramine. Individual drowsiness remains possible."
+  },
+  {
+    "topic": "antifungals",
+    "prompt": "A laboratory report compares two antifungals. A binds existing membrane ergosterol. B inhibits fungal 14α-demethylase. 1. Match amphotericin B and fluconazole to A and B. 2. Predict each membrane effect.",
+    "answer": "1. A is amphotericin B and B is fluconazole. 2. Amphotericin increases membrane permeability. Fluconazole impairs ergosterol synthesis."
+  },
+  {
+    "topic": "leprosy",
+    "prompt": "A leprosy multidrug pack lists rifampicin and dapsone. The third label is torn and the patient recalls reddish-brown skin pigmentation. 1. Identify the missing drug. 2. Explain combination therapy.",
+    "answer": "1. Clofazimine. 2. Combining active agents reduces selection of resistant organisms during treatment."
+  },
+  {
+    "topic": "scabies",
+    "prompt": "Two siblings have nocturnal itching and finger-web burrows. The shelf contains permethrin 1% lice lotion and 5% cream. 1. Select the scabies preparation. 2. Explain simultaneous household treatment.",
+    "answer": "1. Permethrin 5% cream. 2. Close contacts may carry mites before symptoms develop, allowing reinfestation if treatment is staggered."
+  },
+  {
+    "topic": "psoriasis",
+    "prompt": "A patient repeatedly applies a very potent steroid intended for thick elbow plaques to facial psoriasis. The skin becomes thin with visible vessels. 1. Name both adverse effects. 2. Explain the site-related risk.",
+    "answer": "1. Cutaneous atrophy and telangiectasia. 2. Thin facial skin permits greater penetration and is especially vulnerable to prolonged potent steroid exposure."
+  },
+  {
+    "topic": "acne",
+    "prompt": "An acne prescription combines adapalene and benzoyl peroxide for comedones and inflamed papules. 1. Which normalises follicular keratinisation? 2. How does the other reduce bacterial load?",
+    "answer": "1. Adapalene, a topical retinoid, reduces microcomedone formation. 2. Benzoyl peroxide generates reactive oxygen species that damage Cutibacterium acnes."
+  },
+  {
+    "topic": "vitiligo",
+    "prompt": "A patient receiving phototherapy for widespread vitiligo develops small islands of pigment around hairs. 1. Name the commonly used UV modality without psoralen. 2. Explain this pattern.",
+    "answer": "1. Narrowband UVB. 2. Hair follicles can supply melanocyte precursors that migrate into surrounding epidermis, producing perifollicular repigmentation."
+  },
+  {
+    "topic": "cholinergic",
+    "prompt": "A diagram shows a vagal preganglionic fibre joining a cardiac ganglion and a postganglionic fibre ending at the sinoatrial node. 1. Name the transmitter at both junctions. 2. Label the receptors.",
+    "answer": "1. Acetylcholine at both junctions. 2. Neuronal nicotinic Nn receptors in the ganglion and muscarinic M₂ receptors at the node."
+  },
+  {
+    "topic": "poisoning",
+    "prompt": "After organophosphate exposure, atropine reduces bronchial secretions but muscle weakness persists. 1. Explain the improvement. 2. Explain the persistent weakness.",
+    "answer": "1. Atropine antagonises muscarinic receptors, reducing secretions. 2. Excess acetylcholine still disrupts transmission at nicotinic neuromuscular junctions. Atropine does not reactivate acetylcholinesterase."
+  },
+  {
+    "topic": "adrenergic",
+    "prompt": "An asthma patient reports easier breathing and a fine hand tremor after inhaled salbutamol. 1. Identify the receptor and intracellular messenger responsible for bronchodilation. 2. Explain the tremor.",
+    "answer": "1. β₂ receptor activation stimulates Gs and adenylyl cyclase, increasing cyclic AMP and relaxing bronchial smooth muscle. 2. β₂ stimulation in skeletal muscle can cause tremor."
+  },
+  {
+    "topic": "antagonists",
+    "prompt": "After the first prazosin dose, blood pressure falls from 126/78 lying down to 94/60 on standing, with dizziness. 1. Name the reaction. 2. Explain the receptor mechanism.",
+    "answer": "1. First-dose orthostatic hypotension. 2. α₁ blockade impairs compensatory vasoconstriction on standing, promoting venous pooling and reducing venous return."
+  },
+  {
+    "topic": "atenolol",
+    "prompt": "A patient taking atenolol for exertional angina has a resting pulse of 52/min. 1. Identify the main receptor blocked. 2. Explain the antianginal benefit.",
+    "answer": "1. Cardiac β₁ receptors. 2. Slower heart rate and weaker contraction reduce myocardial oxygen demand during exertion."
+  },
+  {
+    "topic": "nicotine",
+    "prompt": "A smoker compares a nicotine patch with a cigarette on a plasma concentration graph. Trace A rises slowly and stays relatively flat. 1. Identify A. 2. Explain the lower reinforcement.",
+    "answer": "1. Transdermal nicotine. 2. Slow delivery reduces withdrawal without the rapid brain nicotine peaks that reinforce smoking."
+  },
+  {
+    "topic": "ocular",
+    "prompt": "A patient with asthma develops wheezing after starting timolol eye drops. 1. Explain the ocular benefit. 2. Explain the respiratory effect.",
+    "answer": "1. β blockade reduces aqueous humour production and lowers intraocular pressure. 2. Systemic absorption can block bronchial β₂ receptors and provoke bronchospasm."
+  },
+  {
+    "topic": "ent",
+    "prompt": "A student using nasal fluticasone for allergic rhinitis points the nozzle at the nasal septum and reports nosebleeds. 1. State the drug class. 2. Demonstrate the correction.",
+    "answer": "1. Intranasal glucocorticoid. 2. Direct the spray away from the septum towards the lateral nasal wall to reduce local trauma and irritation."
+  },
+  {
+    "topic": "antimuscarinics",
+    "prompt": "Two theatre labels read glycopyrrolate and atropine. 1. Select the agent with less central penetration. 2. Explain using its chemical structure.",
+    "answer": "1. Glycopyrrolate. 2. Its permanently charged quaternary ammonium group limits passage across the blood–brain barrier. Atropine is a tertiary amine."
+  },
+  {
+    "topic": "atropine",
+    "prompt": "After pesticide exposure, a patient has profuse bronchial secretions and muscle fasciculations. Atropine reduces only the secretions. 1. Identify its target. 2. Explain the persistent twitching.",
+    "answer": "1. Atropine competitively blocks muscarinic receptors. 2. Neuromuscular junctions use nicotinic receptors, so atropine cannot reverse that component of organophosphate poisoning."
+  },
+  {
+    "topic": "antidepressants",
+    "prompt": "A patient taking amitriptyline reports dry mouth and difficulty reading nearby print. 1. Identify the shared receptor effect. 2. Explain the visual symptom.",
+    "answer": "1. Muscarinic blockade. 2. Reduced ciliary muscle contraction impairs accommodation for near vision."
+  },
+  {
+    "topic": "bipolar",
+    "prompt": "A patient on long-term lithium develops vomiting, coarse tremor and unsteady gait during a dehydrating illness. 1. Identify the concern. 2. Explain the renal mechanism.",
+    "answer": "1. Suspected lithium toxicity requiring urgent assessment. 2. Volume depletion increases proximal sodium and lithium reabsorption, reducing lithium clearance."
+  },
+  {
+    "topic": "antipsychotics",
+    "prompt": "A young adult develops painful neck twisting and sustained upward eye deviation hours after haloperidol. 1. Name the reaction. 2. Identify the pathway involved.",
+    "answer": "1. Acute dystonia with oculogyric crisis. 2. D₂ blockade in the nigrostriatal pathway creates relative cholinergic predominance."
+  },
+  {
+    "topic": "anxiety",
+    "prompt": "A patient prescribed diazepam for severe anxiety asks why alcohol is unsafe. 1. Explain diazepam’s receptor action. 2. Predict the combined effect.",
+    "answer": "1. Diazepam positively modulates GABA-A receptors, increasing chloride channel opening frequency in the presence of GABA. 2. Additive central depression can cause profound sedation and impaired breathing."
+  },
+  {
+    "topic": "obesity",
+    "prompt": "A patient taking orlistat reports oily stools after a fatty meal. 1. Identify the inhibited enzymes. 2. Explain whether the drug directly suppresses appetite.",
+    "answer": "1. Gastric and pancreatic lipases. 2. It reduces triglyceride digestion and fat absorption in the gut. Unabsorbed fat causes oily stools without a direct central appetite effect."
+  },
+  {
+    "topic": "general",
+    "prompt": "A chart shows inhaled agent A has MAC 1% and B has MAC 2% under identical conditions. 1. Identify the more potent agent. 2. Can MAC alone predict induction speed?",
+    "answer": "1. A requires a lower alveolar concentration to prevent movement in half of patients at surgical incision. 2. No. Blood–gas solubility and ventilation influence induction speed."
+  },
+  {
+    "topic": "local",
+    "prompt": "Lidocaine infiltration around an inflamed tooth gives incomplete anaesthesia. 1. Explain the effect of low tissue pH. 2. Identify the intracellular target site.",
+    "answer": "1. Acidity increases the ionised fraction, leaving less neutral drug to cross the axonal membrane. 2. Lidocaine blocks voltage-gated sodium channels from the cytoplasmic side."
+  },
+  {
+    "topic": "premedication",
+    "prompt": "A patient given midazolam before endoscopy responds to instructions but later cannot recall them. 1. Name this effect. 2. Does it establish adequate analgesia?",
+    "answer": "1. Anterograde amnesia, with impaired formation of new memories. 2. No. Midazolam provides sedation and anxiolysis but lacks reliable analgesic action."
+  },
+  {
+    "topic": "hypnotics",
+    "prompt": "A sleep laboratory compares two GABA-A modulators. Drug A prolongs chloride channel openings and B increases their frequency. 1. Match phenobarbital and diazepam to the traces. 2. Predict the neuronal effect.",
+    "answer": "1. A is phenobarbital and B is diazepam. 2. Increased chloride conductance generally reduces excitability in mature central neurons."
+  },
+  {
+    "topic": "opioids",
+    "prompt": "A patient with slow breathing after an opioid overdose improves after naloxone but becomes drowsy again. 1. Explain the reversal. 2. Explain recurrence.",
+    "answer": "1. Naloxone competitively antagonises opioid receptors, reversing μ-mediated respiratory depression. 2. Its effect can wear off before the opioid clears, requiring continued emergency monitoring and respiratory support."
+  },
+  {
+    "topic": "nonopioids",
+    "prompt": "Platelet testing remains abnormal two days after aspirin is cleared from plasma. 1. Name the enzyme affected. 2. Explain why the effect persists.",
+    "answer": "1. Platelet cyclooxygenase-1. 2. Irreversible acetylation suppresses thromboxane A₂ production for the affected platelet’s lifetime. Recovery depends on new platelets entering circulation."
+  },
+  {
+    "topic": "alcohol",
+    "prompt": "A dependent drinker develops tremor, sweating and tachycardia after abruptly stopping alcohol. 1. Identify the syndrome. 2. Explain the hyperexcitability.",
+    "answer": "1. Alcohol withdrawal. 2. Chronic exposure produces compensatory reductions in inhibitory signalling and increased excitatory signalling. Sudden cessation unmasks these adaptations."
+  },
+  {
+    "topic": "dopamine",
+    "prompt": "A Parkinson’s prescription combines levodopa with carbidopa. 1. Identify the enzyme inhibited by carbidopa. 2. Explain why brain dopamine synthesis is preserved.",
+    "answer": "1. Peripheral aromatic L-amino acid decarboxylase. 2. Carbidopa penetrates the brain poorly. More intact levodopa reaches the brain and can undergo central conversion to dopamine."
+  },
+  {
+    "topic": "adjuncts",
+    "prompt": "A patient’s rigidity returns predictably before each scheduled levodopa dose. Entacapone is added. 1. Name the fluctuation. 2. Explain the adjunct’s role.",
+    "answer": "1. End-of-dose wearing off. 2. Entacapone inhibits peripheral COMT, reducing levodopa metabolism and extending its availability."
+  },
+  {
+    "topic": "antiepileptics",
+    "prompt": "A child has brief staring spells with immediate recovery and generalised 3 Hz spike-and-wave discharges. There are no other seizure types. 1. Identify the seizure. 2. Name a suitable first-line drug and its target.",
+    "answer": "1. Typical absence seizure. 2. Ethosuximide reduces low-threshold T-type calcium currents in thalamic neurons."
+  },
+  {
+    "topic": "valproate",
+    "prompt": "A patient with epilepsy taking valproate is planning pregnancy. 1. Name a specific fetal malformation associated with exposure. 2. Explain why treatment needs specialist review before conception.",
+    "answer": "1. Spina bifida, a neural tube defect. 2. Valproate also increases neurodevelopmental risks. A specialist should assess alternatives while maintaining seizure control. Abrupt withdrawal can provoke seizures."
+  },
+  {
+    "topic": "status",
+    "prompt": "A stopwatch shows six minutes of continuous bilateral tonic-clonic movements. 1. Identify the emergency and threshold. 2. Name the first-line drug class.",
+    "answer": "1. Convulsive status epilepticus. Continuous tonic-clonic activity reaches the emergency treatment threshold at five minutes. 2. Benzodiazepines are first-line emergency medicines alongside immediate airway and breathing support."
+  },
+  {
+    "topic": "analeptics",
+    "prompt": "A premature infant with recurrent central apnoea receives caffeine citrate. 1. Identify the receptor family blocked. 2. Explain how this improves breathing.",
+    "answer": "1. Adenosine receptors. 2. Caffeine increases central respiratory drive and responsiveness to carbon dioxide, helping reduce apnoeic episodes."
+  }
+]

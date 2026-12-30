@@ -9,5 +9,5 @@
     "types": ["vite/client"],
     "skipLibCheck": true
   },
-  "include": ["main.tsx"]
+  "include": ["main.tsx","Planner.tsx"]
 }

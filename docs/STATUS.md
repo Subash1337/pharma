@@ -35,3 +35,6 @@ The type-checked production build, source validation, 17 Node tests and 12 inven
 ## Tripathi chapter reader
 
 Open #/book for the searchable chapter register. book.json follows the printed chapter starts in docs/TRIPATHI.md. The ten parts are file boundaries, including the index, so chapters can appear under two parts. The summaries and recall exercises are original study aids, not full text or independently clinically reviewed. bookLinks.json maps existing lesson IDs to their further reading chapters. The existing question and progress records are unchanged. Chapter review uses the separate local key pharma.tripathi.reviewed.
+
+## OSPE planner
+Planner.tsx replaces the chapter reader as the entry point. The 394 bank questions, 73 topic recall prompts and 73 original case stations in scenarios.json share the existing local review, difficult and saved (plan) keys. Only historical board occurrences contribute to marks. Chapter views include questions linked through secondary topic tags. Cases and OSPE overlap. Generated stations are practice material pending clinical review. Keep all 21 exhibits available to Vite when building.
