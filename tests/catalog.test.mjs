@@ -87,3 +87,39 @@ test('the same prompt in different papers counts twice and resolves to one canon
   assert.equal(sample.search('2074').occurrences.length, 1)
   assert.deepEqual(sample.boardSeries(row.chapter).map(bar => bar.marks), [5, 5])
 })
+
+test('validated routes reuse their board and study results independently', () => {
+  const bars = catalog.boardSeries('autonomic')
+  const all = catalog.study('autonomic')
+  const selected = catalog.study('autonomic', 'atropine')
+  assert.equal(catalog.boardSeries('autonomic'), bars)
+  assert.equal(catalog.study('autonomic'), all)
+  assert.equal(catalog.study('autonomic', 'atropine'), selected)
+  assert.notEqual(selected, all)
+  assert.throws(() => catalog.study('blockers', 'atropine'), RangeError)
+})
+
+test('multi-term matches combine chapter, prompt and specific paper fields in any order', () => {
+  for (const query of [
+    'MECHANISM — tetracycline 2082',
+    '2082 / Antibacterials and selection',
+    'Antibiotics q9 2082',
+  ]) {
+    const result = catalog.search(query)
+    assert.deepEqual(result.occurrences.map(r => r.id), ['Q014'])
+    assert.deepEqual(result.questions, [catalog.question('Q014')])
+  }
+  assert.deepEqual(catalog.search('2079 Q10').occurrences.map(r => r.id), ['Q110'])
+  assert.deepEqual(catalog.search('2077 atropine').questions, [])
+  assert.deepEqual(catalog.search('45').occurrences.map(r => r.id),
+    papers.occurrences.filter(r => r.batch === 45).map(r => r.id))
+})
+
+test('direct prompts and drug synonyms precede questions linked only through broad topics', () => {
+  assert.equal(catalog.search('AtRoPiNe').topics[0].id, 'atropine')
+  const hits = catalog.search('suxamethonium').questions
+  assert.match(hits[0].prompt, /succinylcholine|suxamethonium/i)
+  assert.ok(hits.some(q => !/succinylcholine|suxamethonium/i.test(q.prompt)))
+  assert.equal(catalog.search('TETRACYCLINE mechanism').questions[0].id, 'Q014')
+  assert.equal(catalog.search('revision-spot-insulin').questions[0].id, 'revision-spot-insulin')
+})

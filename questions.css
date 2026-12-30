@@ -1,0 +1,167 @@
+.ql-list {
+  min-width: 0;
+  container-type: inline-size;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.ql-list .ql-row {
+  max-width: none;
+  margin: 0;
+  padding: 22px 0 14px;
+  border: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.ql-list .ql-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.ql-list .ql-meta a {
+  color: var(--mint);
+  text-underline-offset: 3px;
+}
+
+.ql-list .ql-meta a:hover {
+  text-decoration: underline;
+}
+
+.ql-list .ql-row p {
+  margin: 9px 0;
+  max-width: 75ch;
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.ql-list .ql-note,
+.ql-empty {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.ql-list summary {
+  cursor: pointer;
+  width: fit-content;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--mint);
+  font-weight: 600;
+  font-size: 0.84rem;
+  list-style: none;
+}
+
+.ql-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.ql-list details:not([open]) svg {
+  transform: rotate(-90deg);
+}
+
+.ql-list ol {
+  margin: 2px 0 12px;
+  padding: 6px 18px 6px 40px;
+  background: color-mix(in srgb, var(--mint) 5%, var(--panel));
+  border-radius: 10px;
+}
+
+.ql-list li {
+  margin: 8px 0;
+  color: var(--text);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.ql-list li::marker,
+.ql-list li span {
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ql-list .ql-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  margin: 8px 0 0;
+}
+
+.ql-list .ql-actions button,
+.ql-list .ql-more {
+  min-height: 40px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  padding: 7px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font: inherit;
+  font-size: 0.81rem;
+  font-weight: 550;
+  line-height: 1.3;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.ql-list .ql-actions button:hover,
+.ql-list .ql-actions button[aria-pressed="true"],
+.ql-list .ql-more:hover {
+  background: color-mix(in srgb, var(--mint) 10%, transparent);
+  color: var(--mint);
+}
+
+.ql-list .ql-actions button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mint) 30%, transparent);
+}
+
+.ql-list .ql-more {
+  width: 100%;
+  margin: 16px 0;
+  color: var(--mint);
+  border: 1px solid var(--line);
+}
+
+.ql-list :focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+
+@container (max-width: 410px) {
+  .ql-list .ql-actions {
+    gap: 3px;
+    justify-content: space-between;
+  }
+  .ql-list .ql-actions button {
+    font-size: 0.76rem;
+    min-height: 44px;
+    min-width: 36px;
+    padding: 6px 5px;
+    gap: 4px;
+  }
+  .ql-list .ql-actions button:last-child span {
+    display: none;
+  }
+}
+
+@container (max-width: 306px) {
+  .ql-list .ql-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ql-list .ql-actions button:last-child span {
+    display: inline;
+  }
+}

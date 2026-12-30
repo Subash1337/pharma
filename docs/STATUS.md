@@ -1,5 +1,7 @@
 # Current app
 
-React, TypeScript and Vite serve 14 chapters, clickable marks charts, topic filters, search, untimed OSPE practice and saved revision questions. The production build passed Chromium checks under /pharma/ at 375, 768 and 1440 pixels, including board drilldown, saving and the 56-station practice list.
+Study includes a responsive syllabus drawer, priority and marks filters, keyboard search (Ctrl/Cmd K), topic drilldowns and local progress. Revision collects saved, difficult, reviewed and recall questions. Practice supports both browsing and timed sessions with local drafts and review. See README.md for builds and deployment.
 
-Next development work includes the syllabus drawer, timed practice with drafts, mock sessions and offline support. See PLAN.md. Preserve the existing catalog. External clinical review remains open in COVERAGE.md. This is exam preparation material only.
+The production build was checked in Chromium from 320 to 1440 pixels, including a board question, saving, combined search and session restoration. Selector tests cover multi-term ranking and filter behaviour.
+
+Remaining work includes mock exam sessions, offline support and progress export. See PLAN.md. External clinical review remains open in COVERAGE.md. This is exam preparation material only.

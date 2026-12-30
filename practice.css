@@ -1,0 +1,259 @@
+.practice {
+  max-width: 740px;
+  margin: 0 auto;
+  color: var(--text);
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.practice h1 {
+  margin: 0 0 22px;
+  font-size: clamp(24px, 3vw, 32px);
+  letter-spacing: -0.04em;
+}
+.practice h1:focus {
+  outline: none;
+}
+.practice h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(17px, 2vw, 20px);
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.practice h2 svg,
+.practice a {
+  color: var(--mint);
+}
+.practice small,
+.practice p,
+.practice .pr-marks {
+  color: var(--muted);
+}
+.practice small,
+.practice .pr-marks {
+  font-size: 13px;
+  font-weight: 500;
+}
+.practice .pr-panel,
+.practice details {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(18px, 4vw, 32px);
+}
+.practice .pr-label,
+.practice legend {
+  display: block;
+  font-weight: 650;
+  font-size: 14px;
+  margin: 20px 0 8px;
+  padding: 0;
+}
+.practice .pr-label small {
+  margin-left: 6px;
+}
+.practice fieldset {
+  margin: 20px 0;
+  padding: 0;
+  min-width: 0;
+  border: none;
+}
+.practice select,
+.practice textarea,
+.practice button {
+  font: inherit;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+.practice button {
+  font-size: 14px;
+  font-weight: 650;
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+}
+.practice select,
+.practice textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  font-size: 16px;
+}
+.practice textarea {
+  resize: vertical;
+  min-height: 90px;
+  margin-bottom: 4px;
+}
+.practice .pr-options,
+.practice .pr-head,
+.practice .pr-actions,
+.practice .pr-shuffle,
+.practice summary,
+.practice a,
+.practice .pr-time,
+.practice .pr-primary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.practice .pr-head,
+.practice .pr-actions {
+  justify-content: space-between;
+}
+.practice .pr-actions,
+.practice .pr-options {
+  flex-wrap: wrap;
+}
+.practice button[aria-pressed="true"] {
+  color: var(--mint);
+  border-color: var(--mint);
+  background: color-mix(in srgb, var(--mint) 10%, transparent);
+}
+.practice .pr-shuffle {
+  width: fit-content;
+  cursor: pointer;
+  font-size: 15px;
+}
+.practice .pr-shuffle input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--mint);
+}
+.practice .pr-actions {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.practice .pr-primary {
+  margin-left: auto;
+  background: var(--mint);
+  border-color: transparent;
+  color: var(--bg);
+  justify-content: center;
+}
+.practice .pr-end {
+  padding-inline: 0;
+  color: var(--muted);
+  border-color: transparent;
+  background: none;
+}
+.practice .pr-head h1 {
+  margin: 0;
+}
+.practice .pr-time {
+  color: var(--mint);
+  font-variant-numeric: tabular-nums;
+  font-size: 22px;
+  font-weight: 700;
+}
+.practice .pr-urgent {
+  color: light-dark(#a63a20, #ffb597);
+}
+.practice progress {
+  display: block;
+  appearance: none;
+  border: none;
+  background: var(--line);
+  color: var(--mint);
+  height: 5px;
+  border-radius: 6px;
+  width: 100%;
+  overflow: hidden;
+  margin: 14px 0 24px;
+}
+.practice progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.practice progress::-webkit-progress-value {
+  background: var(--mint);
+}
+.practice progress::-moz-progress-bar {
+  background: var(--mint);
+}
+.practice ol {
+  padding-left: 24px;
+  margin: 18px 0;
+}
+.practice li {
+  padding: 4px 0 4px 6px;
+}
+.practice li::marker {
+  color: var(--mint);
+  font-weight: 650;
+}
+.practice .pr-marks {
+  white-space: nowrap;
+}
+.practice details {
+  margin: 10px 0;
+  padding: 0;
+  border-radius: 12px;
+}
+.practice summary {
+  list-style: none;
+  padding: 16px;
+  cursor: pointer;
+  font-weight: 650;
+}
+.practice summary::-webkit-details-marker {
+  display: none;
+}
+.practice summary small {
+  margin-left: auto;
+}
+.practice summary svg {
+  flex-shrink: 0;
+}
+.practice details[open] summary svg {
+  transform: rotate(180deg);
+}
+.practice .pr-review {
+  border-top: 1px solid var(--line);
+  padding: 18px;
+}
+.practice .pr-notes {
+  white-space: pre-wrap;
+  background: var(--bg);
+  padding: 12px;
+  border-radius: 8px;
+  margin: 6px 0 16px;
+}
+.practice a {
+  width: fit-content;
+  font-size: 14px;
+  font-weight: 650;
+}
+.practice :is(a, button, select, summary, textarea, input):focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
+.practice button:hover {
+  border-color: var(--mint);
+}
+@media (max-width: 520px) {
+  .practice .pr-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .practice .pr-primary {
+    margin: 0;
+  }
+  .practice .pr-options {
+    gap: 6px;
+  }
+  .practice .pr-options button {
+    padding: 8px;
+  }
+  .practice summary {
+    padding: 12px;
+    font-size: 14px;
+  }
+  .practice .pr-time {
+    font-size: 18px;
+  }
+}

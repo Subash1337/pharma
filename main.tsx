@@ -1,124 +1,314 @@
 import { createRoot } from "react-dom/client";
-import { useState, useEffect } from "react";
-import { createCatalog } from "./lib/catalog.mjs";
-import syllabus from "./data/syllabus.json";
-import questions from "./data/questions.json";
-import papers from "./data/papers.json";
+import {
+  lazy,
+  Suspense,
+  useState,
+  useEffect,
+  useRef,
+  useDeferredValue,
+} from "react";
+import {
+  Pill,
+  BookOpen,
+  Timer,
+  Bookmark,
+  LayoutGrid,
+  ChevronDown,
+  Search,
+  Sun,
+  Moon,
+  Menu,
+  X,
+  Shuffle,
+  ArrowUpRight,
+  ArrowLeft,
+  ArrowRight,
+  Brain,
+  Bone,
+  FlaskConical,
+  SlidersHorizontal,
+  ArrowUp,
+  ShieldAlert,
+  Bug,
+  Atom,
+  Syringe,
+  Activity,
+  Dna,
+  Hand,
+  HeartPulse,
+  ScanFace,
+  Orbit,
+  Stethoscope,
+  CheckCheck,
+  History,
+} from "lucide-react";
+import { catalog, syllabus, questions, type Question } from "./study";
+import QuestionList, { useProgress } from "./QuestionList";
+import "@fontsource-variable/manrope";
 import "./style.css";
-
-const catalog = createCatalog({ syllabus, questions, papers });
+const Practice = lazy(() => import("./Practice"));
 const { chapters, systems } = syllabus;
-const route = (c: (typeof chapters)[number]) =>
-  "#/study/" + c.system + "/" + c.id;
-const sections = [
-  "Theory",
-  "Past questions",
-  "OSPE",
-  "Viva",
-  "Cases",
-  "Revision",
+const icons = [
+  Bug,
+  FlaskConical,
+  ShieldAlert,
+  Syringe,
+  Dna,
+  Atom,
+  Bone,
+  Activity,
+  Hand,
+  HeartPulse,
+  Brain,
+  Stethoscope,
+  ScanFace,
+  Orbit,
 ];
-type Question = (typeof questions)[number];
+const colors = ["mint", "blue", "rose", "amber", "purple", "cyan"];
+const path = (c: (typeof chapters)[number]) =>
+  "#/study/" + c.system + "/" + c.id;
+const cards = chapters.map((c, i) => {
+  const bars = catalog.boardSeries(c.id);
+  return {
+    ...c,
+    bars,
+    Icon: icons[i],
+    color: colors[i % 6],
+    marks: bars.reduce((s, b) => s + b.marks, 0),
+    count: bars.filter((b) => b.marks).length,
+  };
+});
+const tabs = ["Theory", "Past questions", "OSPE", "Viva", "Cases", "Revision"];
+const nav = [
+  ["Study", BookOpen],
+  ["Practice", Timer],
+  ["Revision", Bookmark],
+] as const;
 function App() {
   const [hash, setHash] = useState(location.hash);
   const [query, search] = useState("");
-  const [saved, save] = useState<string[]>(() =>
-    JSON.parse(localStorage.getItem("pharma.saved.v1") || "[]"),
-  );
-  useEffect(() => {
-    function navigate() {
-      setHash(location.hash);
-      search("");
-      window.scrollTo(0, 0);
-    }
-    window.addEventListener("hashchange", navigate);
-    return () => window.removeEventListener("hashchange", navigate);
-  }, []);
-  const [, mode, , chapter, topic, tab] = hash.split("/");
+  const term = useDeferredValue(query.trim());
+  const [drawer, open] = useState(false);
+  const [light, setLight] = useState(localStorage.theme === "light");
+  const [priority, setPriority] = useState("All priorities");
+  const [sort, setSort] = useState(false);
+  const [top, show] = useState(false);
+  const input = useRef<HTMLInputElement>(null);
+  const { saved, reviewed, difficult } = useProgress();
+  const [, mode = "study", system, chapter, topic, tab] = hash.split("/");
   const active = chapters.find((c) => c.id === chapter);
-  const practice = mode === "practice",
-    revision = mode === "revision";
-  const current = practice ? "Practice" : revision ? "Revision" : "Study";
+  const group = systems.find((s) => s.id === system);
+  const recent = chapters.find((c) => c.id === localStorage.lastChapter);
+  const clear = () => {
+    open(false);
+    search("");
+  };
+  useEffect(() => {
+    const navigate = () => {
+      clear();
+      setHash(location.hash);
+      window.scrollTo(0, 0);
+    };
+    function keys(e: KeyboardEvent) {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        open(false);
+        input.current?.focus();
+        input.current?.select();
+      }
+      if (e.key === "Escape") {
+        clear();
+        input.current?.blur();
+      }
+    }
+    const scroll = () => show(scrollY > 500);
+    window.addEventListener("hashchange", navigate);
+    window.addEventListener("keydown", keys);
+    window.addEventListener("scroll", scroll);
+    return () => {
+      window.removeEventListener("hashchange", navigate);
+      window.removeEventListener("keydown", keys);
+      window.removeEventListener("scroll", scroll);
+    };
+  }, []);
+  useEffect(() => {
+    if (active) {
+      localStorage.lastChapter = active.id;
+      localStorage.resume = hash;
+    }
+  }, [hash]);
+  useEffect(() => {
+    document.documentElement.dataset.theme = light ? "light" : "dark";
+    localStorage.theme = light ? "light" : "dark";
+  }, [light]);
   function list(items: Question[]) {
     return items.length ? (
-      items.map((q) => {
-        const star = saved.includes(q.id);
-        const row = papers.occurrences.find((r) => r.questionId === q.id);
-        return (
-          <article key={q.id}>
-            <button
-              className="save"
-              aria-pressed={star}
-              onClick={() => {
-                const next = star
-                  ? saved.filter((x) => x !== q.id)
-                  : [...saved, q.id];
-                localStorage.setItem("pharma.saved.v1", JSON.stringify(next));
-                save(next);
-              }}
-            >
-              {star ? "Saved" : "Save"}
-            </button>
-            <small>
-              {row
-                ? row.paper +
-                  " · Q" +
-                  row.label +
-                  " · " +
-                  (row.marks ?? "shared") +
-                  " marks " +
-                  (row.split.length ? "(" + row.split.join(" + ") + ")" : "")
-                : q.kind + " · " + q.origin}
-            </small>
-            <p>{q.prompt}</p>
-            {"exhibitRequired" in q && q.exhibitRequired && (
-              <small>Requires the original exhibit</small>
-            )}
-            {q.tasks && (
-              <ol>
-                {q.tasks.map((t, i) => (
-                  <li key={i}>
-                    {t.prompt} {t.marks != null && "(" + t.marks + ")"}
-                  </li>
-                ))}
-              </ol>
-            )}
-          </article>
-        );
-      })
+      <QuestionList items={items} />
     ) : (
-      <p>No questions in this selection.</p>
+      <div className="blank">No questions here yet. Try another selection.</div>
+    );
+  }
+  function grid() {
+    const visible = cards.filter(
+      (c) =>
+        (!group || c.system === group.id) &&
+        (priority === "All priorities" || c.priority === priority),
+    );
+    if (sort) visible.sort((a, b) => b.marks - a.marks);
+    return (
+      <>
+        <div className="heading">
+          <div>
+            <span className="eyebrow">IBMS I &nbsp; / &nbsp; PHARMACOLOGY</span>
+            <h1>{group?.title || "All topics"}</h1>
+          </div>
+          <button
+            className="primary"
+            disabled={!visible.length}
+            onClick={() =>
+              (location.hash = path(
+                visible[Math.floor(Math.random() * visible.length)],
+              ))
+            }
+          >
+            <Shuffle />
+            Random chapter
+          </button>
+        </div>
+        <div className="tools">
+          <div className="segments">
+            {[undefined, ...systems].map((s, i) => (
+              <a
+                key={i}
+                aria-current={group === s}
+                href={"#/study" + (s ? "/" + s.id : "")}
+              >
+                {["All", "General", "MSK", "Neuro"][i]}
+              </a>
+            ))}
+          </div>
+          <div className="controls">
+            <select
+              aria-label="Priority"
+              value={priority}
+              onChange={(e) => setPriority(e.target.value)}
+            >
+              {["All priorities", "First", "Next", "Reserve"].map((p) => (
+                <option key={p}>{p}</option>
+              ))}
+            </select>
+            <button
+              className="control"
+              aria-pressed={sort}
+              onClick={() => setSort(!sort)}
+            >
+              <SlidersHorizontal />
+              {sort ? "Highest marks" : "Syllabus order"}
+            </button>
+          </div>
+        </div>
+        <div className="caption">
+          <span>{visible.length} chapters</span>
+          <span>Board marks · 2074–2082 BS</span>
+        </div>
+        {!visible.length && (
+          <button
+            className="control"
+            onClick={() => setPriority("All priorities")}
+          >
+            Clear priority filter
+          </button>
+        )}
+        <div className="grid">
+          {visible.map(({ Icon, ...c }, i) => (
+            <section
+              key={c.id}
+              className={"card " + c.color}
+              style={{ animationDelay: Math.min(i, 8) * 28 + "ms" }}
+            >
+              <div className="captop">
+                <span className="tile">
+                  <Icon />
+                </span>
+                <span className="tag">{c.priority}</span>
+                <ArrowUpRight className="go" />
+              </div>
+              <a className="title" href={path(c)}>
+                {c.title}
+              </a>
+              <div className="stats">
+                {c.count}/8 papers <span>·</span> {c.marks} marks
+              </div>
+              <div className="bars">
+                {c.bars.map((b) => {
+                  const contents = (
+                    <>
+                      <i style={{ height: b.marks ? b.marks * 7 : 3 }}>
+                        {b.marks || ""}
+                      </i>
+                      {String(b.year).slice(2)}
+                    </>
+                  );
+                  const label = b.year + " BS, " + b.marks + " marks";
+                  return b.marks ? (
+                    <a
+                      key={b.year}
+                      aria-label={label}
+                      title={label}
+                      href={path(c) + "/all/" + b.year}
+                    >
+                      {contents}
+                    </a>
+                  ) : (
+                    <span key={b.year} aria-label={label}>
+                      {contents}
+                    </span>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
+        </div>
+      </>
     );
   }
   function reader(c: (typeof chapters)[number]) {
     const topics = syllabus.topics.filter((t) => t.chapter === c.id);
     const filter = topics.find((t) => t.id === topic)?.id;
     const page = catalog.study(c.id, filter);
-    const ids = new Set(page.past.map((r) => r.questionId));
     const groups = [
       page.theory,
-      page.theory.filter((q) => ids.has(q.id)),
+      page.past.map((r) => r.question),
       page.ospe,
       page.viva,
       page.cases,
       page.revision,
     ];
     const year = catalog.boardSeries(c.id).find((b) => String(b.year) === tab);
-    const group = year ? 1 : sections.findIndex((_, i) => String(i) === tab);
-    const selected = Math.max(group, 0);
+    const selected = year ? 1 : groups[Number(tab)]?.length ? Number(tab) : 0;
     const shown = year
       ? year.occurrences.map((r) => r.question)
       : groups[selected];
+    const next = chapters[(chapters.indexOf(c) + 1) % chapters.length];
     return (
       <>
-        <a href="#/study">← All topics</a>
+        <div className="tools">
+          <a href="#/study">
+            <ArrowLeft />
+            All topics
+          </a>
+          <a href={path(next)}>
+            Next chapter
+            <ArrowRight />
+          </a>
+        </div>
         <h1>{c.title}</h1>
         <select
           aria-label="Topic"
           value={filter || ""}
           onChange={(e) =>
             (location.hash =
-              route(c) + "/" + (e.target.value || "all") + "/" + selected)
+              path(c) + "/" + (e.target.value || "all") + "/" + selected)
           }
         >
           <option value="">All chapter topics</option>
@@ -129,15 +319,15 @@ function App() {
           ))}
         </select>
         <div className="tabs">
-          {sections.map(
+          {tabs.map(
             (s, i) =>
               groups[i].length > 0 && (
                 <a
                   key={s}
-                  aria-current={selected === i ? "page" : undefined}
-                  href={route(c) + "/" + (filter || "all") + "/" + i}
+                  aria-current={selected === i}
+                  href={path(c) + "/" + (filter || "all") + "/" + i}
                 >
-                  {s}
+                  {s} · {groups[i].length}
                 </a>
               ),
           )}
@@ -151,127 +341,228 @@ function App() {
       </>
     );
   }
-  function grid() {
+  function revision() {
+    const sets = [
+      saved,
+      difficult,
+      reviewed,
+      questions.filter((q) => q.kind === "recall").map((q) => q.id),
+    ];
+    const index = Math.max(
+      0,
+      ["saved", "difficult", "reviewed", "recall"].indexOf(system),
+    );
     return (
       <>
-        <small>IBMS I / Pharmacology</small>
-        <h1>All topics</h1>
-        {systems.map((system) => (
-          <section key={system.id} id={system.id}>
-            <h2>{system.title}</h2>
-            <div className="grid">
-              {chapters
-                .filter((c) => c.system === system.id)
-                .map((c) => {
-                  const bars = catalog.boardSeries(c.id);
-                  return (
-                    <div className="card" key={c.id}>
-                      <div className="stats">
-                        <b>{c.priority}</b>
-                        {bars.filter((b) => b.marks).length}/8 papers ·{" "}
-                        {bars.reduce((a, b) => a + b.marks, 0)} marks
-                      </div>
-                      <a className="title" href={route(c)}>
-                        {c.title}
-                      </a>
-                      <div className="bars">
-                        {bars.map((b) => {
-                          const content = (
-                            <>
-                              <i style={{ height: b.marks ? b.marks * 8 : 3 }}>
-                                {b.marks || ""}
-                              </i>
-                              {String(b.year).slice(-2)}
-                            </>
-                          );
-                          const label = b.year + " BS, " + b.marks + " marks";
-                          return b.marks ? (
-                            <a
-                              key={b.year}
-                              aria-label={label}
-                              href={route(c) + "/all/" + b.year}
-                            >
-                              {content}
-                            </a>
-                          ) : (
-                            <span key={b.year} aria-label={label}>
-                              {content}
-                            </span>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  );
-                })}
-            </div>
-          </section>
-        ))}
+        <h1>Revision</h1>
+        <div className="tabs">
+          {["Saved", "Difficult", "Reviewed", "Recall"].map((s, i) => (
+            <a
+              key={s}
+              href={"#/revision/" + s.toLowerCase()}
+              aria-current={index === i}
+            >
+              {s} · {sets[i].length}
+            </a>
+          ))}
+        </div>
+        {sets[index].length ? (
+          list(questions.filter((q) => sets[index].includes(q.id)))
+        ) : (
+          <p>Use the question controls in Study to build your revision list.</p>
+        )}
       </>
     );
   }
+  function practicePage() {
+    if (system === "browse")
+      return (
+        <>
+          <a className="control" href="#/practice">
+            <Timer />
+            Timed practice
+          </a>
+          <h1>Station library</h1>
+          {list(catalog.playableStations as Question[])}
+        </>
+      );
+    return (
+      <Suspense fallback={<p>Loading practice…</p>}>
+        <Practice />
+      </Suspense>
+    );
+  }
+  const results = term ? catalog.search(term) : null;
   return (
     <>
-      <header>
-        <strong>
-          Pharma<span> / I</span>
-        </strong>
+      {drawer && (
+        <button
+          aria-label="Close menu"
+          className="veil"
+          onClick={() => open(false)}
+        />
+      )}
+      <aside
+        className={drawer ? "opened" : ""}
+        onClick={(e) => {
+          if ((e.target as HTMLElement).closest("a")) clear();
+        }}
+      >
+        <a className="brand" href="#/study">
+          <span>
+            <Pill />
+          </span>
+          Pharma
+        </a>
         <nav>
-          {["Study", "Practice", "Revision"].map((n) => (
+          {nav.map(([name, I]) => (
             <a
-              key={n}
-              aria-current={current === n ? "page" : undefined}
-              href={"#/" + n.toLowerCase()}
-              onClick={() => search("")}
+              key={name}
+              href={"#/" + name.toLowerCase()}
+              aria-current={!term && mode === name.toLowerCase()}
             >
-              {n}
+              <I />
+              {name}
+              {name === "Revision" && <em>{saved.length}</em>}
             </a>
           ))}
         </nav>
-        <input
-          type="search"
-          aria-label="Search questions"
-          placeholder="Search drugs, topics, years…"
-          value={query}
-          onChange={(e) => search(e.target.value)}
-        />
+        <div className="sideLabel">Syllabus</div>
+        <a href="#/study" aria-current={!group && mode === "study"}>
+          <LayoutGrid />
+          All topics
+        </a>
+        {systems.map((s, i) => {
+          const I = [FlaskConical, Bone, Brain][i];
+          return (
+            <details key={s.id} open={group === s}>
+              <summary>
+                <I />
+                {s.title}
+                <ChevronDown />
+              </summary>
+              {chapters
+                .filter((c) => c.system === s.id)
+                .map((c) => (
+                  <a key={c.id} href={path(c)} aria-current={active === c}>
+                    {c.title}
+                  </a>
+                ))}
+            </details>
+          );
+        })}
+        {recent && (
+          <>
+            <div className="sideLabel">Continue studying</div>
+            <a className="resume" href={localStorage.resume}>
+              <History />
+              {recent.title}
+            </a>
+          </>
+        )}
+        <a className="progress" href="#/revision/reviewed">
+          <div>
+            <CheckCheck />
+            Study progress
+          </div>
+          <progress value={reviewed.length} max={questions.length} />
+          {reviewed.length} of {questions.length} reviewed
+        </a>
+      </aside>
+      <header>
+        <button
+          className="mobile"
+          aria-label="Open menu"
+          onClick={() => open(true)}
+        >
+          <Menu />
+        </button>
+        <div className="search">
+          <Search />
+          <input
+            ref={input}
+            placeholder="Search drugs, topics or years…"
+            aria-label="Search"
+            value={query}
+            onChange={(e) => {
+              search(e.target.value);
+              window.scrollTo(0, 0);
+            }}
+          />
+          {query ? (
+            <button aria-label="Clear search" onClick={() => search("")}>
+              <X />
+            </button>
+          ) : (
+            <kbd>Ctrl K</kbd>
+          )}
+        </div>
+        <button
+          aria-label="Toggle theme"
+          className="circle"
+          onClick={() => setLight(!light)}
+        >
+          {light ? <Moon /> : <Sun />}
+        </button>
+        <a
+          className="circle"
+          href="#/revision/saved"
+          onClick={clear}
+          aria-label="Saved questions"
+        >
+          <Bookmark />
+        </a>
       </header>
-      <main>
-        {query.trim() ? (
+      <main key={hash}>
+        <div hidden={!!term}>
+          {mode === "practice"
+            ? practicePage()
+            : mode === "revision"
+              ? revision()
+              : active
+                ? reader(active)
+                : grid()}
+        </div>
+        {results && (
           <>
             <h1>Search results</h1>
-            {list(catalog.search(query).questions as Question[])}
+            <div className="tabs">
+              {results.topics.slice(0, 8).map((t) => (
+                <a
+                  key={t.id}
+                  onClick={clear}
+                  href={
+                    path(chapters.find((c) => c.id === t.chapter)!) + "/" + t.id
+                  }
+                >
+                  {t.title}
+                  <ArrowUpRight />
+                </a>
+              ))}
+            </div>
+            {list(results.questions as Question[])}
           </>
-        ) : practice ? (
-          <>
-            <small>Self-study · Untimed</small>
-            <h1>OSPE practice</h1>
-            {list(catalog.playableStations as Question[])}
-          </>
-        ) : revision ? (
-          <>
-            <h1>Revision</h1>
-            <h2>Saved questions</h2>
-            {saved.length ? (
-              list(
-                saved
-                  .map((id) => questions.find((q) => q.id === id)!)
-                  .filter(Boolean),
-              )
-            ) : (
-              <p>Save questions in Study to revisit them here.</p>
-            )}
-            <h2>Last-day recall</h2>
-            {list(questions.filter((q) => q.kind === "recall"))}
-          </>
-        ) : active ? (
-          reader(active)
-        ) : (
-          grid()
         )}
         <footer>
-          For exam preparation only. Clinical scenarios await external review.
+          Exam preparation only · Clinical scenarios await external review
         </footer>
       </main>
+      {top && (
+        <button
+          className="circle up"
+          aria-label="Back to top"
+          onClick={() =>
+            window.scrollTo({
+              top: 0,
+              behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+                ? "instant"
+                : "smooth",
+            })
+          }
+        >
+          <ArrowUp />
+        </button>
+      )}
     </>
   );
 }
