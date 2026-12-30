@@ -137,7 +137,7 @@ function PastQuestions({
           dialog.current?.scrollTo(0, 0);
         }}
       >
-        <History />
+        <History /><span>Past papers</span>
       </button>
       <dialog
         ref={dialog}
@@ -145,7 +145,7 @@ function PastQuestions({
         onClose={() => setVisible(false)}
         aria-labelledby="papers-title"
         onClick={(event) => {
-          if ((event.target as Element).closest('a[href^="#/"]'))
+          if (event.target === dialog.current || (event.target as Element).closest('a[href^="#/"]'))
             dialog.current?.close();
         }}
       >
@@ -222,21 +222,10 @@ function App() {
   const entry = useRef(0);
   const previous = useRef({ hash, searching: false });
   const searching = !!term;
-  const indexRef = useRef<HTMLDivElement>(null);
+  const topicMenu = useRef<HTMLDialogElement>(null);
   useLayoutEffect(() => {
-    // Keep the current topic visible without moving the document on history navigation.
-    const panel = indexRef.current;
-    const link = panel?.querySelector<HTMLElement>('[aria-current="true"]');
-    if (!panel || !link) return;
-    const row = link.parentElement!;
-    row.scrollLeft = link.offsetLeft + (link.offsetWidth - row.clientWidth) / 2;
-    if (panel.scrollHeight > panel.clientHeight) {
-      const item = link.getBoundingClientRect();
-      const bounds = panel.getBoundingClientRect();
-      if (item.top < bounds.top || item.bottom > bounds.bottom)
-        panel.scrollTop += item.top - bounds.top - 8;
-    }
-  }, [hash, searching]);
+    topicMenu.current?.close();
+  }, [hash]);
   const gridRef = useRef<HTMLDivElement>(null);
   const cardPositions = useRef(new Map<HTMLElement, number[]>());
   useLayoutEffect(() => {
@@ -448,6 +437,7 @@ function App() {
                 <span className="tile">
                   <Icon />
                 </span>
+                <span className="chapter-number">Ch. {String(chapters.findIndex(row => row.id === c.id)+1).padStart(2,"0")}</span>
                 <span className="tag">{c.priority}</span>
                 <ArrowUpRight className="go" />
               </div>
@@ -520,36 +510,53 @@ function App() {
     const next = chapters[(chapters.indexOf(c) + 1) % chapters.length];
     const index = ranked.findIndex((row) => row.t === current);
     const following = ranked[index + 1]?.t;
+    const number = chapters.indexOf(c);
+    const { Icon, color } = cards[number];
     const topicPath = (id: string) => path(c) + "/" + id + "/0";
     return (
       <>
-        <div className="tools chapter-actions">
+        <div className={"chapter-page " + color}>
+        <div className="chapter-actions">
           <a href={current ? path(c) : "#/study"}>
             <ArrowLeft />
             {current ? c.title : "All topics"}
           </a>
+          <button className="control" aria-haspopup="dialog" onClick={() => {
+            const menu = topicMenu.current!;
+            menu.showModal();
+            const link = menu.querySelector<HTMLElement>('[aria-current="true"]');
+            link?.focus();
+            link?.scrollIntoView({block:"nearest"});
+          }}>
+            <BookOpen /> Topics ({topics.length}) <ChevronDown />
+          </button>
           <a href={current && following ? topicPath(following.id) : path(next)}>
             {current && following ? "Next topic" : "Next chapter"}
             <ArrowRight />
           </a>
         </div>
         <div className="reader">
-          <div className="topic-index" ref={indexRef}>
+          <dialog className="topic-index" ref={topicMenu} aria-labelledby="topic-title"
+            onClick={e => {
+              if (e.target === e.currentTarget || (e.target as Element).closest("a")) e.currentTarget.close();
+            }}>
+            <div>
             <div className="index-heading">
-              <span className="eyebrow">Topics · {topics.length}</span>
+              <button className="circle" aria-label="Close topics" onClick={() => topicMenu.current?.close()}><X /></button>
+              <strong id="topic-title">{c.title}</strong>
               <small>By past paper frequency</small>
             </div>
             <div className="topic-options" role="group" aria-label="Topic">
               <a href={path(c)} aria-current={!filter && selected === 0}>
                 Chapter overview
               </a>
-              {ranked.map(({ t, count, theory }) => (
+              {ranked.map(({ t, count, theory }, i) => (
                 <a
                   key={t.id}
                   aria-current={filter === t.id}
                   href={topicPath(t.id)}
                 >
-                  <strong>{t.title}</strong>
+                  <strong>{String(i+1).padStart(2,"0")}　{t.title}</strong>
                   <span>
                     {theory.length}{" "}
                     {theory.length === 1 ? "question" : "questions"}
@@ -559,14 +566,20 @@ function App() {
               ))}
             </div>
           </div>
+          </dialog>
           <div className="reading-pane">
+            <div className="chapter-head">
+            <span className="tile"><Icon /></span>
+            <div>
             <span className="eyebrow">
-              {c.priority} priority ·{" "}
+              Chapter {String(number+1).padStart(2,"0")} · {c.priority} priority ·{" "}
               {current
                 ? "Topic " + (index + 1) + " of " + topics.length
                 : topics.length + " topics"}
             </span>
             <h1>{current?.title ?? c.title}</h1>
+            </div>
+            </div>
             <div className="tabs">
               {tabs.map(
                 (s, i) =>
@@ -577,7 +590,7 @@ function App() {
                       aria-current={selected === i}
                       href={path(c) + "/" + (filter || "all") + "/" + i}
                     >
-                      {s} · {groups[i].length}
+                      {s} <span>{groups[i].length}</span>
                     </a>
                   ),
               )}
@@ -633,6 +646,7 @@ function App() {
               )}
             </div>
           </div>
+        </div>
         </div>
       </>
     );
@@ -804,24 +818,6 @@ function App() {
             <kbd>Ctrl K</kbd>
           )}
         </div>
-        <button
-          aria-label="Toggle theme"
-          className="circle"
-          onClick={() => setLight(!light)}
-        >
-          {light ? <Moon /> : <Sun />}
-        </button>
-        <a
-          className="circle"
-          href="#/revision/saved"
-          onClick={clear}
-          aria-label="Saved questions"
-        >
-          <Bookmark />
-        </a>
-      </header>
-      <main>
-        <div hidden={!!term}>
           {mode === "study" && (
             <div
               className="study-actions"
@@ -840,6 +836,24 @@ function App() {
               />
             </div>
           )}
+        <button
+          aria-label="Toggle theme"
+          className="circle"
+          onClick={() => setLight(!light)}
+        >
+          {light ? <Moon /> : <Sun />}
+        </button>
+        <a
+          className="circle"
+          href="#/revision/saved"
+          onClick={clear}
+          aria-label="Saved questions"
+        >
+          <Bookmark />
+        </a>
+      </header>
+      <main>
+        <div hidden={!!term}>
           {mode === "practice"
             ? practicePage()
             : mode === "revision"

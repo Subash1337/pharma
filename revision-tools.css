@@ -2,15 +2,14 @@ body:has(.resource-dialog[open]) {
   overflow: hidden;
 }
 .resource-dialog {
-  width: 100vw;
-  height: 100dvh;
-  max-width: 100vw;
-  max-height: 100dvh;
+  width: min(940px, 92vw);
+  height: auto;
+  max-height: 82dvh;
   background: var(--bg);
   color: var(--text);
   border: 1px solid var(--line);
   padding: 0;
-  border-radius: 0;
+  border-radius: 18px;
   overscroll-behavior: contain;
 }
 .resource-dialog::backdrop {
