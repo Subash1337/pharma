@@ -1,3 +1,5 @@
+import DrugProfiles from "./DrugProfiles";
+import { Pill, Route } from "lucide-react";
 import CoreFigures from "./CoreFigures";
 import SystemsFigures from "./SystemsFigures";
 import NeuroFigures from "./NeuroFigures";
@@ -46,7 +48,37 @@ export function Lesson({ topic }: { topic: string }) {
   if (!lines) return null;
   return (
     <>
-      <Section lines={lines} topic={topic} />
+      <div className="lesson-jumps" role="group" aria-label="Jump to section">
+        {(
+          [
+            [Pill, "Drugs", ".profiles"],
+            [Route, "Flowchart", ".pathway"],
+            [Layers3, "In depth", ".reasoning"],
+            [Brain, "Recall", ".recall-check"],
+          ] as const
+        ).map(([Icon, label, target]) => (
+          <button
+            key={target}
+            onClick={(e) => {
+              const el = e.currentTarget
+                .closest(".lesson")
+                ?.querySelector<HTMLElement>(target);
+              if (!el) return;
+              el.tabIndex = -1;
+              el.focus({ preventScroll: true });
+              el.scrollIntoView({
+                behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+                  ? "instant"
+                  : "smooth",
+              });
+            }}
+          >
+            <Icon />
+            {label}
+          </button>
+        ))}
+      </div>
+      <Section lines={lines} topic={topic} lesson />
       <PharmacyPhotos topic={topic} />
       <small>
         For exam revision. Check clinical decisions against current local
@@ -56,7 +88,15 @@ export function Lesson({ topic }: { topic: string }) {
   );
 }
 
-function Section({ lines, topic }: { lines: string[]; topic?: string }) {
+function Section({
+  lines,
+  topic,
+  lesson,
+}: {
+  lines: string[];
+  topic?: string;
+  lesson?: boolean;
+}) {
   const exercise = topic && prompts.get(topic);
   const [title, reference, ...body] = lines;
   const rows = body.filter((line) => line.includes("|"));
@@ -130,6 +170,7 @@ function Section({ lines, topic }: { lines: string[]; topic?: string }) {
           </dl>
         </div>
       )}
+      {lesson && topic && <DrugProfiles topic={topic} />}
       {exercise && (
         <details className="recall-check">
           <summary>

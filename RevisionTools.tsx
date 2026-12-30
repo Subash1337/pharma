@@ -8,7 +8,7 @@ const Viva = lazy(() => import("./Viva"));
 
 const PharmacyPhotos = lazy(() => import("./PharmacyPhotos"));
 const tools = [
-  { name: "Drug of choice", Icon: Pill, content: <Drugs /> },
+  { name: "Drug library", Icon: Pill, content: <Drugs /> },
   { name: "OSPE & Viva", Icon: Mic, content: <Viva /> },
   {
     name: "Pharmacy photos",
@@ -50,7 +50,11 @@ export default function RevisionTools() {
           ref={dialog}
           onClose={() => setTool("")}
           onClick={(e) => {
-            if (e.target === dialog.current) dialog.current.close();
+            if (
+              e.target === dialog.current ||
+              (e.target as Element).closest('a[href^="#"]')
+            )
+              dialog.current?.close();
           }}
         >
           <div>

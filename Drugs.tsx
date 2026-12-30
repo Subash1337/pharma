@@ -1,3 +1,4 @@
+import DrugProfiles from "./DrugProfiles";
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { choices } from "./drugChoices";
@@ -16,6 +17,28 @@ const cards = Object.entries(choices).flatMap(([group, entries]) =>
 );
 
 export default function Drugs() {
+  const [lookup, setLookup] = useState(true);
+  return (
+    <>
+      <div className="profile-switch">
+        <button aria-pressed={lookup} onClick={() => setLookup(true)}>
+          Drug profiles
+        </button>
+        <button aria-pressed={!lookup} onClick={() => setLookup(false)}>
+          Drug of choice
+        </button>
+      </div>
+      <div hidden={!lookup}>
+        <DrugProfiles />
+      </div>
+      <div hidden={lookup}>
+        <Choices />
+      </div>
+    </>
+  );
+}
+
+function Choices() {
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("All");
   const [open, setOpen] = useState<Set<string>>(new Set());

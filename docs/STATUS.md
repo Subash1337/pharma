@@ -23,3 +23,11 @@ The chapter reader has topic lessons, vertical mechanism diagrams, compact study
 The horizontal study toolbar opens sized resource dialogs. The chapter Topics button opens a ranked topic picker. Each of the 73 lessons combines three must-know points, an outcome reveal exercise, expanded reasoning and a recall question. The three answers/*-guide.txt files store one block per topic with its ID, three essentials and labelled explanations separated by a pipe. Keep each block aligned with the original topic IDs. The reader loads illustrations with the notes, including an interactive antibacterial target map and one teaching figure in each remaining chapter. References are further reading. New explanations and diagrams have not undergone independent clinical review.
 
 Chromium checked all lessons at 360 and 1440 pixels. The topic picker and four resource dialogs were exercised at seven widths from 320 to 1440 pixels. The updated test suite includes 15 Node tests and 12 Python inventory tests.
+
+## Chapter order and drug profiles
+
+Chapter outlines and topic menus share a numbered sequence. Exam priority sorts by distinct linked board years and then past occurrences, preserving syllabus order for ties. The alternative syllabus order is remembered locally. Counts measure past coverage and do not forecast exam questions.
+
+The three answers/*-drugs.txt files use one profile per line with seven pipe-separated fields (space-separated topic IDs, name, class, mechanism, uses, adverse effects, contraindications and precautions). The library contains 261 contextual entries for 242 names including one unresolved historical spelling, furazolidine. Treat the latter as a terminology warning only. Several drugs have separate entries for different teaching contexts. Every one of the 173 syllabus mappings is represented. Additional entries illustrate comparisons, interactions and related concepts. Safety information is selective and awaits independent clinical review.
+
+The type-checked production build, source validation, 17 Node tests and 12 inventory tests passed. Chromium opened all 73 lessons in exam order and checked the comparison layout at 360 and 1440 pixels. Search by alias, resource switching, topic order and navigation were also checked at 320, 375, 768 and 1440 pixels.
