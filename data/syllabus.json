@@ -1697,9 +1697,9 @@
         }
       ],
       "history": [
+        "Q270",
         "Q108",
         "Q177",
-        "Q270",
         "Q332"
       ]
     },
@@ -1743,7 +1743,6 @@
       "history": [
         "Q141",
         "Q208",
-        "Q210",
         "Q241",
         "Q269"
       ]
@@ -1783,10 +1782,7 @@
           "section": "General pharmacology"
         }
       ],
-      "history": [
-        "Q178",
-        "Q289"
-      ]
+      "history": []
     },
     {
       "id": "rational",
@@ -1806,7 +1802,6 @@
       ],
       "history": [
         "Q079",
-        "Q208",
         "Q331"
       ]
     },
@@ -1905,8 +1900,7 @@
       ],
       "history": [
         "Q014",
-        "Q142",
-        "Q331"
+        "Q142"
       ]
     },
     {
@@ -1959,8 +1953,6 @@
       ],
       "history": [
         "Q016",
-        "Q145",
-        "Q242",
         "Q271",
         "Q291",
         "Q397"
@@ -2006,10 +1998,7 @@
           "section": "Drugs acting on muscle, joints and skin"
         }
       ],
-      "history": [
-        "Q313",
-        "Q395"
-      ]
+      "history": []
     },
     {
       "id": "inflammation",
@@ -2028,7 +2017,6 @@
         }
       ],
       "history": [
-        "Q016",
         "Q078",
         "Q112",
         "Q145",
@@ -2129,8 +2117,7 @@
       "history": [
         "Q110",
         "Q240",
-        "Q313",
-        "Q395"
+        "Q313"
       ]
     },
     {
@@ -2151,7 +2138,6 @@
       ],
       "history": [
         "Q017",
-        "Q141",
         "Q143"
       ]
     },
@@ -2170,9 +2156,7 @@
           "section": "Neuropharmacology"
         }
       ],
-      "history": [
-        "Q312"
-      ]
+      "history": []
     },
     {
       "id": "pain",
@@ -2211,12 +2195,7 @@
           "section": "Neuropharmacology"
         }
       ],
-      "history": [
-        "Q108",
-        "Q177",
-        "Q312",
-        "Q332"
-      ]
+      "history": []
     },
     {
       "id": "sleep",
@@ -2236,8 +2215,7 @@
       "history": [
         "Q111",
         "Q211",
-        "Q311",
-        "Q312"
+        "Q311"
       ]
     },
     {
@@ -2274,9 +2252,7 @@
         }
       ],
       "history": [
-        "Q111",
-        "Q211",
-        "Q311"
+        "Q211"
       ]
     },
     {
@@ -2396,15 +2372,7 @@
           "section": "Neuropharmacology"
         }
       ],
-      "history": [
-        "Q110",
-        "Q141",
-        "Q143",
-        "Q146",
-        "Q240",
-        "Q373",
-        "Q395"
-      ]
+      "history": []
     },
     {
       "id": "ent",
@@ -2421,9 +2389,7 @@
           "section": "Neuropharmacology"
         }
       ],
-      "history": [
-        "Q354"
-      ]
+      "history": []
     },
     {
       "id": "muscarinic",
@@ -2464,10 +2430,7 @@
           "section": "Practical"
         }
       ],
-      "history": [
-        "Q110",
-        "Q240"
-      ]
+      "history": []
     },
     {
       "id": "personal",
@@ -2483,9 +2446,7 @@
           "section": "Practical"
         }
       ],
-      "history": [
-        "Q331"
-      ]
+      "history": []
     },
     {
       "id": "communication",

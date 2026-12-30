@@ -28,7 +28,6 @@
     "origin": "original",
     "chapter": "kinetics",
     "topics": [
-      "sources",
       "routes"
     ],
     "refs": [
@@ -73,9 +72,7 @@
     "origin": "original",
     "chapter": "kinetics",
     "topics": [
-      "disposition",
-      "monitoring",
-      "metabolism"
+      "monitoring"
     ],
     "refs": [
       {
@@ -118,7 +115,6 @@
     "origin": "original",
     "chapter": "targets",
     "topics": [
-      "receptors",
       "response"
     ],
     "refs": [
@@ -164,10 +160,7 @@
     "origin": "original",
     "chapter": "safety",
     "topics": [
-      "reactions",
-      "toxicity",
-      "interactions",
-      "genetics"
+      "reactions"
     ],
     "refs": [
       {
@@ -210,8 +203,7 @@
     "origin": "original",
     "chapter": "safety",
     "topics": [
-      "dependence",
-      "opioids"
+      "dependence"
     ],
     "refs": [
       {
@@ -256,8 +248,7 @@
     "chapter": "metabolism",
     "topics": [
       "genetics",
-      "succinylcholine",
-      "malaria"
+      "succinylcholine"
     ],
     "refs": [
       {
@@ -301,9 +292,7 @@
     "origin": "original",
     "chapter": "chemotherapy",
     "topics": [
-      "essential",
-      "selection",
-      "prescribing"
+      "essential"
     ],
     "refs": [
       {
@@ -346,7 +335,6 @@
     "origin": "original",
     "chapter": "antibiotics",
     "topics": [
-      "antimicrobials",
       "stewardship"
     ],
     "refs": [
@@ -433,9 +421,8 @@
     "origin": "original",
     "chapter": "antibiotics",
     "topics": [
-      "gram-positive",
       "penicillins",
-      "cephalosporins"
+      "gram-positive"
     ],
     "refs": [
       {
@@ -478,8 +465,7 @@
     "origin": "original",
     "chapter": "antibiotics",
     "topics": [
-      "gram-negative",
-      "cephalosporins"
+      "gram-negative"
     ],
     "refs": [
       {
@@ -523,9 +509,8 @@
     "origin": "original",
     "chapter": "antibiotics",
     "topics": [
-      "tetracyclines",
-      "anaerobes",
-      "stewardship"
+      "stewardship",
+      "tetracyclines"
     ],
     "refs": [
       {
@@ -598,7 +583,8 @@
       }
     ],
     "relatedIds": [
-      "viva-malaria"
+      "viva-malaria",
+      "followup-malaria"
     ],
     "review": "source-checked"
   },
@@ -642,7 +628,8 @@
       }
     ],
     "relatedIds": [
-      "viva-other"
+      "viva-other",
+      "followup-parasites"
     ],
     "review": "source-checked"
   },
@@ -653,9 +640,7 @@
     "origin": "original",
     "chapter": "chemotherapy",
     "topics": [
-      "parasites",
-      "cancer",
-      "immunosuppression"
+      "cancer"
     ],
     "refs": [
       {
@@ -700,10 +685,7 @@
     "origin": "original",
     "chapter": "blockers",
     "topics": [
-      "blockade",
-      "succinylcholine",
-      "pancuronium",
-      "reversal"
+      "blockade"
     ],
     "refs": [
       {
@@ -748,7 +730,6 @@
     "chapter": "blockers",
     "topics": [
       "myasthenia",
-      "reversal",
       "cholinergic"
     ],
     "refs": [
@@ -793,9 +774,8 @@
     "origin": "original",
     "chapter": "arthritis",
     "topics": [
-      "nsaids",
-      "gout",
-      "dmards"
+      "dmards",
+      "nsaids"
     ],
     "refs": [
       {
@@ -955,7 +935,9 @@
       }
     ],
     "relatedIds": [
-      "viva-dermatology"
+      "viva-dermatology",
+      "followup-acne",
+      "followup-vitiligo"
     ],
     "review": "source-checked"
   },
@@ -966,10 +948,7 @@
     "origin": "original",
     "chapter": "skin",
     "topics": [
-      "scabies",
-      "psoriasis",
-      "acne",
-      "vitiligo"
+      "psoriasis"
     ],
     "refs": [
       {
@@ -1012,8 +991,8 @@
     "origin": "original",
     "chapter": "autonomic",
     "topics": [
-      "cholinergic",
-      "poisoning"
+      "poisoning",
+      "cholinergic"
     ],
     "refs": [
       {
@@ -1057,7 +1036,6 @@
     "origin": "original",
     "chapter": "autonomic",
     "topics": [
-      "adrenergic",
       "antagonists",
       "atenolol"
     ],
@@ -1147,9 +1125,7 @@
     "origin": "original",
     "chapter": "anaesthesia",
     "topics": [
-      "opioids",
-      "nonopioids",
-      "nsaids"
+      "opioids"
     ],
     "refs": [
       {
@@ -1182,7 +1158,8 @@
       }
     ],
     "relatedIds": [
-      "viva-alcohol"
+      "viva-alcohol",
+      "followup-alcohol"
     ],
     "review": "source-checked"
   },
@@ -1193,9 +1170,7 @@
     "origin": "original",
     "chapter": "anaesthesia",
     "topics": [
-      "alcohol",
-      "dependence",
-      "metabolism"
+      "alcohol"
     ],
     "refs": [
       {
@@ -1238,8 +1213,7 @@
     "origin": "original",
     "chapter": "anaesthesia",
     "topics": [
-      "hypnotics",
-      "dependence"
+      "hypnotics"
     ],
     "refs": [
       {
@@ -1414,10 +1388,8 @@
     "origin": "original",
     "chapter": "seizures",
     "topics": [
-      "antiepileptics",
-      "valproate",
       "status",
-      "analeptics"
+      "antiepileptics"
     ],
     "refs": [
       {
@@ -1450,7 +1422,8 @@
       }
     ],
     "relatedIds": [
-      "viva-anaesthetics"
+      "viva-anaesthetics",
+      "followup-premedication"
     ],
     "review": "source-checked"
   },
@@ -1461,9 +1434,7 @@
     "origin": "original",
     "chapter": "anaesthesia",
     "topics": [
-      "general",
-      "local",
-      "premedication"
+      "local"
     ],
     "refs": [
       {
@@ -1594,8 +1565,7 @@
     "chapter": "autonomic",
     "topics": [
       "ocular",
-      "atropine",
-      "adrenergic"
+      "atropine"
     ],
     "refs": [
       {
@@ -1638,8 +1608,7 @@
     "origin": "original",
     "chapter": "autonomic",
     "topics": [
-      "ent",
-      "antihistamines"
+      "ent"
     ],
     "refs": [
       {
@@ -1682,7 +1651,6 @@
     "origin": "original",
     "chapter": "autonomic",
     "topics": [
-      "antimuscarinics",
       "atropine"
     ],
     "refs": [
@@ -1813,9 +1781,7 @@
     "origin": "original",
     "chapter": "safety",
     "topics": [
-      "prescribing",
-      "counselling",
-      "monitoring"
+      "counselling"
     ],
     "refs": [
       {
@@ -1845,7 +1811,8 @@
       }
     ],
     "relatedIds": [
-      "recall-antibacterials"
+      "recall-antibacterials",
+      "followup-tetracyclines"
     ],
     "review": "source-checked"
   },
@@ -1885,7 +1852,9 @@
       }
     ],
     "relatedIds": [
-      "recall-antibacterials"
+      "recall-antibacterials",
+      "followup-gram-negative",
+      "followup-cephalosporins"
     ],
     "review": "source-checked"
   },
@@ -1910,7 +1879,8 @@
       }
     ],
     "relatedIds": [
-      "recall-antibacterials"
+      "recall-antibacterials",
+      "followup-antimicrobials"
     ],
     "review": "source-checked"
   },
@@ -1986,7 +1956,9 @@
         "record": "Q079"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-essential"
+    ],
     "review": "source-checked"
   },
   {
@@ -2004,7 +1976,9 @@
         "record": "Q271"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-immunosuppression"
+    ],
     "review": "source-checked"
   },
   {
@@ -2406,7 +2380,9 @@
         "record": "Q178"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-succinylcholine"
+    ],
     "review": "source-checked"
   },
   {
@@ -2485,7 +2461,9 @@
         "record": "Q290"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-antifungals"
+    ],
     "review": "source-checked"
   },
   {
@@ -2503,7 +2481,9 @@
         "record": "Q353"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-psoriasis"
+    ],
     "review": "source-checked"
   },
   {
@@ -2558,7 +2538,9 @@
         "record": "Q017"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-antagonists"
+    ],
     "review": "source-checked"
   },
   {
@@ -2579,7 +2561,8 @@
       }
     ],
     "relatedIds": [
-      "recall-autonomic"
+      "recall-autonomic",
+      "followup-antimuscarinics"
     ],
     "review": "source-checked"
   },
@@ -2675,7 +2658,9 @@
         "record": "Q373"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-atropine"
+    ],
     "review": "source-checked"
   },
   {
@@ -2892,7 +2877,8 @@
       }
     ],
     "relatedIds": [
-      "recall-general"
+      "recall-general",
+      "followup-dopamine"
     ],
     "review": "source-checked"
   },
@@ -2976,7 +2962,9 @@
         "record": "mock-06-11b"
       }
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-valproate"
+    ],
     "review": "source-checked"
   },
   {
@@ -3666,8 +3654,10 @@
       "atenolol",
       "antagonists"
     ],
-    "origin": "transcribed",
-    "relatedIds": [],
+    "origin": "adapted",
+    "relatedIds": [
+      "followup-atenolol"
+    ],
     "review": "source-checked"
   },
   {
@@ -3705,7 +3695,7 @@
     "topics": [
       "penicillins"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-antibiotic-review",
       "ospe-combination-scope"
@@ -3744,7 +3734,7 @@
       "ent",
       "routes"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-nasal-drops"
     ],
@@ -3794,7 +3784,7 @@
       "prescribing",
       "essential"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-adherence-review"
     ],
@@ -3840,7 +3830,7 @@
       "adrenergic",
       "reactions"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-vasoactive-agents"
     ],
@@ -3909,7 +3899,7 @@
       "counselling",
       "selection"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-scabies-review",
       "ospe-p-drug-prescription"
@@ -3956,7 +3946,7 @@
       "nsaids",
       "nonopioids"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "source-checked"
   },
@@ -3998,7 +3988,7 @@
     "topics": [
       "sulfonamides"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-folate-targets"
     ],
@@ -4049,7 +4039,7 @@
       "monitoring",
       "atropine"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-atropine-monitor",
       "ospe-activity-level"
@@ -4087,7 +4077,7 @@
     "topics": [
       "selection"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "source-checked"
   },
@@ -4126,7 +4116,7 @@
     "topics": [
       "routes"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "source-checked"
   },
@@ -4203,7 +4193,7 @@
       "valproate",
       "monitoring"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "clinical-review"
   },
@@ -4275,7 +4265,7 @@
       "antiepileptics",
       "selection"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
       "ospe-autoinduction",
       "ospe-gabapentin"
@@ -4322,7 +4312,7 @@
       "local",
       "adrenergic"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "source-checked"
   },
@@ -4365,9 +4355,10 @@
     "topics": [
       "ocular"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [
-      "ospe-child-eye"
+      "ospe-child-eye",
+      "followup-ocular"
     ],
     "review": "source-checked"
   },
@@ -4398,7 +4389,7 @@
     "topics": [
       "prescribing"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "source-checked"
   },
@@ -4437,7 +4428,7 @@
     "topics": [
       "routes"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "source-checked"
   },
@@ -4516,7 +4507,7 @@
       "counselling",
       "selection"
     ],
-    "origin": "transcribed",
+    "origin": "adapted",
     "relatedIds": [],
     "review": "clinical-review"
   },
@@ -5145,7 +5136,9 @@
     ],
     "exhibitRequired": false,
     "exhibit": null,
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-bipolar"
+    ],
     "review": "source-checked"
   },
   {
@@ -7010,7 +7003,9 @@
     "topics": [
       "sources"
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-sources"
+    ],
     "review": "source-checked"
   },
   {
@@ -7373,7 +7368,9 @@
       "toxicity",
       "metabolism"
     ],
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-nonopioids"
+    ],
     "review": "clinical-review"
   },
   {
@@ -9268,7 +9265,9 @@
       "counselling"
     ],
     "origin": "adapted",
-    "relatedIds": [],
+    "relatedIds": [
+      "followup-antivirals"
+    ],
     "review": "clinical-review"
   },
   {
@@ -9375,5 +9374,1386 @@
     "origin": "adapted",
     "relatedIds": [],
     "review": "clinical-review"
+  },
+  {
+    "id": "practice-culture",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "topics": [
+      "antimicrobials",
+      "gram-positive",
+      "cephalosporins",
+      "stewardship"
+    ],
+    "origin": "original",
+    "prompt": "A preliminary report reads “Gram-positive cocci in clusters”. The proposed prescription simply says “cephalosporin”.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "principles"
+      },
+      {
+        "source": "master",
+        "record": "positive"
+      },
+      {
+        "source": "master",
+        "record": "Q076"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify what the laboratory and prescriber still need to specify.",
+        "marks": null
+      },
+      {
+        "prompt": "Compare two generations for this decision. Plan a review when susceptibility results return.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-dental",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "topics": [
+      "anaerobes",
+      "tetracyclines",
+      "stewardship",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A patient with facial swelling after a dental procedure wants to use leftover tetracycline.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "spectrum"
+      },
+      {
+        "source": "master",
+        "record": "Q014"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Take a focused history to assess urgency and the need for referral.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain the limitations of choosing an antibiotic by breadth of spectrum alone. Include anaerobic coverage.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "followup-anaerobes"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-hiv",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "topics": [
+      "antivirals",
+      "counselling",
+      "interactions"
+    ],
+    "origin": "original",
+    "prompt": "During a refill visit a patient on combination antiretroviral therapy mentions missed doses and a new herbal supplement.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "viral"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Conduct a nonjudgmental adherence interview. Identify potential interaction checks.",
+        "marks": null
+      },
+      {
+        "prompt": "Agree on a plan to confirm understanding and arrange review.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-infusion",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "topics": [
+      "parasites",
+      "monitoring",
+      "routes"
+    ],
+    "origin": "original",
+    "prompt": "A patient undergoing infusion therapy for kala-azar develops chills. The formulation is missing from the chart.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "other"
+      },
+      {
+        "source": "master",
+        "record": "lab"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "List the prescription details you must verify before assessing the event.",
+        "marks": null
+      },
+      {
+        "prompt": "Describe the observations and laboratory trends you would present to the supervising clinician.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-weekly",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "topics": [
+      "cancer",
+      "immunosuppression",
+      "dmards",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "The discharge sheet and rheumatology card show different methotrexate frequencies. The patient also has an oncology appointment.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q016"
+      },
+      {
+        "source": "master",
+        "record": "Q145"
+      },
+      {
+        "source": "master",
+        "record": "other"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Reconcile the indication, schedule and latest dose without assuming which document is correct.",
+        "marks": null
+      },
+      {
+        "prompt": "Practise a safety handover about additional immunosuppressants, monitoring and possible toxicity.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-family",
+    "chapter": "blockers",
+    "kind": "ospe",
+    "topics": [
+      "succinylcholine",
+      "blockade",
+      "genetics",
+      "general",
+      "premedication"
+    ],
+    "origin": "original",
+    "prompt": "During preoperative assessment an adult describes a sibling who needed unexpected ventilation for hours after a short procedure.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "inherited"
+      },
+      {
+        "source": "master",
+        "record": "relaxants"
+      },
+      {
+        "source": "master",
+        "record": "Q178"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify the anaesthetic records and family details you would request.",
+        "marks": null
+      },
+      {
+        "prompt": "Discuss how the information could change the anaesthesia plan, including premedication and choice of relaxant.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-fatigue",
+    "chapter": "blockers",
+    "kind": "ospe",
+    "topics": [
+      "myasthenia",
+      "cholinergic",
+      "monitoring"
+    ],
+    "origin": "original",
+    "prompt": "A patient with myasthenia reports fluctuating difficulty swallowing while taking pyridostigmine.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "myasthenia"
+      },
+      {
+        "source": "master",
+        "record": "lab"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Construct a symptom and medication timing chart.",
+        "marks": null
+      },
+      {
+        "prompt": "Identify findings that would require urgent escalation and explain why a dose change cannot be based on weakness alone.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-mdt",
+    "chapter": "skin",
+    "kind": "ospe",
+    "topics": [
+      "leprosy",
+      "counselling",
+      "reactions"
+    ],
+    "origin": "original",
+    "prompt": "A patient on multidrug therapy for leprosy has stopped collecting the packs after noticing a change in skin colour.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "leprosy"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Establish which medicines were taken and assess other symptoms.",
+        "marks": null
+      },
+      {
+        "prompt": "Demonstrate how you would discuss expected changes, warning signs and follow-up.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "followup-leprosy"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-topicals",
+    "chapter": "skin",
+    "kind": "ospe",
+    "topics": [
+      "psoriasis",
+      "acne",
+      "vitiligo",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "Three dermatology prescriptions for acne, plaque psoriasis and facial vitiligo have lost their site instructions.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "dermatology"
+      },
+      {
+        "source": "master",
+        "record": "Q353"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "For each, identify the information required before dispensing a topical product.",
+        "marks": null
+      },
+      {
+        "prompt": "Contrast what you would monitor for efficacy and harm at follow-up.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-quit",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "topics": [
+      "nicotine",
+      "dependence",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A smoker who works changing shifts has relapsed during two quit attempts.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "smoking"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Ask about dependence, triggers and previous withdrawal symptoms.",
+        "marks": null
+      },
+      {
+        "prompt": "Compare two nicotine formulations for this schedule and agree on a follow-up measure.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "followup-nicotine"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-falls",
+    "chapter": "anaesthesia",
+    "kind": "ospe",
+    "topics": [
+      "hypnotics",
+      "alcohol",
+      "anxiety",
+      "dependence"
+    ],
+    "origin": "original",
+    "prompt": "An older adult taking an anxiolytic asks to renew a sleeping tablet after a night-time fall. They drink alcohol most evenings.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "alcohol"
+      },
+      {
+        "source": "master",
+        "record": "anxiety"
+      },
+      {
+        "source": "master",
+        "record": "sleep"
+      },
+      {
+        "source": "master",
+        "record": "Q211"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Elicit the doses, timing, duration of use and circumstances of the fall.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain the risks of combined exposure and the issues to assess before discontinuation.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-psychosis",
+    "chapter": "psychiatry",
+    "kind": "ospe",
+    "topics": [
+      "antipsychotics",
+      "monitoring"
+    ],
+    "origin": "original",
+    "prompt": "A clinic plans to switch a patient from chlorpromazine to an atypical antipsychotic.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "psychosis"
+      },
+      {
+        "source": "master",
+        "record": "Q243"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Prepare a baseline physical assessment and monitoring record.",
+        "marks": null
+      },
+      {
+        "prompt": "Ask about unwanted effects that may otherwise go unreported.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-advert",
+    "chapter": "psychiatry",
+    "kind": "ospe",
+    "topics": [
+      "obesity",
+      "essential",
+      "dependence"
+    ],
+    "origin": "original",
+    "prompt": "A student brings an online advertisement for a rapid weight-loss capsule with an undisclosed stimulant dose.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "weight"
+      },
+      {
+        "source": "master",
+        "record": "rational"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify missing evidence and safety information. Screen for concurrent use and misuse.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain how you would verify the promotional claims.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-respiration",
+    "chapter": "seizures",
+    "kind": "ospe",
+    "topics": [
+      "analeptics",
+      "opioids",
+      "receptors"
+    ],
+    "origin": "original",
+    "prompt": "At a pharmacology demonstration a trainee groups naloxone and doxapram together as interchangeable respiratory stimulants.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "epilepsy"
+      },
+      {
+        "source": "master",
+        "record": "pain"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Sort the two agents by target and expected response to opioid exposure.",
+        "marks": null
+      },
+      {
+        "prompt": "Specify what you would observe to distinguish their effects and identify limitations of the demonstration.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "followup-analeptics"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "practice-rash",
+    "chapter": "antibiotics",
+    "kind": "case",
+    "topics": [
+      "sulfonamides",
+      "reactions",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "A patient developed a widespread rash during a previous course of co-trimoxazole. The record now lists only “antibiotic allergy”.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "sulfa"
+      },
+      {
+        "source": "master",
+        "record": "harm"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What history would help assess the reaction and its severity?",
+        "marks": null
+      },
+      {
+        "prompt": "Which constituents and exposures should be recorded before reviewing future treatment options?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-slimming",
+    "chapter": "psychiatry",
+    "kind": "case",
+    "topics": [
+      "obesity",
+      "nicotine",
+      "dependence",
+      "adrenergic"
+    ],
+    "origin": "original",
+    "prompt": "An adult using a mail-order appetite suppressant and nicotine products reports palpitations and poor sleep. The capsule use has doubled over a month.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "weight"
+      },
+      {
+        "source": "master",
+        "record": "smoking"
+      },
+      {
+        "source": "master",
+        "record": "sympathetic"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess the possible contributions of each exposure?",
+        "marks": null
+      },
+      {
+        "prompt": "What urgent risks and features of misuse should be evaluated?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-garden",
+    "chapter": "autonomic",
+    "kind": "case",
+    "topics": [
+      "poisoning",
+      "atropine",
+      "cholinergic"
+    ],
+    "origin": "original",
+    "prompt": "A gardener develops tearing, wheeze and muscle twitching after spraying an unidentified pesticide. After initial emergency care the secretions improve but weakness increases.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q110"
+      },
+      {
+        "source": "master",
+        "record": "Q240"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What receptor actions could explain the different time courses?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you assess the role and limitations of atropine as the exposure history becomes clearer?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-sleep-shifts",
+    "chapter": "psychiatry",
+    "kind": "case",
+    "topics": [
+      "anxiety",
+      "hypnotics",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A night-shift driver reports persistent daytime worry between shifts and requests a medicine used by a relative for insomnia.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "anxiety"
+      },
+      {
+        "source": "master",
+        "record": "sleep"
+      },
+      {
+        "source": "master",
+        "record": "Q211"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you distinguish the therapeutic goals for anxiety and sleep disturbance?",
+        "marks": null
+      },
+      {
+        "prompt": "How do onset of benefit, residual impairment and dependence affect the comparison?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "practice-family-screen",
+    "chapter": "metabolism",
+    "kind": "case",
+    "topics": [
+      "genetics",
+      "malaria",
+      "reactions"
+    ],
+    "origin": "original",
+    "prompt": "A traveller with a history of unexplained jaundice following an earlier antimalarial course has a relative with similar symptoms. The old prescription is unavailable.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "inherited"
+      },
+      {
+        "source": "master",
+        "record": "malaria"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which exposure details and inherited factors would you investigate?",
+        "marks": null
+      },
+      {
+        "prompt": "How would test timing and the travel destination affect the pre-travel assessment?",
+        "marks": null
+      }
+    ],
+    "relatedIds": [],
+    "review": "clinical-review"
+  },
+  {
+    "id": "followup-sources",
+    "chapter": "kinetics",
+    "topics": [
+      "sources"
+    ],
+    "prompt": "How does the source of insulin affect the way a product is described to a patient?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "revision3",
+        "page": 13,
+        "printedPage": 134
+      }
+    ],
+    "relatedIds": [
+      "revision-spot-insulin"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-gram-negative",
+    "chapter": "antibiotics",
+    "topics": [
+      "gram-negative"
+    ],
+    "prompt": "What adverse effects would you monitor during a course of gentamicin?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q076"
+      }
+    ],
+    "relatedIds": [
+      "Q076"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-cephalosporins",
+    "chapter": "antibiotics",
+    "topics": [
+      "cephalosporins"
+    ],
+    "prompt": "Why might two cephalosporins of the same generation have different clinical uses?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q076"
+      }
+    ],
+    "relatedIds": [
+      "Q076"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-tetracyclines",
+    "chapter": "antibiotics",
+    "topics": [
+      "tetracyclines"
+    ],
+    "prompt": "Which foods or medicines could alter oral tetracycline absorption, and why?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q014"
+      }
+    ],
+    "relatedIds": [
+      "Q014"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-anaerobes",
+    "chapter": "antibiotics",
+    "topics": [
+      "anaerobes"
+    ],
+    "prompt": "How would you decide whether a mixed infection requires additional anaerobic coverage?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "spectrum"
+      },
+      {
+        "source": "master",
+        "record": "Q014"
+      }
+    ],
+    "relatedIds": [
+      "practice-dental"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-essential",
+    "chapter": "chemotherapy",
+    "topics": [
+      "essential"
+    ],
+    "prompt": "Which criteria justify including a medicine on an essential list?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q079"
+      }
+    ],
+    "relatedIds": [
+      "Q079"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-antivirals",
+    "chapter": "chemotherapy",
+    "topics": [
+      "antivirals"
+    ],
+    "prompt": "What makes the timing of an exposure important to a prophylaxis decision?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "tripathi8",
+        "page": 70,
+        "printedPage": 872,
+        "exercise": "60.1"
+      }
+    ],
+    "relatedIds": [
+      "tripathi-occupational-exposure"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-parasites",
+    "chapter": "chemotherapy",
+    "topics": [
+      "parasites"
+    ],
+    "prompt": "How would you compare the targets and principal toxicities of drugs used for filariasis and kala-azar?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "other",
+        "section": "Chemotherapy"
+      }
+    ],
+    "relatedIds": [
+      "theory-other"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-immunosuppression",
+    "chapter": "chemotherapy",
+    "topics": [
+      "immunosuppression"
+    ],
+    "prompt": "How does ciclosporin alter immune signalling, and which organ toxicity limits its use?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q271"
+      }
+    ],
+    "relatedIds": [
+      "Q271"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-antifungals",
+    "chapter": "skin",
+    "topics": [
+      "antifungals"
+    ],
+    "prompt": "Why might an oral azole change the effect of another prescription?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q290"
+      }
+    ],
+    "relatedIds": [
+      "Q290"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-leprosy",
+    "chapter": "skin",
+    "topics": [
+      "leprosy"
+    ],
+    "prompt": "How do you distinguish a treatment reaction in leprosy from a drug allergy?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "leprosy"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "relatedIds": [
+      "practice-mdt"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-psoriasis",
+    "chapter": "skin",
+    "topics": [
+      "psoriasis"
+    ],
+    "prompt": "Which factors increase systemic absorption of topical corticosteroids?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q353"
+      }
+    ],
+    "relatedIds": [
+      "Q353"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-acne",
+    "chapter": "skin",
+    "topics": [
+      "acne"
+    ],
+    "prompt": "What precautions should be discussed before prescribing an oral retinoid for acne?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "dermatology",
+        "section": "Drugs acting on muscle, joints and skin"
+      }
+    ],
+    "relatedIds": [
+      "theory-dermatology"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-vitiligo",
+    "chapter": "skin",
+    "topics": [
+      "vitiligo"
+    ],
+    "prompt": "Why does timing of light exposure matter with a photosensitising drug?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "dermatology",
+        "section": "Drugs acting on muscle, joints and skin"
+      }
+    ],
+    "relatedIds": [
+      "theory-dermatology"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-atenolol",
+    "chapter": "autonomic",
+    "topics": [
+      "atenolol"
+    ],
+    "prompt": "Which pulse and conduction findings would make you reassess atenolol use?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 2
+      },
+      {
+        "source": "ospe2",
+        "page": 2
+      }
+    ],
+    "relatedIds": [
+      "ospe-atenolol"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-nicotine",
+    "chapter": "autonomic",
+    "topics": [
+      "nicotine"
+    ],
+    "prompt": "Why can the speed of nicotine delivery change its dependence potential?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "smoking"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "relatedIds": [
+      "practice-quit"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-ocular",
+    "chapter": "autonomic",
+    "topics": [
+      "ocular"
+    ],
+    "prompt": "Compare the mechanisms of latanoprost and timolol in glaucoma.",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "ospe1",
+        "page": 19
+      },
+      {
+        "source": "ospe2",
+        "page": 19
+      },
+      {
+        "source": "ospe3",
+        "page": 11
+      },
+      {
+        "source": "ospe4",
+        "page": 11
+      }
+    ],
+    "relatedIds": [
+      "ospe-latanoprost"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-antimuscarinics",
+    "chapter": "autonomic",
+    "topics": [
+      "antimuscarinics"
+    ],
+    "prompt": "How do central adverse effects differ among antimuscarinic drugs?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q110"
+      }
+    ],
+    "relatedIds": [
+      "Q110"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-bipolar",
+    "chapter": "psychiatry",
+    "topics": [
+      "bipolar"
+    ],
+    "prompt": "How can an acute change in hydration affect lithium safety?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 12
+      },
+      {
+        "source": "ospe4",
+        "page": 12
+      }
+    ],
+    "relatedIds": [
+      "ospe-lithium-level"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-premedication",
+    "chapter": "anaesthesia",
+    "topics": [
+      "premedication"
+    ],
+    "prompt": "Which pre-anaesthetic goals depend on the proposed operation and which depend on patient history?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "anaesthetics",
+        "section": "Neuropharmacology"
+      }
+    ],
+    "relatedIds": [
+      "theory-anaesthetics"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-nonopioids",
+    "chapter": "anaesthesia",
+    "topics": [
+      "nonopioids"
+    ],
+    "prompt": "How does paracetamol compare with aspirin as an antipyretic and anti-inflammatory drug?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "revision1",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision2",
+        "page": 5,
+        "printedPage": 117
+      },
+      {
+        "source": "revision3",
+        "page": 2,
+        "printedPage": 117
+      }
+    ],
+    "relatedIds": [
+      "revision-paracetamol-delay"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-alcohol",
+    "chapter": "anaesthesia",
+    "topics": [
+      "alcohol"
+    ],
+    "prompt": "How does ethanol metabolism change as the concentration rises?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "alcohol",
+        "section": "Neuropharmacology"
+      }
+    ],
+    "relatedIds": [
+      "theory-alcohol"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-valproate",
+    "chapter": "seizures",
+    "topics": [
+      "valproate"
+    ],
+    "prompt": "What reproductive safety issues should be discussed before selecting valproate?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q374"
+      },
+      {
+        "source": "master",
+        "record": "mock-06-11b"
+      }
+    ],
+    "relatedIds": [
+      "Q374"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-analeptics",
+    "chapter": "seizures",
+    "topics": [
+      "analeptics"
+    ],
+    "prompt": "What limits the usefulness of analeptics in severe respiratory depression?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "epilepsy"
+      },
+      {
+        "source": "master",
+        "record": "pain"
+      }
+    ],
+    "relatedIds": [
+      "practice-respiration"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-succinylcholine",
+    "chapter": "blockers",
+    "topics": [
+      "succinylcholine"
+    ],
+    "prompt": "What could explain unusually prolonged paralysis after succinylcholine?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q178"
+      }
+    ],
+    "relatedIds": [
+      "Q178"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-malaria",
+    "chapter": "chemotherapy",
+    "topics": [
+      "malaria"
+    ],
+    "prompt": "How would you distinguish treatment failure from reinfection in falciparum malaria?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "malaria",
+        "section": "Chemotherapy"
+      }
+    ],
+    "relatedIds": [
+      "theory-malaria"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-antimicrobials",
+    "chapter": "antibiotics",
+    "topics": [
+      "antimicrobials"
+    ],
+    "prompt": "Which bacterial targets are absent from human cells, and why does that matter?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q142"
+      },
+      {
+        "source": "master",
+        "record": "mock-04-9"
+      }
+    ],
+    "relatedIds": [
+      "Q142"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-antagonists",
+    "chapter": "autonomic",
+    "topics": [
+      "antagonists"
+    ],
+    "prompt": "What explains the postural symptoms that can follow an initial dose of an alpha blocker?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q017"
+      }
+    ],
+    "relatedIds": [
+      "Q017"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-atropine",
+    "chapter": "autonomic",
+    "topics": [
+      "atropine"
+    ],
+    "prompt": "How do the effects of atropine on the heart and eye follow from its receptor action?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q373"
+      }
+    ],
+    "relatedIds": [
+      "Q373"
+    ],
+    "review": "source-checked"
+  },
+  {
+    "id": "followup-dopamine",
+    "chapter": "parkinson",
+    "topics": [
+      "dopamine"
+    ],
+    "prompt": "What changes in the periphery when levodopa is combined with carbidopa?",
+    "kind": "viva",
+    "origin": "original",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q048"
+      }
+    ],
+    "relatedIds": [
+      "Q048"
+    ],
+    "review": "source-checked"
   }
 ]

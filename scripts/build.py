@@ -41,7 +41,19 @@ def compile_data():
             q.setdefault("relatedIds", [])
             questions[key] = q
 
-    history = {row["questionId"] for row in papers["occurrences"]}
+    for line in (CURATED / "viva.tsv").read_text().splitlines():
+        topic, parent, prompt = line.split("\t")
+        key = f"followup-{topic}"
+        if key in questions:
+            raise ValueError(key)
+        questions[key] = dict(id=key, chapter=topics[topic], topics=[topic], prompt=prompt,
+                              kind="viva", origin="original", refs=questions[parent]["refs"],
+                              relatedIds=[parent])
+
+    history = {}
+    for line in (CURATED / "history.txt").read_text().splitlines():
+        objective, *records = line.split()
+        history[objective] = records
     for q in questions.values():
         q["review"] = "clinical-review" if q["kind"] == "case" or q.get("clinical") else "source-checked"
         if q["chapter"] not in {topics[t] for t in q["topics"]}:
@@ -52,7 +64,9 @@ def compile_data():
                 inverse.append(q["id"])
 
     for obj in syllabus["objectives"]:
-        obj["history"] = sorted(key for key in history if set(obj["topics"]) & set(questions[key]["topics"]))
+        obj["history"] = history.pop(obj["id"], [])
+    if history:
+        raise ValueError(f"Unknown objectives {list(history)}")
 
     sets = papers["collections"]
     for chapter in syllabus["chapters"]:

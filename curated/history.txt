@@ -1,0 +1,28 @@
+basics Q013 Q075
+disposition Q270 Q108 Q177 Q332
+action Q045 Q333
+harm Q141 Q208 Q241 Q269
+dependence Q312
+rational Q079 Q331
+principles Q142 Q331
+positive Q046 Q076 Q209
+negative Q076
+spectrum Q014 Q142
+other Q016 Q271 Q291 Q397
+relaxants Q047 Q178 Q289 Q395
+inflammation Q078 Q112 Q145 Q242 Q352
+histamine Q354
+fungi Q109 Q290
+dermatology Q353 Q396
+parasympathetic Q110 Q240 Q313
+sympathetic Q017 Q143
+pain Q312 Q352
+sleep Q111 Q211 Q311
+psychosis Q243
+anxiety Q211
+mood Q015 Q077 Q179
+epilepsy Q374
+anaesthetics Q143 Q180
+movement Q048 Q144 Q310 Q375
+muscarinic Q110 Q146 Q210 Q240 Q373 Q395
+communication Q208

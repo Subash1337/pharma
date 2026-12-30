@@ -86,14 +86,15 @@ def read_master(links):
     bullets.extend(("Practical", s) for s in re.findall(r"^- (.+)", practical, re.M))
     rows = (CURATED / "objectives.tsv").read_text().splitlines()
     for (group, prompt), row in zip(bullets, rows, strict=True):
-        key, targets, theory, viva = row.split("\t")
+        key, targets, theory, viva, viva_links = row.split("\t")
         mapped = targets.split()
         ref = dict(source="master", record=key, section=group)
         objectives.append(dict(id=key, prompt=prompt, group=group, topics=mapped, refs=[ref]))
         for kind, content in [("theory", theory), ("viva", viva)]:
             qid = f"{kind}-{key}"
+            selected = mapped if kind == "theory" else viva_links.split()
             questions[qid] = dict(id=qid, prompt=content, kind=kind, origin="original",
-                                  chapter=topics[mapped[0]]["chapter"], topics=mapped,
+                                  chapter=topics[selected[0]]["chapter"], topics=selected,
                                   refs=[ref], relatedIds=[] if kind == "theory" else [f"theory-{key}"])
 
     for match in re.finditer(r"^##### (BOARD|INTERNAL) · (.+)\n((?:\n|\|.*\n)+)", section, re.M):

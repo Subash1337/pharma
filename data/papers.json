@@ -1747,7 +1747,12 @@
         "viva-negative",
         "viva-spectrum",
         "ospe-folate-targets",
-        "ospe-combination-scope"
+        "ospe-combination-scope",
+        "followup-gram-negative",
+        "followup-cephalosporins",
+        "followup-tetracyclines",
+        "followup-anaerobes",
+        "followup-antimicrobials"
       ]
     },
     {
@@ -1769,13 +1774,17 @@
         "Q397",
         "Q145",
         "Q242",
-        "viva-inherited",
         "viva-rational",
         "viva-viral",
         "viva-malaria",
         "viva-other",
         "viva-personal",
-        "ospe-antimalarial-pairs"
+        "ospe-antimalarial-pairs",
+        "followup-essential",
+        "followup-antivirals",
+        "followup-parasites",
+        "followup-immunosuppression",
+        "followup-malaria"
       ]
     },
     {
@@ -1798,10 +1807,7 @@
         "Q312",
         "viva-harm",
         "viva-dependence",
-        "viva-rational",
         "viva-smoking",
-        "viva-alcohol",
-        "viva-sleep",
         "viva-communication",
         "ospe-adherence-stages",
         "ospe-topical-warning",
@@ -1826,7 +1832,6 @@
         "viva-basics",
         "viva-disposition",
         "viva-lab",
-        "viva-communication",
         "ospe-folate-targets",
         "ospe-modified-release",
         "ospe-activity-level",
@@ -1836,7 +1841,8 @@
         "revision-half-life",
         "revision-steady-state",
         "revision-saturation",
-        "revision-tdm"
+        "revision-tdm",
+        "followup-sources"
       ]
     },
     {
@@ -1852,10 +1858,7 @@
         "Q108",
         "Q177",
         "Q332",
-        "viva-disposition",
-        "viva-harm",
         "viva-inherited",
-        "viva-alcohol",
         "ospe-induction-monitoring",
         "ospe-codeine"
       ]
@@ -1893,7 +1896,6 @@
         "Q242",
         "Q352",
         "viva-inflammation",
-        "viva-pain",
         "ospe-gout-referral",
         "ospe-arthritis-monitoring"
       ]
@@ -1914,7 +1916,8 @@
         "viva-inherited",
         "viva-relaxants",
         "viva-myasthenia",
-        "ospe-blockade-recovery"
+        "ospe-blockade-recovery",
+        "followup-succinylcholine"
       ]
     },
     {
@@ -1936,9 +1939,13 @@
         "viva-fungi",
         "viva-leprosy",
         "viva-dermatology",
-        "viva-ent",
         "ospe-topical-warning",
-        "ospe-vertigo"
+        "ospe-vertigo",
+        "followup-antifungals",
+        "followup-leprosy",
+        "followup-psoriasis",
+        "followup-acne",
+        "followup-vitiligo"
       ]
     },
     {
@@ -1976,7 +1983,13 @@
         "ospe-activity-level",
         "ospe-vertigo",
         "ospe-recovery",
-        "ospe-vasoactive-agents"
+        "ospe-vasoactive-agents",
+        "followup-atenolol",
+        "followup-nicotine",
+        "followup-ocular",
+        "followup-antimuscarinics",
+        "followup-antagonists",
+        "followup-atropine"
       ]
     },
     {
@@ -2002,7 +2015,8 @@
         "ospe-mood-mechanism",
         "ospe-attention",
         "ospe-psychosis-cards",
-        "ospe-benzodiazepines"
+        "ospe-benzodiazepines",
+        "followup-bipolar"
       ]
     },
     {
@@ -2023,7 +2037,6 @@
         "Q211",
         "Q311",
         "Q312",
-        "viva-dependence",
         "viva-pain",
         "viva-alcohol",
         "viva-sleep",
@@ -2033,7 +2046,10 @@
         "ospe-antagonist-comparison",
         "ospe-benzodiazepines",
         "ospe-anaesthetic-route",
-        "ospe-codeine"
+        "ospe-codeine",
+        "followup-premedication",
+        "followup-nonopioids",
+        "followup-alcohol"
       ]
     },
     {
@@ -2048,7 +2064,8 @@
         "Q310",
         "Q375",
         "viva-movement",
-        "ospe-levodopa"
+        "ospe-levodopa",
+        "followup-dopamine"
       ]
     },
     {
@@ -2061,7 +2078,9 @@
         "viva-epilepsy",
         "ospe-induction-monitoring",
         "ospe-antiepileptic-levels",
-        "ospe-gabapentin"
+        "ospe-gabapentin",
+        "followup-valproate",
+        "followup-analeptics"
       ]
     },
     {
@@ -2135,7 +2154,12 @@
         "tripathi-occupational-exposure",
         "tripathi-vivax-recurrence",
         "tripathi-liver-abscess-route",
-        "tripathi-neurocysticercosis"
+        "tripathi-neurocysticercosis",
+        "practice-rash",
+        "practice-slimming",
+        "practice-garden",
+        "practice-sleep-shifts",
+        "practice-family-screen"
       ]
     },
     {
@@ -2179,7 +2203,21 @@
         "revision-spot-atropine",
         "revision-spot-omeprazole",
         "revision-tdm-review",
-        "revision-poisoning-assessment"
+        "revision-poisoning-assessment",
+        "practice-culture",
+        "practice-dental",
+        "practice-hiv",
+        "practice-infusion",
+        "practice-weekly",
+        "practice-family",
+        "practice-fatigue",
+        "practice-mdt",
+        "practice-topicals",
+        "practice-quit",
+        "practice-falls",
+        "practice-psychosis",
+        "practice-advert",
+        "practice-respiration"
       ]
     }
   ],

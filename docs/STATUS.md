@@ -18,3 +18,8 @@ Checkpoint 3. Use `python3 scripts/build.py` to regenerate data and `python3 scr
 to check the textbook citations. All three PDF audits are in docs. First integration has
 330 canonical prompts. Still to do: tighten objective-specific history, supplement practical
 gaps, validate against board-marks.csv, run the catalog checks and write COVERAGE.md.
+
+Checkpoint 4. Explicit history assignments in curated/history.txt and supplemental questions
+in curated/practice.json and viva.tsv. All 73 topics now have theory, practical and viva links.
+The headless Phase 2 catalog is documented in CATALOG.md. Six checks passed with
+`node --test tests/catalog.test.mjs`. Next: independent data checks and coverage report.

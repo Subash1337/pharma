@@ -1,1 +1,673 @@
-[]
+[
+  {
+    "id": "practice-culture",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "topics": [
+      "antimicrobials",
+      "gram-positive",
+      "cephalosporins",
+      "stewardship"
+    ],
+    "origin": "original",
+    "prompt": "A preliminary report reads “Gram-positive cocci in clusters”. The proposed prescription simply says “cephalosporin”.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "principles"
+      },
+      {
+        "source": "master",
+        "record": "positive"
+      },
+      {
+        "source": "master",
+        "record": "Q076"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify what the laboratory and prescriber still need to specify.",
+        "marks": null
+      },
+      {
+        "prompt": "Compare two generations for this decision. Plan a review when susceptibility results return.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-dental",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "topics": [
+      "anaerobes",
+      "tetracyclines",
+      "stewardship",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A patient with facial swelling after a dental procedure wants to use leftover tetracycline.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "spectrum"
+      },
+      {
+        "source": "master",
+        "record": "Q014"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Take a focused history to assess urgency and the need for referral.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain the limitations of choosing an antibiotic by breadth of spectrum alone. Include anaerobic coverage.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-hiv",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "topics": [
+      "antivirals",
+      "counselling",
+      "interactions"
+    ],
+    "origin": "original",
+    "prompt": "During a refill visit a patient on combination antiretroviral therapy mentions missed doses and a new herbal supplement.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "viral"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Conduct a nonjudgmental adherence interview. Identify potential interaction checks.",
+        "marks": null
+      },
+      {
+        "prompt": "Agree on a plan to confirm understanding and arrange review.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-infusion",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "topics": [
+      "parasites",
+      "monitoring",
+      "routes"
+    ],
+    "origin": "original",
+    "prompt": "A patient undergoing infusion therapy for kala-azar develops chills. The formulation is missing from the chart.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "other"
+      },
+      {
+        "source": "master",
+        "record": "lab"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "List the prescription details you must verify before assessing the event.",
+        "marks": null
+      },
+      {
+        "prompt": "Describe the observations and laboratory trends you would present to the supervising clinician.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-weekly",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "topics": [
+      "cancer",
+      "immunosuppression",
+      "dmards",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "The discharge sheet and rheumatology card show different methotrexate frequencies. The patient also has an oncology appointment.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q016"
+      },
+      {
+        "source": "master",
+        "record": "Q145"
+      },
+      {
+        "source": "master",
+        "record": "other"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Reconcile the indication, schedule and latest dose without assuming which document is correct.",
+        "marks": null
+      },
+      {
+        "prompt": "Practise a safety handover about additional immunosuppressants, monitoring and possible toxicity.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-family",
+    "chapter": "blockers",
+    "kind": "ospe",
+    "topics": [
+      "succinylcholine",
+      "blockade",
+      "genetics",
+      "general",
+      "premedication"
+    ],
+    "origin": "original",
+    "prompt": "During preoperative assessment an adult describes a sibling who needed unexpected ventilation for hours after a short procedure.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "inherited"
+      },
+      {
+        "source": "master",
+        "record": "relaxants"
+      },
+      {
+        "source": "master",
+        "record": "Q178"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify the anaesthetic records and family details you would request.",
+        "marks": null
+      },
+      {
+        "prompt": "Discuss how the information could change the anaesthesia plan, including premedication and choice of relaxant.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-fatigue",
+    "chapter": "blockers",
+    "kind": "ospe",
+    "topics": [
+      "myasthenia",
+      "cholinergic",
+      "monitoring"
+    ],
+    "origin": "original",
+    "prompt": "A patient with myasthenia reports fluctuating difficulty swallowing while taking pyridostigmine.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "myasthenia"
+      },
+      {
+        "source": "master",
+        "record": "lab"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Construct a symptom and medication timing chart.",
+        "marks": null
+      },
+      {
+        "prompt": "Identify findings that would require urgent escalation and explain why a dose change cannot be based on weakness alone.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-mdt",
+    "chapter": "skin",
+    "kind": "ospe",
+    "topics": [
+      "leprosy",
+      "counselling",
+      "reactions"
+    ],
+    "origin": "original",
+    "prompt": "A patient on multidrug therapy for leprosy has stopped collecting the packs after noticing a change in skin colour.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "leprosy"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Establish which medicines were taken and assess other symptoms.",
+        "marks": null
+      },
+      {
+        "prompt": "Demonstrate how you would discuss expected changes, warning signs and follow-up.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-topicals",
+    "chapter": "skin",
+    "kind": "ospe",
+    "topics": [
+      "psoriasis",
+      "acne",
+      "vitiligo",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "Three dermatology prescriptions for acne, plaque psoriasis and facial vitiligo have lost their site instructions.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "dermatology"
+      },
+      {
+        "source": "master",
+        "record": "Q353"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "For each, identify the information required before dispensing a topical product.",
+        "marks": null
+      },
+      {
+        "prompt": "Contrast what you would monitor for efficacy and harm at follow-up.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-quit",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "topics": [
+      "nicotine",
+      "dependence",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A smoker who works changing shifts has relapsed during two quit attempts.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "smoking"
+      },
+      {
+        "source": "master",
+        "record": "communication"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Ask about dependence, triggers and previous withdrawal symptoms.",
+        "marks": null
+      },
+      {
+        "prompt": "Compare two nicotine formulations for this schedule and agree on a follow-up measure.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-falls",
+    "chapter": "anaesthesia",
+    "kind": "ospe",
+    "topics": [
+      "hypnotics",
+      "alcohol",
+      "anxiety",
+      "dependence"
+    ],
+    "origin": "original",
+    "prompt": "An older adult taking an anxiolytic asks to renew a sleeping tablet after a night-time fall. They drink alcohol most evenings.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "alcohol"
+      },
+      {
+        "source": "master",
+        "record": "anxiety"
+      },
+      {
+        "source": "master",
+        "record": "sleep"
+      },
+      {
+        "source": "master",
+        "record": "Q211"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Elicit the doses, timing, duration of use and circumstances of the fall.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain the risks of combined exposure and the issues to assess before discontinuation.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-psychosis",
+    "chapter": "psychiatry",
+    "kind": "ospe",
+    "topics": [
+      "antipsychotics",
+      "monitoring"
+    ],
+    "origin": "original",
+    "prompt": "A clinic plans to switch a patient from chlorpromazine to an atypical antipsychotic.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "psychosis"
+      },
+      {
+        "source": "master",
+        "record": "Q243"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Prepare a baseline physical assessment and monitoring record.",
+        "marks": null
+      },
+      {
+        "prompt": "Ask about unwanted effects that may otherwise go unreported.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-advert",
+    "chapter": "psychiatry",
+    "kind": "ospe",
+    "topics": [
+      "obesity",
+      "essential",
+      "dependence"
+    ],
+    "origin": "original",
+    "prompt": "A student brings an online advertisement for a rapid weight-loss capsule with an undisclosed stimulant dose.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "weight"
+      },
+      {
+        "source": "master",
+        "record": "rational"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify missing evidence and safety information. Screen for concurrent use and misuse.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain how you would verify the promotional claims.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-respiration",
+    "chapter": "seizures",
+    "kind": "ospe",
+    "topics": [
+      "analeptics",
+      "opioids",
+      "receptors"
+    ],
+    "origin": "original",
+    "prompt": "At a pharmacology demonstration a trainee groups naloxone and doxapram together as interchangeable respiratory stimulants.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "epilepsy"
+      },
+      {
+        "source": "master",
+        "record": "pain"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Sort the two agents by target and expected response to opioid exposure.",
+        "marks": null
+      },
+      {
+        "prompt": "Specify what you would observe to distinguish their effects and identify limitations of the demonstration.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null
+  },
+  {
+    "id": "practice-rash",
+    "chapter": "antibiotics",
+    "kind": "case",
+    "topics": [
+      "sulfonamides",
+      "reactions",
+      "prescribing"
+    ],
+    "origin": "original",
+    "prompt": "A patient developed a widespread rash during a previous course of co-trimoxazole. The record now lists only “antibiotic allergy”.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "sulfa"
+      },
+      {
+        "source": "master",
+        "record": "harm"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What history would help assess the reaction and its severity?",
+        "marks": null
+      },
+      {
+        "prompt": "Which constituents and exposures should be recorded before reviewing future treatment options?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "practice-slimming",
+    "chapter": "psychiatry",
+    "kind": "case",
+    "topics": [
+      "obesity",
+      "nicotine",
+      "dependence",
+      "adrenergic"
+    ],
+    "origin": "original",
+    "prompt": "An adult using a mail-order appetite suppressant and nicotine products reports palpitations and poor sleep. The capsule use has doubled over a month.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "weight"
+      },
+      {
+        "source": "master",
+        "record": "smoking"
+      },
+      {
+        "source": "master",
+        "record": "sympathetic"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you assess the possible contributions of each exposure?",
+        "marks": null
+      },
+      {
+        "prompt": "What urgent risks and features of misuse should be evaluated?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "practice-garden",
+    "chapter": "autonomic",
+    "kind": "case",
+    "topics": [
+      "poisoning",
+      "atropine",
+      "cholinergic"
+    ],
+    "origin": "original",
+    "prompt": "A gardener develops tearing, wheeze and muscle twitching after spraying an unidentified pesticide. After initial emergency care the secretions improve but weakness increases.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q110"
+      },
+      {
+        "source": "master",
+        "record": "Q240"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "What receptor actions could explain the different time courses?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you assess the role and limitations of atropine as the exposure history becomes clearer?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "practice-sleep-shifts",
+    "chapter": "psychiatry",
+    "kind": "case",
+    "topics": [
+      "anxiety",
+      "hypnotics",
+      "counselling"
+    ],
+    "origin": "original",
+    "prompt": "A night-shift driver reports persistent daytime worry between shifts and requests a medicine used by a relative for insomnia.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "anxiety"
+      },
+      {
+        "source": "master",
+        "record": "sleep"
+      },
+      {
+        "source": "master",
+        "record": "Q211"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "How would you distinguish the therapeutic goals for anxiety and sleep disturbance?",
+        "marks": null
+      },
+      {
+        "prompt": "How do onset of benefit, residual impairment and dependence affect the comparison?",
+        "marks": null
+      }
+    ]
+  },
+  {
+    "id": "practice-family-screen",
+    "chapter": "metabolism",
+    "kind": "case",
+    "topics": [
+      "genetics",
+      "malaria",
+      "reactions"
+    ],
+    "origin": "original",
+    "prompt": "A traveller with a history of unexplained jaundice following an earlier antimalarial course has a relative with similar symptoms. The old prescription is unavailable.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "inherited"
+      },
+      {
+        "source": "master",
+        "record": "malaria"
+      }
+    ],
+    "tasks": [
+      {
+        "prompt": "Which exposure details and inherited factors would you investigate?",
+        "marks": null
+      },
+      {
+        "prompt": "How would test timing and the travel destination affect the pre-travel assessment?",
+        "marks": null
+      }
+    ]
+  }
+]
