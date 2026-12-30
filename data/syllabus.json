@@ -1,0 +1,2511 @@
+{
+  "systems": [
+    {
+      "id": "general",
+      "title": "General"
+    },
+    {
+      "id": "msk",
+      "title": "Musculoskeletal"
+    },
+    {
+      "id": "neuro",
+      "title": "Neurosensory"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "antibiotics",
+      "system": "general",
+      "title": "Antibacterials and selection",
+      "priority": "First",
+      "points": 14
+    },
+    {
+      "id": "chemotherapy",
+      "system": "general",
+      "title": "Other chemotherapy and rational use",
+      "priority": "Next",
+      "points": 8
+    },
+    {
+      "id": "safety",
+      "system": "general",
+      "title": "Adverse drug reactions and prescribing",
+      "priority": "Next",
+      "points": 7
+    },
+    {
+      "id": "kinetics",
+      "system": "general",
+      "title": "Routes and pharmacokinetics",
+      "priority": "Next",
+      "points": 7
+    },
+    {
+      "id": "metabolism",
+      "system": "general",
+      "title": "Biotransformation and interactions",
+      "priority": "Reserve",
+      "points": 5
+    },
+    {
+      "id": "targets",
+      "system": "general",
+      "title": "Drug targets and responses",
+      "priority": "Reserve",
+      "points": 4
+    },
+    {
+      "id": "arthritis",
+      "system": "msk",
+      "title": "Arthritis, gout and anti-inflammatory drugs",
+      "priority": "First",
+      "points": 10
+    },
+    {
+      "id": "blockers",
+      "system": "msk",
+      "title": "Neuromuscular blockers",
+      "priority": "Next",
+      "points": 7
+    },
+    {
+      "id": "skin",
+      "system": "msk",
+      "title": "Skin, allergy and antifungal drugs",
+      "priority": "Reserve",
+      "points": 5
+    },
+    {
+      "id": "autonomic",
+      "system": "neuro",
+      "title": "Cholinergic and adrenergic drugs",
+      "priority": "First",
+      "points": 13
+    },
+    {
+      "id": "psychiatry",
+      "system": "neuro",
+      "title": "Antidepressants and other psychiatric drugs",
+      "priority": "First",
+      "points": 10
+    },
+    {
+      "id": "anaesthesia",
+      "system": "neuro",
+      "title": "Anaesthesia, sedation and analgesia",
+      "priority": "Next",
+      "points": 9
+    },
+    {
+      "id": "parkinson",
+      "system": "neuro",
+      "title": "Parkinson disease",
+      "priority": "Next",
+      "points": 7
+    },
+    {
+      "id": "seizures",
+      "system": "neuro",
+      "title": "Antiseizure drugs",
+      "priority": "Reserve",
+      "points": 1
+    }
+  ],
+  "topics": [
+    {
+      "id": "antimicrobials",
+      "chapter": "antibiotics",
+      "title": "Antibacterial classification",
+      "drugs": [],
+      "aliases": [
+        "antibiotics",
+        "antimicrobials"
+      ]
+    },
+    {
+      "id": "stewardship",
+      "chapter": "antibiotics",
+      "title": "Selection, misuse and superinfection",
+      "drugs": [],
+      "aliases": [
+        "resistance",
+        "antibiotic stewardship"
+      ]
+    },
+    {
+      "id": "sulfonamides",
+      "chapter": "antibiotics",
+      "title": "Sulfonamides and trimethoprim",
+      "drugs": [
+        "trimethoprim",
+        "sulfamethoxazole",
+        "co-trimoxazole"
+      ],
+      "aliases": [
+        "sulphonamides"
+      ]
+    },
+    {
+      "id": "gram-positive",
+      "chapter": "antibiotics",
+      "title": "Gram-positive cover",
+      "drugs": [
+        "vancomycin",
+        "erythromycin",
+        "azithromycin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "gram-negative",
+      "chapter": "antibiotics",
+      "title": "Gram-negative bacteria and Pseudomonas",
+      "drugs": [
+        "gentamicin",
+        "ciprofloxacin",
+        "amikacin"
+      ],
+      "aliases": [
+        "aminoglycosides"
+      ]
+    },
+    {
+      "id": "penicillins",
+      "chapter": "antibiotics",
+      "title": "Penicillins",
+      "drugs": [
+        "penicillin",
+        "amoxicillin",
+        "ampicillin",
+        "cloxacillin"
+      ],
+      "aliases": [
+        "beta-lactams"
+      ]
+    },
+    {
+      "id": "cephalosporins",
+      "chapter": "antibiotics",
+      "title": "Cephalosporins",
+      "drugs": [
+        "ceftriaxone",
+        "cefixime"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "tetracyclines",
+      "chapter": "antibiotics",
+      "title": "Broad-spectrum antibiotics",
+      "drugs": [
+        "tetracycline",
+        "doxycycline"
+      ],
+      "aliases": [
+        "tetracyclines"
+      ]
+    },
+    {
+      "id": "anaerobes",
+      "chapter": "antibiotics",
+      "title": "Anaerobic infections",
+      "drugs": [
+        "metronidazole",
+        "clindamycin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "essential",
+      "chapter": "chemotherapy",
+      "title": "Essential medicines and promotion",
+      "drugs": [],
+      "aliases": [
+        "EML",
+        "rational therapy"
+      ]
+    },
+    {
+      "id": "selection",
+      "chapter": "chemotherapy",
+      "title": "Personal drug selection",
+      "drugs": [],
+      "aliases": [
+        "P-drug",
+        "P drug"
+      ]
+    },
+    {
+      "id": "antivirals",
+      "chapter": "chemotherapy",
+      "title": "Viral infections and HIV",
+      "drugs": [
+        "aciclovir",
+        "zidovudine"
+      ],
+      "aliases": [
+        "AIDS",
+        "antiretroviral"
+      ]
+    },
+    {
+      "id": "malaria",
+      "chapter": "chemotherapy",
+      "title": "Malaria and chemoprophylaxis",
+      "drugs": [
+        "primaquine",
+        "chloroquine",
+        "artesunate"
+      ],
+      "aliases": [
+        "falciparum"
+      ]
+    },
+    {
+      "id": "parasites",
+      "chapter": "chemotherapy",
+      "title": "Filariasis and kala-azar",
+      "drugs": [
+        "diethylcarbamazine",
+        "amphotericin-b"
+      ],
+      "aliases": [
+        "leishmaniasis"
+      ]
+    },
+    {
+      "id": "cancer",
+      "chapter": "chemotherapy",
+      "title": "Antineoplastic drugs and rescue",
+      "drugs": [
+        "methotrexate",
+        "leucovorin",
+        "cyclophosphamide"
+      ],
+      "aliases": [
+        "antimetabolites"
+      ]
+    },
+    {
+      "id": "immunosuppression",
+      "chapter": "chemotherapy",
+      "title": "Immunosuppressants",
+      "drugs": [
+        "ciclosporin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "reactions",
+      "chapter": "safety",
+      "title": "Adverse reactions and hypersensitivity",
+      "drugs": [],
+      "aliases": [
+        "ADR",
+        "anaphylaxis",
+        "allergy",
+        "idiosyncrasy"
+      ]
+    },
+    {
+      "id": "toxicity",
+      "chapter": "safety",
+      "title": "Toxicity and overdose",
+      "drugs": [],
+      "aliases": [
+        "iatrogenic disease"
+      ]
+    },
+    {
+      "id": "prescribing",
+      "chapter": "safety",
+      "title": "Safe prescribing",
+      "drugs": [],
+      "aliases": [
+        "prescription",
+        "pregnancy"
+      ]
+    },
+    {
+      "id": "counselling",
+      "chapter": "safety",
+      "title": "Patient communication and follow-up",
+      "drugs": [],
+      "aliases": [
+        "counseling",
+        "precautions"
+      ]
+    },
+    {
+      "id": "dependence",
+      "chapter": "safety",
+      "title": "Dependence and withdrawal",
+      "drugs": [],
+      "aliases": [
+        "addiction",
+        "substance misuse"
+      ]
+    },
+    {
+      "id": "sources",
+      "chapter": "kinetics",
+      "title": "Definitions and drug sources",
+      "drugs": [
+        "insulin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "routes",
+      "chapter": "kinetics",
+      "title": "Routes of administration",
+      "drugs": [],
+      "aliases": [
+        "oral",
+        "parenteral",
+        "intravenous"
+      ]
+    },
+    {
+      "id": "disposition",
+      "chapter": "kinetics",
+      "title": "Absorption, distribution and elimination",
+      "drugs": [],
+      "aliases": [
+        "ADME",
+        "pharmacokinetics",
+        "bioavailability",
+        "clearance",
+        "half-life",
+        "first-order",
+        "zero-order"
+      ]
+    },
+    {
+      "id": "monitoring",
+      "chapter": "kinetics",
+      "title": "Therapeutic drug monitoring",
+      "drugs": [],
+      "aliases": [
+        "TDM",
+        "drug concentrations"
+      ]
+    },
+    {
+      "id": "metabolism",
+      "chapter": "metabolism",
+      "title": "Biotransformation and enzyme modulation",
+      "drugs": [],
+      "aliases": [
+        "induction",
+        "inhibition",
+        "CYP450",
+        "drug metabolism"
+      ]
+    },
+    {
+      "id": "interactions",
+      "chapter": "metabolism",
+      "title": "Drug interactions",
+      "drugs": [
+        "warfarin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "genetics",
+      "chapter": "metabolism",
+      "title": "Inherited variation in drug response",
+      "drugs": [
+        "primaquine",
+        "succinylcholine",
+        "phenytoin",
+        "nitroglycerin",
+        "phenobarbital",
+        "estradiol",
+        "furazolidine"
+      ],
+      "aliases": [
+        "pharmacogenetics",
+        "G6PD"
+      ]
+    },
+    {
+      "id": "receptors",
+      "chapter": "targets",
+      "title": "Drug targets and mechanisms",
+      "drugs": [
+        "omeprazole"
+      ],
+      "aliases": [
+        "pharmacodynamics",
+        "receptors",
+        "antagonism"
+      ]
+    },
+    {
+      "id": "response",
+      "chapter": "targets",
+      "title": "Dose–response and modifying factors",
+      "drugs": [],
+      "aliases": [
+        "potency",
+        "efficacy",
+        "therapeutic index"
+      ]
+    },
+    {
+      "id": "nsaids",
+      "chapter": "arthritis",
+      "title": "Anti-inflammatory drugs",
+      "drugs": [
+        "aspirin",
+        "ibuprofen",
+        "diclofenac",
+        "indomethacin",
+        "celecoxib"
+      ],
+      "aliases": [
+        "NSAIDs",
+        "soft-tissue swelling"
+      ]
+    },
+    {
+      "id": "gout",
+      "chapter": "arthritis",
+      "title": "Gout",
+      "drugs": [
+        "colchicine",
+        "allopurinol",
+        "febuxostat"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "dmards",
+      "chapter": "arthritis",
+      "title": "Rheumatoid arthritis",
+      "drugs": [
+        "methotrexate",
+        "hydroxychloroquine",
+        "etanercept"
+      ],
+      "aliases": [
+        "DMARDs",
+        "biologics"
+      ]
+    },
+    {
+      "id": "blockade",
+      "chapter": "blockers",
+      "title": "Neuromuscular blockade",
+      "drugs": [],
+      "aliases": [
+        "muscle relaxants"
+      ]
+    },
+    {
+      "id": "succinylcholine",
+      "chapter": "blockers",
+      "title": "Depolarising block",
+      "drugs": [
+        "succinylcholine"
+      ],
+      "aliases": [
+        "depolarizing"
+      ]
+    },
+    {
+      "id": "pancuronium",
+      "chapter": "blockers",
+      "title": "Competitive block",
+      "drugs": [
+        "pancuronium",
+        "vecuronium",
+        "rocuronium"
+      ],
+      "aliases": [
+        "non-depolarising"
+      ]
+    },
+    {
+      "id": "reversal",
+      "chapter": "blockers",
+      "title": "Reversal of blockade",
+      "drugs": [
+        "neostigmine",
+        "atropine"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "myasthenia",
+      "chapter": "blockers",
+      "title": "Myasthenia gravis",
+      "drugs": [
+        "pyridostigmine",
+        "neostigmine"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "antihistamines",
+      "chapter": "skin",
+      "title": "Histamine and H1 antagonists",
+      "drugs": [
+        "cetirizine",
+        "loratadine",
+        "chlorpheniramine",
+        "promethazine"
+      ],
+      "aliases": [
+        "antihistamines"
+      ]
+    },
+    {
+      "id": "antifungals",
+      "chapter": "skin",
+      "title": "Antifungals",
+      "drugs": [
+        "amphotericin-b",
+        "fluconazole",
+        "clotrimazole",
+        "terbinafine"
+      ],
+      "aliases": [
+        "azoles"
+      ]
+    },
+    {
+      "id": "leprosy",
+      "chapter": "skin",
+      "title": "Leprosy multidrug therapy",
+      "drugs": [
+        "dapsone",
+        "rifampicin",
+        "clofazimine"
+      ],
+      "aliases": [
+        "MDT"
+      ]
+    },
+    {
+      "id": "scabies",
+      "chapter": "skin",
+      "title": "Scabies and pediculosis",
+      "drugs": [
+        "permethrin",
+        "ivermectin"
+      ],
+      "aliases": [
+        "lice"
+      ]
+    },
+    {
+      "id": "psoriasis",
+      "chapter": "skin",
+      "title": "Psoriasis and topical corticosteroids",
+      "drugs": [
+        "hydrocortisone",
+        "betamethasone"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "acne",
+      "chapter": "skin",
+      "title": "Acne",
+      "drugs": [
+        "isotretinoin",
+        "tretinoin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "vitiligo",
+      "chapter": "skin",
+      "title": "Vitiligo",
+      "drugs": [
+        "methoxsalen"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "cholinergic",
+      "chapter": "autonomic",
+      "title": "Autonomic transmission and cholinomimetics",
+      "drugs": [
+        "pilocarpine",
+        "neostigmine"
+      ],
+      "aliases": [
+        "ANS",
+        "parasympathomimetics",
+        "acetylcholine"
+      ]
+    },
+    {
+      "id": "poisoning",
+      "chapter": "autonomic",
+      "title": "Organophosphate and carbamate toxicity",
+      "drugs": [
+        "atropine",
+        "pralidoxime"
+      ],
+      "aliases": [
+        "organophosphorus",
+        "cholinesterase",
+        "OP poisoning"
+      ]
+    },
+    {
+      "id": "adrenergic",
+      "chapter": "autonomic",
+      "title": "Sympathomimetics",
+      "drugs": [
+        "adrenaline",
+        "noradrenaline",
+        "salbutamol"
+      ],
+      "aliases": [
+        "adrenergic agonists"
+      ]
+    },
+    {
+      "id": "antagonists",
+      "chapter": "autonomic",
+      "title": "Alpha and beta antagonists",
+      "drugs": [
+        "propranolol",
+        "prazosin",
+        "timolol"
+      ],
+      "aliases": [
+        "antiadrenergic",
+        "beta blockers"
+      ]
+    },
+    {
+      "id": "atenolol",
+      "chapter": "autonomic",
+      "title": "Atenolol",
+      "drugs": [
+        "atenolol"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "nicotine",
+      "chapter": "autonomic",
+      "title": "Nicotine and smoking",
+      "drugs": [
+        "nicotine"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "ocular",
+      "chapter": "autonomic",
+      "title": "Eye drugs and glaucoma",
+      "drugs": [
+        "pilocarpine",
+        "atropine",
+        "adrenaline",
+        "timolol"
+      ],
+      "aliases": [
+        "miotics",
+        "mydriatics",
+        "trachoma",
+        "conjunctivitis"
+      ]
+    },
+    {
+      "id": "ent",
+      "chapter": "autonomic",
+      "title": "Ear, nose and throat",
+      "drugs": [
+        "xylometazoline"
+      ],
+      "aliases": [
+        "ENT",
+        "vertigo",
+        "rhinitis",
+        "pharyngitis",
+        "tonsillitis",
+        "otitis"
+      ]
+    },
+    {
+      "id": "antimuscarinics",
+      "chapter": "autonomic",
+      "title": "Parasympathetic antagonists",
+      "drugs": [
+        "hyoscine",
+        "ipratropium"
+      ],
+      "aliases": [
+        "anticholinergics",
+        "antimuscarinics"
+      ]
+    },
+    {
+      "id": "atropine",
+      "chapter": "autonomic",
+      "title": "Atropine",
+      "drugs": [
+        "atropine"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "antidepressants",
+      "chapter": "psychiatry",
+      "title": "Antidepressants",
+      "drugs": [
+        "fluoxetine",
+        "imipramine",
+        "amitriptyline",
+        "sertraline"
+      ],
+      "aliases": [
+        "SSRI",
+        "TCA",
+        "tricyclics"
+      ]
+    },
+    {
+      "id": "bipolar",
+      "chapter": "psychiatry",
+      "title": "Bipolar illness",
+      "drugs": [
+        "lithium",
+        "valproate"
+      ],
+      "aliases": [
+        "mania",
+        "mood stabilisers"
+      ]
+    },
+    {
+      "id": "antipsychotics",
+      "chapter": "psychiatry",
+      "title": "Antipsychotics",
+      "drugs": [
+        "chlorpromazine",
+        "haloperidol",
+        "clozapine",
+        "risperidone"
+      ],
+      "aliases": [
+        "neuroleptics",
+        "phenothiazines"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "chapter": "psychiatry",
+      "title": "Anxiolytics",
+      "drugs": [
+        "buspirone",
+        "diazepam"
+      ],
+      "aliases": [
+        "anxiety"
+      ]
+    },
+    {
+      "id": "obesity",
+      "chapter": "psychiatry",
+      "title": "Appetite suppression",
+      "drugs": [],
+      "aliases": [
+        "obesity"
+      ]
+    },
+    {
+      "id": "general",
+      "chapter": "anaesthesia",
+      "title": "General anaesthesia",
+      "drugs": [
+        "ketamine",
+        "propofol",
+        "thiopental",
+        "halothane"
+      ],
+      "aliases": [
+        "induction",
+        "anesthesia"
+      ]
+    },
+    {
+      "id": "local",
+      "chapter": "anaesthesia",
+      "title": "Local anaesthesia",
+      "drugs": [
+        "lidocaine",
+        "bupivacaine",
+        "adrenaline"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "premedication",
+      "chapter": "anaesthesia",
+      "title": "Pre-anaesthetic medication",
+      "drugs": [
+        "atropine",
+        "midazolam"
+      ],
+      "aliases": [
+        "premedication"
+      ]
+    },
+    {
+      "id": "hypnotics",
+      "chapter": "anaesthesia",
+      "title": "Sedation and sleep",
+      "drugs": [
+        "zolpidem",
+        "diazepam",
+        "phenobarbital"
+      ],
+      "aliases": [
+        "insomnia",
+        "Z-drugs",
+        "benzodiazepines",
+        "barbiturates"
+      ]
+    },
+    {
+      "id": "opioids",
+      "chapter": "anaesthesia",
+      "title": "Opioid analgesia and replacement",
+      "drugs": [
+        "morphine",
+        "pethidine",
+        "pentazocine",
+        "buprenorphine",
+        "dextropropoxyphene",
+        "methadone",
+        "naloxone"
+      ],
+      "aliases": [
+        "opioids"
+      ]
+    },
+    {
+      "id": "nonopioids",
+      "chapter": "anaesthesia",
+      "title": "Non-opioid pain relief",
+      "drugs": [
+        "paracetamol",
+        "aspirin"
+      ],
+      "aliases": [
+        "antipyretics"
+      ]
+    },
+    {
+      "id": "alcohol",
+      "chapter": "anaesthesia",
+      "title": "Alcohol and detoxification",
+      "drugs": [
+        "disulfiram"
+      ],
+      "aliases": [
+        "ethanol"
+      ]
+    },
+    {
+      "id": "dopamine",
+      "chapter": "parkinson",
+      "title": "Parkinsonism and dopamine replacement",
+      "drugs": [
+        "levodopa",
+        "carbidopa"
+      ],
+      "aliases": [
+        "Parkinson disease"
+      ]
+    },
+    {
+      "id": "adjuncts",
+      "chapter": "parkinson",
+      "title": "Adjuncts and alternative targets",
+      "drugs": [
+        "entacapone",
+        "selegiline",
+        "bromocriptine"
+      ],
+      "aliases": [
+        "COMT"
+      ]
+    },
+    {
+      "id": "antiepileptics",
+      "chapter": "seizures",
+      "title": "Seizure types and drug selection",
+      "drugs": [
+        "phenytoin",
+        "carbamazepine",
+        "lamotrigine",
+        "levetiracetam"
+      ],
+      "aliases": [
+        "anticonvulsants",
+        "antiepileptics",
+        "epilepsy"
+      ]
+    },
+    {
+      "id": "valproate",
+      "chapter": "seizures",
+      "title": "Valproate",
+      "drugs": [
+        "valproate"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "status",
+      "chapter": "seizures",
+      "title": "Status epilepticus",
+      "drugs": [
+        "lorazepam",
+        "diazepam",
+        "phenytoin"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "analeptics",
+      "chapter": "seizures",
+      "title": "Analeptics",
+      "drugs": [
+        "doxapram"
+      ],
+      "aliases": []
+    }
+  ],
+  "drugs": [
+    {
+      "id": "trimethoprim",
+      "title": "trimethoprim",
+      "aliases": []
+    },
+    {
+      "id": "sulfamethoxazole",
+      "title": "sulfamethoxazole",
+      "aliases": []
+    },
+    {
+      "id": "co-trimoxazole",
+      "title": "co-trimoxazole",
+      "aliases": [
+        "cotrimoxazole"
+      ]
+    },
+    {
+      "id": "vancomycin",
+      "title": "vancomycin",
+      "aliases": []
+    },
+    {
+      "id": "erythromycin",
+      "title": "erythromycin",
+      "aliases": []
+    },
+    {
+      "id": "azithromycin",
+      "title": "azithromycin",
+      "aliases": []
+    },
+    {
+      "id": "gentamicin",
+      "title": "gentamicin",
+      "aliases": []
+    },
+    {
+      "id": "ciprofloxacin",
+      "title": "ciprofloxacin",
+      "aliases": []
+    },
+    {
+      "id": "amikacin",
+      "title": "amikacin",
+      "aliases": []
+    },
+    {
+      "id": "penicillin",
+      "title": "penicillin",
+      "aliases": []
+    },
+    {
+      "id": "amoxicillin",
+      "title": "amoxicillin",
+      "aliases": [
+        "amoxycillin"
+      ]
+    },
+    {
+      "id": "ampicillin",
+      "title": "ampicillin",
+      "aliases": []
+    },
+    {
+      "id": "cloxacillin",
+      "title": "cloxacillin",
+      "aliases": []
+    },
+    {
+      "id": "ceftriaxone",
+      "title": "ceftriaxone",
+      "aliases": []
+    },
+    {
+      "id": "cefixime",
+      "title": "cefixime",
+      "aliases": []
+    },
+    {
+      "id": "tetracycline",
+      "title": "tetracycline",
+      "aliases": []
+    },
+    {
+      "id": "doxycycline",
+      "title": "doxycycline",
+      "aliases": []
+    },
+    {
+      "id": "metronidazole",
+      "title": "metronidazole",
+      "aliases": []
+    },
+    {
+      "id": "clindamycin",
+      "title": "clindamycin",
+      "aliases": []
+    },
+    {
+      "id": "aciclovir",
+      "title": "aciclovir",
+      "aliases": [
+        "acyclovir"
+      ]
+    },
+    {
+      "id": "zidovudine",
+      "title": "zidovudine",
+      "aliases": []
+    },
+    {
+      "id": "primaquine",
+      "title": "primaquine",
+      "aliases": []
+    },
+    {
+      "id": "chloroquine",
+      "title": "chloroquine",
+      "aliases": []
+    },
+    {
+      "id": "artesunate",
+      "title": "artesunate",
+      "aliases": []
+    },
+    {
+      "id": "diethylcarbamazine",
+      "title": "diethylcarbamazine",
+      "aliases": []
+    },
+    {
+      "id": "amphotericin-b",
+      "title": "amphotericin B",
+      "aliases": []
+    },
+    {
+      "id": "methotrexate",
+      "title": "methotrexate",
+      "aliases": [
+        "MTX"
+      ]
+    },
+    {
+      "id": "leucovorin",
+      "title": "leucovorin",
+      "aliases": [
+        "folinic acid"
+      ]
+    },
+    {
+      "id": "cyclophosphamide",
+      "title": "cyclophosphamide",
+      "aliases": []
+    },
+    {
+      "id": "ciclosporin",
+      "title": "ciclosporin",
+      "aliases": [
+        "cyclosporine"
+      ]
+    },
+    {
+      "id": "insulin",
+      "title": "insulin",
+      "aliases": []
+    },
+    {
+      "id": "warfarin",
+      "title": "warfarin",
+      "aliases": []
+    },
+    {
+      "id": "succinylcholine",
+      "title": "succinylcholine",
+      "aliases": [
+        "suxamethonium"
+      ]
+    },
+    {
+      "id": "phenytoin",
+      "title": "phenytoin",
+      "aliases": [
+        "diphenylhydantoin"
+      ]
+    },
+    {
+      "id": "nitroglycerin",
+      "title": "nitroglycerin",
+      "aliases": [
+        "GTN"
+      ]
+    },
+    {
+      "id": "phenobarbital",
+      "title": "phenobarbital",
+      "aliases": [
+        "phenobarbitone"
+      ]
+    },
+    {
+      "id": "estradiol",
+      "title": "estradiol",
+      "aliases": []
+    },
+    {
+      "id": "furazolidine",
+      "title": "furazolidine",
+      "aliases": []
+    },
+    {
+      "id": "omeprazole",
+      "title": "omeprazole",
+      "aliases": []
+    },
+    {
+      "id": "aspirin",
+      "title": "aspirin",
+      "aliases": [
+        "acetylsalicylic acid"
+      ]
+    },
+    {
+      "id": "ibuprofen",
+      "title": "ibuprofen",
+      "aliases": []
+    },
+    {
+      "id": "diclofenac",
+      "title": "diclofenac",
+      "aliases": []
+    },
+    {
+      "id": "indomethacin",
+      "title": "indomethacin",
+      "aliases": []
+    },
+    {
+      "id": "celecoxib",
+      "title": "celecoxib",
+      "aliases": []
+    },
+    {
+      "id": "colchicine",
+      "title": "colchicine",
+      "aliases": []
+    },
+    {
+      "id": "allopurinol",
+      "title": "allopurinol",
+      "aliases": []
+    },
+    {
+      "id": "febuxostat",
+      "title": "febuxostat",
+      "aliases": []
+    },
+    {
+      "id": "hydroxychloroquine",
+      "title": "hydroxychloroquine",
+      "aliases": []
+    },
+    {
+      "id": "etanercept",
+      "title": "etanercept",
+      "aliases": []
+    },
+    {
+      "id": "pancuronium",
+      "title": "pancuronium",
+      "aliases": []
+    },
+    {
+      "id": "vecuronium",
+      "title": "vecuronium",
+      "aliases": []
+    },
+    {
+      "id": "rocuronium",
+      "title": "rocuronium",
+      "aliases": []
+    },
+    {
+      "id": "neostigmine",
+      "title": "neostigmine",
+      "aliases": []
+    },
+    {
+      "id": "atropine",
+      "title": "atropine",
+      "aliases": []
+    },
+    {
+      "id": "pyridostigmine",
+      "title": "pyridostigmine",
+      "aliases": []
+    },
+    {
+      "id": "cetirizine",
+      "title": "cetirizine",
+      "aliases": []
+    },
+    {
+      "id": "loratadine",
+      "title": "loratadine",
+      "aliases": []
+    },
+    {
+      "id": "chlorpheniramine",
+      "title": "chlorpheniramine",
+      "aliases": [
+        "chlorphenamine"
+      ]
+    },
+    {
+      "id": "promethazine",
+      "title": "promethazine",
+      "aliases": []
+    },
+    {
+      "id": "fluconazole",
+      "title": "fluconazole",
+      "aliases": []
+    },
+    {
+      "id": "clotrimazole",
+      "title": "clotrimazole",
+      "aliases": []
+    },
+    {
+      "id": "terbinafine",
+      "title": "terbinafine",
+      "aliases": []
+    },
+    {
+      "id": "dapsone",
+      "title": "dapsone",
+      "aliases": []
+    },
+    {
+      "id": "rifampicin",
+      "title": "rifampicin",
+      "aliases": [
+        "rifampin"
+      ]
+    },
+    {
+      "id": "clofazimine",
+      "title": "clofazimine",
+      "aliases": []
+    },
+    {
+      "id": "permethrin",
+      "title": "permethrin",
+      "aliases": []
+    },
+    {
+      "id": "ivermectin",
+      "title": "ivermectin",
+      "aliases": []
+    },
+    {
+      "id": "hydrocortisone",
+      "title": "hydrocortisone",
+      "aliases": []
+    },
+    {
+      "id": "betamethasone",
+      "title": "betamethasone",
+      "aliases": []
+    },
+    {
+      "id": "isotretinoin",
+      "title": "isotretinoin",
+      "aliases": []
+    },
+    {
+      "id": "tretinoin",
+      "title": "tretinoin",
+      "aliases": []
+    },
+    {
+      "id": "methoxsalen",
+      "title": "methoxsalen",
+      "aliases": []
+    },
+    {
+      "id": "pilocarpine",
+      "title": "pilocarpine",
+      "aliases": []
+    },
+    {
+      "id": "pralidoxime",
+      "title": "pralidoxime",
+      "aliases": []
+    },
+    {
+      "id": "adrenaline",
+      "title": "adrenaline",
+      "aliases": [
+        "epinephrine"
+      ]
+    },
+    {
+      "id": "noradrenaline",
+      "title": "noradrenaline",
+      "aliases": [
+        "norepinephrine"
+      ]
+    },
+    {
+      "id": "salbutamol",
+      "title": "salbutamol",
+      "aliases": [
+        "albuterol"
+      ]
+    },
+    {
+      "id": "propranolol",
+      "title": "propranolol",
+      "aliases": []
+    },
+    {
+      "id": "prazosin",
+      "title": "prazosin",
+      "aliases": []
+    },
+    {
+      "id": "timolol",
+      "title": "timolol",
+      "aliases": []
+    },
+    {
+      "id": "atenolol",
+      "title": "atenolol",
+      "aliases": []
+    },
+    {
+      "id": "nicotine",
+      "title": "nicotine",
+      "aliases": []
+    },
+    {
+      "id": "xylometazoline",
+      "title": "xylometazoline",
+      "aliases": []
+    },
+    {
+      "id": "hyoscine",
+      "title": "hyoscine",
+      "aliases": [
+        "scopolamine"
+      ]
+    },
+    {
+      "id": "ipratropium",
+      "title": "ipratropium",
+      "aliases": []
+    },
+    {
+      "id": "fluoxetine",
+      "title": "fluoxetine",
+      "aliases": []
+    },
+    {
+      "id": "imipramine",
+      "title": "imipramine",
+      "aliases": []
+    },
+    {
+      "id": "amitriptyline",
+      "title": "amitriptyline",
+      "aliases": []
+    },
+    {
+      "id": "sertraline",
+      "title": "sertraline",
+      "aliases": []
+    },
+    {
+      "id": "lithium",
+      "title": "lithium",
+      "aliases": []
+    },
+    {
+      "id": "valproate",
+      "title": "valproate",
+      "aliases": [
+        "sodium valproate",
+        "valproic acid"
+      ]
+    },
+    {
+      "id": "chlorpromazine",
+      "title": "chlorpromazine",
+      "aliases": []
+    },
+    {
+      "id": "haloperidol",
+      "title": "haloperidol",
+      "aliases": []
+    },
+    {
+      "id": "clozapine",
+      "title": "clozapine",
+      "aliases": []
+    },
+    {
+      "id": "risperidone",
+      "title": "risperidone",
+      "aliases": []
+    },
+    {
+      "id": "buspirone",
+      "title": "buspirone",
+      "aliases": []
+    },
+    {
+      "id": "diazepam",
+      "title": "diazepam",
+      "aliases": []
+    },
+    {
+      "id": "ketamine",
+      "title": "ketamine",
+      "aliases": []
+    },
+    {
+      "id": "propofol",
+      "title": "propofol",
+      "aliases": []
+    },
+    {
+      "id": "thiopental",
+      "title": "thiopental",
+      "aliases": [
+        "thiopentone"
+      ]
+    },
+    {
+      "id": "halothane",
+      "title": "halothane",
+      "aliases": []
+    },
+    {
+      "id": "lidocaine",
+      "title": "lidocaine",
+      "aliases": [
+        "lignocaine"
+      ]
+    },
+    {
+      "id": "bupivacaine",
+      "title": "bupivacaine",
+      "aliases": []
+    },
+    {
+      "id": "midazolam",
+      "title": "midazolam",
+      "aliases": []
+    },
+    {
+      "id": "zolpidem",
+      "title": "zolpidem",
+      "aliases": []
+    },
+    {
+      "id": "morphine",
+      "title": "morphine",
+      "aliases": []
+    },
+    {
+      "id": "pethidine",
+      "title": "pethidine",
+      "aliases": [
+        "meperidine"
+      ]
+    },
+    {
+      "id": "pentazocine",
+      "title": "pentazocine",
+      "aliases": []
+    },
+    {
+      "id": "buprenorphine",
+      "title": "buprenorphine",
+      "aliases": []
+    },
+    {
+      "id": "dextropropoxyphene",
+      "title": "dextropropoxyphene",
+      "aliases": []
+    },
+    {
+      "id": "methadone",
+      "title": "methadone",
+      "aliases": []
+    },
+    {
+      "id": "naloxone",
+      "title": "naloxone",
+      "aliases": []
+    },
+    {
+      "id": "paracetamol",
+      "title": "paracetamol",
+      "aliases": [
+        "acetaminophen"
+      ]
+    },
+    {
+      "id": "disulfiram",
+      "title": "disulfiram",
+      "aliases": []
+    },
+    {
+      "id": "levodopa",
+      "title": "levodopa",
+      "aliases": [
+        "L-dopa"
+      ]
+    },
+    {
+      "id": "carbidopa",
+      "title": "carbidopa",
+      "aliases": []
+    },
+    {
+      "id": "entacapone",
+      "title": "entacapone",
+      "aliases": []
+    },
+    {
+      "id": "selegiline",
+      "title": "selegiline",
+      "aliases": []
+    },
+    {
+      "id": "bromocriptine",
+      "title": "bromocriptine",
+      "aliases": []
+    },
+    {
+      "id": "carbamazepine",
+      "title": "carbamazepine",
+      "aliases": []
+    },
+    {
+      "id": "lamotrigine",
+      "title": "lamotrigine",
+      "aliases": []
+    },
+    {
+      "id": "levetiracetam",
+      "title": "levetiracetam",
+      "aliases": []
+    },
+    {
+      "id": "lorazepam",
+      "title": "lorazepam",
+      "aliases": []
+    },
+    {
+      "id": "doxapram",
+      "title": "doxapram",
+      "aliases": []
+    }
+  ],
+  "objectives": [
+    {
+      "id": "basics",
+      "prompt": "Definitions and terminology. Sources of drugs. Routes of administration with advantages and disadvantages.",
+      "group": "General pharmacology",
+      "topics": [
+        "sources",
+        "routes"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "basics",
+          "section": "General pharmacology"
+        }
+      ],
+      "history": [
+        "Q013",
+        "Q075"
+      ]
+    },
+    {
+      "id": "disposition",
+      "prompt": "Pharmacokinetics. Influence of disease on pharmacokinetics. Usefulness and limitations of therapeutic drug monitoring.",
+      "group": "General pharmacology",
+      "topics": [
+        "disposition",
+        "monitoring",
+        "metabolism"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "disposition",
+          "section": "General pharmacology"
+        }
+      ],
+      "history": [
+        "Q108",
+        "Q177",
+        "Q270",
+        "Q332"
+      ]
+    },
+    {
+      "id": "action",
+      "prompt": "Mechanisms of drug action. Factors modifying drug effects. Pharmacodynamics.",
+      "group": "General pharmacology",
+      "topics": [
+        "receptors",
+        "response"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "action",
+          "section": "General pharmacology"
+        }
+      ],
+      "history": [
+        "Q045",
+        "Q333"
+      ]
+    },
+    {
+      "id": "harm",
+      "prompt": "Adverse drug reactions — hypersensitivity, allergy, idiosyncrasy, interactions, iatrogenic disease, overdose, toxicity and pharmacogenetic reactions.",
+      "group": "General pharmacology",
+      "topics": [
+        "reactions",
+        "toxicity",
+        "interactions",
+        "genetics"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "harm",
+          "section": "General pharmacology"
+        }
+      ],
+      "history": [
+        "Q141",
+        "Q208",
+        "Q210",
+        "Q241",
+        "Q269"
+      ]
+    },
+    {
+      "id": "dependence",
+      "prompt": "Addiction and drug dependence. Withdrawal syndrome. Treatment of drug abuse and withdrawal.",
+      "group": "General pharmacology",
+      "topics": [
+        "dependence",
+        "opioids"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "dependence",
+          "section": "General pharmacology"
+        }
+      ],
+      "history": [
+        "Q312"
+      ]
+    },
+    {
+      "id": "inherited",
+      "prompt": "Genetic disorders modifying drug action (examples include primaquine, corticosteroids, diphenylhydantoin, succinylcholine, nitrates, barbiturates, oestrogens and furazolidine).",
+      "group": "General pharmacology",
+      "topics": [
+        "genetics",
+        "succinylcholine",
+        "malaria"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "inherited",
+          "section": "General pharmacology"
+        }
+      ],
+      "history": [
+        "Q178",
+        "Q289"
+      ]
+    },
+    {
+      "id": "rational",
+      "prompt": "Essential drugs. Rational drug therapy. Selection criteria for P-drugs. Promotional activities of drug companies.",
+      "group": "General pharmacology",
+      "topics": [
+        "essential",
+        "selection",
+        "prescribing"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "rational",
+          "section": "General pharmacology"
+        }
+      ],
+      "history": [
+        "Q079",
+        "Q208",
+        "Q331"
+      ]
+    },
+    {
+      "id": "principles",
+      "prompt": "General principles of antibiotic therapy.",
+      "group": "Chemotherapy",
+      "topics": [
+        "antimicrobials",
+        "stewardship"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "principles",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": [
+        "Q142",
+        "Q331"
+      ]
+    },
+    {
+      "id": "sulfa",
+      "prompt": "Sulfonamides — commonly used drugs, present therapeutic status and adverse reactions. Advantages of combining sulfonamides with trimethoprim.",
+      "group": "Chemotherapy",
+      "topics": [
+        "sulfonamides"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "sulfa",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "positive",
+      "prompt": "Antibiotics mainly effective against Gram-positive bacteria — name, mechanism, special features, indications, adverse reactions and management.",
+      "group": "Chemotherapy",
+      "topics": [
+        "gram-positive",
+        "penicillins",
+        "cephalosporins"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "positive",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": [
+        "Q046",
+        "Q076",
+        "Q209"
+      ]
+    },
+    {
+      "id": "negative",
+      "prompt": "Antibiotics mainly effective against Gram-negative bacteria, including drugs effective against Pseudomonas.",
+      "group": "Chemotherapy",
+      "topics": [
+        "gram-negative",
+        "cephalosporins"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "negative",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": [
+        "Q076"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "prompt": "Broad-spectrum antibiotics. Drugs effective against anaerobes. Antimicrobial misuse.",
+      "group": "Chemotherapy",
+      "topics": [
+        "tetracyclines",
+        "anaerobes",
+        "stewardship"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "spectrum",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": [
+        "Q014",
+        "Q142",
+        "Q331"
+      ]
+    },
+    {
+      "id": "viral",
+      "prompt": "Chemotherapy of viral infections, including HIV/AIDS.",
+      "group": "Chemotherapy",
+      "topics": [
+        "antivirals"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "viral",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "malaria",
+      "prompt": "Antimalarial chemotherapy — emphasis on falciparum malaria, chemoprophylaxis, chloroquine-resistant malaria and complications of falciparum malaria.",
+      "group": "Chemotherapy",
+      "topics": [
+        "malaria"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "malaria",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "other",
+      "prompt": "Drugs for filariasis and kala-azar. Drugs used in neoplastic disease and their general principles/adverse effects.",
+      "group": "Chemotherapy",
+      "topics": [
+        "parasites",
+        "cancer",
+        "immunosuppression"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "other",
+          "section": "Chemotherapy"
+        }
+      ],
+      "history": [
+        "Q016",
+        "Q145",
+        "Q242",
+        "Q271",
+        "Q291",
+        "Q397"
+      ]
+    },
+    {
+      "id": "relaxants",
+      "prompt": "Skeletal muscle relaxants — classification. Mechanism, indications, adverse effects and therapeutic role of neuromuscular-blocking adjuncts in anaesthesia.",
+      "group": "Drugs acting on muscle, joints and skin",
+      "topics": [
+        "blockade",
+        "succinylcholine",
+        "pancuronium",
+        "reversal"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "relaxants",
+          "section": "Drugs acting on muscle, joints and skin"
+        }
+      ],
+      "history": [
+        "Q047",
+        "Q178",
+        "Q289",
+        "Q395"
+      ]
+    },
+    {
+      "id": "myasthenia",
+      "prompt": "Drugs used in myasthenia gravis and basis of their action.",
+      "group": "Drugs acting on muscle, joints and skin",
+      "topics": [
+        "myasthenia",
+        "reversal",
+        "cholinergic"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "myasthenia",
+          "section": "Drugs acting on muscle, joints and skin"
+        }
+      ],
+      "history": [
+        "Q313",
+        "Q395"
+      ]
+    },
+    {
+      "id": "inflammation",
+      "prompt": "Drugs used in arthritis and soft-tissue swelling — anti-inflammatory drugs. Mechanisms, adverse reactions and contraindications.",
+      "group": "Drugs acting on muscle, joints and skin",
+      "topics": [
+        "nsaids",
+        "gout",
+        "dmards"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "inflammation",
+          "section": "Drugs acting on muscle, joints and skin"
+        }
+      ],
+      "history": [
+        "Q016",
+        "Q078",
+        "Q112",
+        "Q145",
+        "Q242",
+        "Q352"
+      ]
+    },
+    {
+      "id": "histamine",
+      "prompt": "Histamine receptors and responses blocked by antihistamines. Antihistamine classification by sedative properties. Therapeutic indications and adverse reactions of H1 antagonists.",
+      "group": "Drugs acting on muscle, joints and skin",
+      "topics": [
+        "antihistamines"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "histamine",
+          "section": "Drugs acting on muscle, joints and skin"
+        }
+      ],
+      "history": [
+        "Q354"
+      ]
+    },
+    {
+      "id": "fungi",
+      "prompt": "Antifungal agents — mechanisms, indications and adverse reactions.",
+      "group": "Drugs acting on muscle, joints and skin",
+      "topics": [
+        "antifungals"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "fungi",
+          "section": "Drugs acting on muscle, joints and skin"
+        }
+      ],
+      "history": [
+        "Q109",
+        "Q290"
+      ]
+    },
+    {
+      "id": "leprosy",
+      "prompt": "Drugs for leprosy according to disease type. Multidrug therapy (MDT), mechanism and adverse reactions.",
+      "group": "Drugs acting on muscle, joints and skin",
+      "topics": [
+        "leprosy"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "leprosy",
+          "section": "Drugs acting on muscle, joints and skin"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "dermatology",
+      "prompt": "Treatment of common skin diseases — scabies, pediculosis, psoriasis, acne and vitiligo.",
+      "group": "Drugs acting on muscle, joints and skin",
+      "topics": [
+        "scabies",
+        "psoriasis",
+        "acne",
+        "vitiligo"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "dermatology",
+          "section": "Drugs acting on muscle, joints and skin"
+        }
+      ],
+      "history": [
+        "Q353",
+        "Q396"
+      ]
+    },
+    {
+      "id": "parasympathetic",
+      "prompt": "ANS pharmacology — general considerations. Parasympathomimetics (muscarinic/nicotinic effects, uses and adverse effects). Organophosphate/carbamate poisoning and management.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "cholinergic",
+        "poisoning"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "parasympathetic",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q110",
+        "Q240",
+        "Q313",
+        "Q395"
+      ]
+    },
+    {
+      "id": "sympathetic",
+      "prompt": "Sympathomimetics — receptor actions, classification, uses, adverse reactions and contraindications. Alpha- and beta-blockers.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "adrenergic",
+        "antagonists",
+        "atenolol"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "sympathetic",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q017",
+        "Q141",
+        "Q143"
+      ]
+    },
+    {
+      "id": "smoking",
+      "prompt": "Nicotine and smoking. Pharmacology of nicotine and hazards of smoking.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "nicotine",
+        "dependence"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "smoking",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q312"
+      ]
+    },
+    {
+      "id": "pain",
+      "prompt": "Pain therapy — opioid analgesics including morphine, pethidine, pentazocine, buprenorphine and dextropropoxyphene. Actions, uses, adverse effects and contraindications. Antipyretic/non-opioid analgesics.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "opioids",
+        "nonopioids",
+        "nsaids"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "pain",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q312",
+        "Q352"
+      ]
+    },
+    {
+      "id": "alcohol",
+      "prompt": "Alcohol — actions, metabolism, disulfiram, detoxification and chronic toxicity.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "alcohol",
+        "dependence",
+        "metabolism"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "alcohol",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q108",
+        "Q177",
+        "Q312",
+        "Q332"
+      ]
+    },
+    {
+      "id": "sleep",
+      "prompt": "Sedative-hypnotics and drugs used in insomnia. Effects on sleep stages, sleep-pattern changes, misuse and abuse.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "hypnotics",
+        "dependence"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "sleep",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q111",
+        "Q211",
+        "Q311",
+        "Q312"
+      ]
+    },
+    {
+      "id": "psychosis",
+      "prompt": "Antipsychotics for psychosis — phenothiazines and other antipsychotic agents, including atypical agents. Mechanism, uses and adverse effects.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "antipsychotics"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "psychosis",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q243"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "prompt": "Anxiolytics — drugs, role, mechanism, indications, adverse effects and contraindications.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "anxiety",
+        "hypnotics"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "anxiety",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q111",
+        "Q211",
+        "Q311"
+      ]
+    },
+    {
+      "id": "mood",
+      "prompt": "Antidepressants — classification, actions, indications, adverse effects and treatment of depression. Manic-depressive illness.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "antidepressants",
+        "bipolar"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "mood",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q015",
+        "Q077",
+        "Q179"
+      ]
+    },
+    {
+      "id": "epilepsy",
+      "prompt": "Antiepileptics/antiepileptic agents and status epilepticus. Analeptics.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "antiepileptics",
+        "valproate",
+        "status",
+        "analeptics"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "epilepsy",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q374"
+      ]
+    },
+    {
+      "id": "anaesthetics",
+      "prompt": "General and local anaesthetics — classification, mechanism, clinical use, adverse effects, stages of general anaesthesia and pre-anaesthetic medication.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "general",
+        "local",
+        "premedication"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "anaesthetics",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q143",
+        "Q180"
+      ]
+    },
+    {
+      "id": "movement",
+      "prompt": "Antiparkinsonian drugs — objectives, mechanism, uses and adverse effects.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "dopamine",
+        "adjuncts"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "movement",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q048",
+        "Q144",
+        "Q310",
+        "Q375"
+      ]
+    },
+    {
+      "id": "weight",
+      "prompt": "Drugs used in obesity/appetite suppression and their misuse potential.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "obesity"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "weight",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "eye",
+      "prompt": "Eye drugs — miotics/mydriatics, atropine/adrenaline and drugs for conjunctivitis, trachoma and glaucoma.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "ocular",
+        "atropine",
+        "adrenergic"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "eye",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q110",
+        "Q141",
+        "Q143",
+        "Q146",
+        "Q240",
+        "Q373",
+        "Q395"
+      ]
+    },
+    {
+      "id": "ent",
+      "prompt": "ENT drugs for vertigo, rhinitis, pharyngitis, tonsillitis and ear infection.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "ent",
+        "antihistamines"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "ent",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q354"
+      ]
+    },
+    {
+      "id": "muscarinic",
+      "prompt": "Antimuscarinic drugs and other parasympathetic antagonists. Actions, uses, toxicity and contraindications.",
+      "group": "Neuropharmacology",
+      "topics": [
+        "antimuscarinics",
+        "atropine"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "muscarinic",
+          "section": "Neuropharmacology"
+        }
+      ],
+      "history": [
+        "Q110",
+        "Q146",
+        "Q210",
+        "Q240",
+        "Q373",
+        "Q395"
+      ]
+    },
+    {
+      "id": "lab",
+      "prompt": "Recognise drug monitoring equipment and interpret drug concentrations and cholinesterase results.",
+      "group": "Practical",
+      "topics": [
+        "monitoring",
+        "poisoning"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "lab",
+          "section": "Practical"
+        }
+      ],
+      "history": [
+        "Q110",
+        "Q240"
+      ]
+    },
+    {
+      "id": "personal",
+      "prompt": "Define a therapeutic objective. Select a personal drug (P-drug) by efficacy, safety, suitability and cost. Assess its suitability for the individual case.",
+      "group": "Practical",
+      "topics": [
+        "selection"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "personal",
+          "section": "Practical"
+        }
+      ],
+      "history": [
+        "Q331"
+      ]
+    },
+    {
+      "id": "communication",
+      "prompt": "Write a prescription, communicate instructions and precautions to a simulated patient, and explain follow-up and monitoring.",
+      "group": "Practical",
+      "topics": [
+        "prescribing",
+        "counselling",
+        "monitoring"
+      ],
+      "refs": [
+        {
+          "source": "master",
+          "record": "communication",
+          "section": "Practical"
+        }
+      ],
+      "history": [
+        "Q208"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+Q014 tetracyclines
+Q046 penicillins
+Q076 cephalosporins
+Q142 antimicrobials stewardship
+Q209 penicillins
+Q331 antimicrobials stewardship selection
+Q016 cancer dmards
+Q079 essential
+Q271 immunosuppression
+Q291 cancer
+Q397 cancer
+Q141 reactions adrenergic
+Q208 reactions prescribing
+Q241 reactions
+Q269 reactions
+Q013 routes
+Q075 routes
+Q270 disposition
+Q108 metabolism
+Q177 metabolism
+Q332 metabolism
+Q045 receptors
+Q333 receptors response
+Q078 gout
+Q112 dmards
+Q145 dmards cancer
+Q242 dmards cancer
+Q352 nsaids nonopioids
+Q047 blockade pancuronium
+Q178 succinylcholine blockade
+Q289 blockade succinylcholine
+Q395 pancuronium reversal atropine cholinergic
+Q109 antifungals
+Q290 antifungals
+Q353 psoriasis
+Q354 antihistamines
+Q396 scabies
+Q017 antagonists atenolol
+Q110 antimuscarinics atropine poisoning
+Q146 antimuscarinics atropine
+Q210 antimuscarinics toxicity
+Q240 antimuscarinics poisoning atropine
+Q313 cholinergic
+Q373 antimuscarinics atropine
+Q015 antidepressants
+Q077 antidepressants
+Q179 antidepressants
+Q243 antipsychotics
+Q111 hypnotics
+Q143 local adrenergic
+Q180 general
+Q211 hypnotics anxiety
+Q311 hypnotics
+Q312 opioids dependence
+Q048 dopamine
+Q144 dopamine adjuncts
+Q310 dopamine
+Q375 adjuncts dopamine
+Q374 valproate antiepileptics
+C01 penicillins cephalosporins
+C02 antimuscarinics atropine poisoning
+C03 blockade pancuronium reversal atropine
+C04 antidepressants
+C05 dmards cancer
+C06 dopamine adjuncts
+C07 routes disposition
+C08 metabolism interactions
+mock-01-8 penicillins
+mock-01-9 blockade pancuronium reversal
+mock-01-10 antimuscarinics atropine poisoning
+mock-01-11a metabolism interactions
+mock-01-11b dopamine
+mock-02-8 routes
+mock-02-9 antidepressants
+mock-02-10 dmards cancer
+mock-02-11a tetracyclines
+mock-02-11b local adrenergic
+mock-03-8 metabolism
+mock-03-9 cephalosporins
+mock-03-10 dopamine
+mock-03-11a succinylcholine
+mock-03-11b antihistamines
+mock-04-8 reactions
+mock-04-9 antimicrobials stewardship
+mock-04-10 general
+mock-04-11a antagonists atenolol
+mock-04-11b gout
+mock-05-8 receptors
+mock-05-9 antifungals
+mock-05-10 antidepressants
+mock-05-11a cancer
+mock-05-11b atropine antimuscarinics
+mock-06-8 routes disposition
+mock-06-9 nsaids
+mock-06-10 antagonists
+mock-06-11a penicillins
+mock-06-11b valproate antiepileptics
+recall-antibacterials antimicrobials penicillins cephalosporins tetracyclines
+recall-autonomic antimuscarinics atropine poisoning succinylcholine pancuronium reversal
+recall-general routes metabolism interactions antidepressants dopamine
+recall-write antidepressants dmards
+ospe-atenolol atenolol antagonists
+ospe-co-amoxiclav penicillins
+ospe-nasal-spray ent routes
+ospe-rational-prescribing prescribing essential
+ospe-adrenaline adrenergic reactions
+ospe-shared-itch scabies prescribing counselling selection
+ospe-aspirin nsaids nonopioids
+ospe-co-trimoxazole sulfonamides
+ospe-cholinesterase poisoning monitoring atropine
+ospe-p-drug selection
+ospe-cannula routes
+ospe-valproate-monitoring valproate monitoring
+ospe-epilepsy-choice antiepileptics selection
+ospe-lignocaine-adrenaline local adrenergic
+ospe-latanoprost ocular
+ospe-prescription-format prescribing
+ospe-syringe routes
+ospe-osteoarthritis nsaids prescribing counselling selection
+tripathi-pneumonia-route routes antimicrobials
+tripathi-iron-absorption disposition interactions
+tripathi-aspirin-glibenclamide interactions nsaids reactions
+tripathi-contraception-failure metabolism interactions
+tripathi-oral-loading disposition antiepileptics
+tripathi-folate-rescue receptors cancer
+tripathi-cirrhosis-monitoring reactions monitoring
+tripathi-jaundice-suspects reactions toxicity
+tripathi-fatigable-weakness cholinergic myasthenia
+tripathi-vertigo-retention antimuscarinics ent antihistamines
+tripathi-pupil-dilation ocular atropine
+tripathi-terazosin-collapse antagonists reactions
+tripathi-glaucoma-wheeze ocular antagonists reactions
+tripathi-driver-rhinitis antihistamines ent
+tripathi-recurrent-headache nonopioids
+tripathi-knee-pain-aspirin nsaids interactions
+tripathi-hand-stiffness dmards nsaids
+tripathi-frequent-inhaler adrenergic counselling
+tripathi-theophylline-interaction metabolism interactions disposition toxicity
+tripathi-delayed-response response adrenergic
+tripathi-steroid-surgery prescribing reactions
+tripathi-prostate-pain cancer
+tripathi-tamoxifen-monitoring cancer receptors
+tripathi-contraceptive-screening prescribing selection
+tripathi-burn-intubation blockade succinylcholine general
+tripathi-labour-analgesia local routes
+tripathi-breakthrough-seizures antiepileptics alcohol
+tripathi-late-night-hypnotic hypnotics prescribing
+tripathi-new-seizures antiepileptics
+tripathi-levodopa-fluctuations dopamine adjuncts
+tripathi-pacing-haloperidol antipsychotics reactions
+tripathi-sertraline-first-week antidepressants counselling
+tripathi-crush-analgesia opioids routes
+tripathi-donepezil-tolerance cholinergic reactions
+tripathi-captopril-collapse reactions interactions
+tripathi-beta-blocker-timing antagonists
+tripathi-angina-bronchodilator antagonists adrenergic antimuscarinics
+tripathi-iron-route routes disposition interactions
+tripathi-bleeding-antibiotic interactions cephalosporins reactions
+tripathi-ulcer-antibiotic stewardship
+tripathi-antiemetic-reaction reactions
+tripathi-febrile-diarrhoea stewardship
+tripathi-surgical-prophylaxis stewardship selection
+tripathi-sinusitis-antidepressant stewardship interactions antidepressants
+tripathi-suspected-enteric-fever stewardship gram-negative
+tripathi-cervicitis-partner stewardship counselling
+tripathi-renal-antibiotic-dosing gram-negative disposition monitoring
+tripathi-recurrent-cystitis stewardship gram-negative
+tripathi-interrupted-therapy stewardship counselling
+tripathi-leprosy-recurrence leprosy
+tripathi-candida-diabetes antifungals interactions routes
+tripathi-occupational-exposure antivirals counselling
+tripathi-vivax-recurrence malaria genetics
+tripathi-liver-abscess-route parasites routes
+tripathi-neurocysticercosis antiepileptics parasites

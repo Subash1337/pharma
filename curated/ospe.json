@@ -35,7 +35,13 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Hipres-25 pack and blister",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "atenolol",
+      "antagonists"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-co-amoxiclav",
@@ -68,7 +74,14 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Co-amoxiclav tablet carton",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "penicillins",
+      "antimicrobials",
+      "routes"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-nasal-spray",
@@ -97,7 +110,14 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Otrivin Advance bottle and box",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "ent",
+      "routes",
+      "counselling"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-rational-prescribing",
@@ -138,7 +158,13 @@
     ],
     "exhibitRequired": false,
     "exhibit": null,
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "prescribing",
+      "selection"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-adrenaline",
@@ -165,7 +191,7 @@
     ],
     "tasks": [
       {
-        "prompt": "Discuss the minimum dilution and route of administration for a specified clinical use.",
+        "prompt": "Specify the clinical context, then discuss the minimum dilution and route of administration.",
         "marks": 1
       },
       {
@@ -175,7 +201,13 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Adrenalin vial and carton",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "adrenergic",
+      "routes"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-shared-itch",
@@ -233,7 +265,14 @@
     "exhibitRequired": false,
     "exhibit": null,
     "durationSeconds": 300,
-    "clinical": true
+    "clinical": true,
+    "topics": [
+      "scabies",
+      "selection",
+      "counselling"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-aspirin",
@@ -270,7 +309,13 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Aspimed 75 mg carton",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "nsaids",
+      "reactions"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-co-trimoxazole",
@@ -306,13 +351,18 @@
       }
     ],
     "exhibitRequired": true,
-    "exhibit": "Embartrim Forte carton"
+    "exhibit": "Embatrim Forte carton",
+    "topics": [
+      "sulfonamides"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-cholinesterase",
     "chapter": "autonomic",
     "kind": "ospe",
-    "prompt": "A 35-year-old farmer with a history of depression develops breathlessness at work in a field. She is drowsy and sweating, with pinpoint pupils, tearing, vomiting and faecal soiling. Her pulse is 53/min, respiratory rate 32/min, blood pressure 90/65 mmHg and room-air oxygen saturation 87%.",
+    "prompt": "A 35-year-old farmer with a history of depression and two previous suicide attempts develops breathlessness at work in a field. She is drowsy and sweating, with pinpoint pupils, tearing, vomiting and faecal soiling. Her temperature is 36.7 °C, pulse 53/min, respiratory rate 32/min, blood pressure 90/65 mmHg and room-air oxygen saturation 87%.",
     "refs": [
       {
         "source": "ospe1",
@@ -331,6 +381,10 @@
         "page": 12
       }
     ],
+    "partSeconds": [
+      45,
+      null
+    ],
     "tasks": [
       {
         "prompt": "What is the likely diagnosis?",
@@ -343,7 +397,14 @@
     ],
     "exhibitRequired": false,
     "exhibit": null,
-    "clinical": true
+    "clinical": true,
+    "topics": [
+      "poisoning",
+      "cholinergic",
+      "monitoring"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-p-drug",
@@ -372,7 +433,12 @@
     ],
     "exhibitRequired": false,
     "exhibit": null,
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "selection"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-cannula",
@@ -405,7 +471,12 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Green ported IV cannula",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "routes"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-valproate-monitoring",
@@ -475,13 +546,20 @@
     "exhibitRequired": true,
     "exhibit": "Epiwil SR Chrono 200 carton",
     "durationSeconds": 300,
-    "clinical": true
+    "clinical": true,
+    "topics": [
+      "valproate",
+      "monitoring",
+      "counselling"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-epilepsy-choice",
     "chapter": "seizures",
     "kind": "ospe",
-    "prompt": "Use one of the two preparations shown, sustained-release carbamazepine or phenytoin sodium.",
+    "prompt": "Choose either sustained-release carbamazepine or phenytoin sodium from the preparations shown.",
     "refs": [
       {
         "source": "ospe1",
@@ -540,7 +618,13 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Carbamazepine and phenytoin packs",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "antiepileptics",
+      "reactions"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-lignocaine-adrenaline",
@@ -555,6 +639,14 @@
       {
         "source": "ospe2",
         "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 14
+      },
+      {
+        "source": "ospe4",
+        "page": 14
       }
     ],
     "tasks": [
@@ -569,7 +661,14 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Xicaine 2% with adrenaline 1 in 80,000",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "local",
+      "adrenergic",
+      "routes"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-latanoprost",
@@ -606,7 +705,14 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Latanoprost eye drop pack",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "ocular",
+      "counselling",
+      "routes"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-prescription-format",
@@ -631,7 +737,12 @@
     ],
     "exhibitRequired": false,
     "exhibit": null,
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "prescribing"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-syringe",
@@ -664,7 +775,12 @@
     ],
     "exhibitRequired": true,
     "exhibit": "Graduated syringe with needle",
-    "durationSeconds": 120
+    "durationSeconds": 120,
+    "topics": [
+      "routes"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
   },
   {
     "id": "ospe-osteoarthritis",
@@ -734,6 +850,1748 @@
     "exhibitRequired": false,
     "exhibit": null,
     "durationSeconds": 300,
-    "clinical": true
+    "clinical": true,
+    "topics": [
+      "nsaids",
+      "selection",
+      "counselling"
+    ],
+    "origin": "adapted",
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-antibiotic-review",
+    "chapter": "antibiotics",
+    "kind": "ospe",
+    "prompt": "A ward list includes ampicillin with sulbactam and piperacillin with tazobactam. A colleague asks if these combinations are interchangeable.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 14
+      },
+      {
+        "source": "ospe4",
+        "page": 14
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "penicillins",
+      "stewardship",
+      "gram-negative"
+    ],
+    "tasks": [
+      {
+        "prompt": "Identify the role of each ingredient in both combinations.",
+        "marks": null
+      },
+      {
+        "prompt": "What infection and susceptibility information would you need before judging whether substitution is reasonable?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-co-amoxiclav"
+    ]
+  },
+  {
+    "id": "ospe-malaria-inventory",
+    "chapter": "chemotherapy",
+    "kind": "ospe",
+    "prompt": "Review an antimalarial formulary entry for artemether with lumefantrine.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 14
+      },
+      {
+        "source": "ospe4",
+        "page": 14
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "malaria",
+      "selection"
+    ],
+    "tasks": [
+      {
+        "prompt": "Explain the pharmacological reason for combining the components.",
+        "marks": null
+      },
+      {
+        "prompt": "What clinical and local resistance information must be checked before considering this option for a patient with falciparum malaria?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-adherence-review",
+    "chapter": "safety",
+    "kind": "ospe",
+    "prompt": "A patient has collected a repeat prescription but cannot recall how often to take the medicine.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 5
+      },
+      {
+        "source": "ospe4",
+        "page": 5
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "prescribing",
+      "counselling",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "Ask questions that distinguish a misunderstanding from other barriers to taking the medicine.",
+        "marks": null
+      },
+      {
+        "prompt": "Demonstrate how to check the patient’s understanding of the prescription.",
+        "marks": null
+      },
+      {
+        "prompt": "Agree on what to review at follow-up and how to document it.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-rational-prescribing"
+    ]
+  },
+  {
+    "id": "ospe-release-labels",
+    "chapter": "kinetics",
+    "kind": "ospe",
+    "prompt": "One capsule is labelled extended release and another delayed release. The patient wants to open both capsules before swallowing.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 8
+      },
+      {
+        "source": "ospe3",
+        "page": 9
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 8
+      },
+      {
+        "source": "ospe4",
+        "page": 9
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "disposition",
+      "routes",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "Compare the intended release profiles and one limitation of each.",
+        "marks": null
+      },
+      {
+        "prompt": "What product information would you check before giving instructions?",
+        "marks": null
+      },
+      {
+        "prompt": "How could the formulation affect assessment after overdose?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-drug-level",
+    "chapter": "kinetics",
+    "kind": "ospe",
+    "prompt": "A laboratory reports a plasma drug concentration outside the stated therapeutic range.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 3
+      },
+      {
+        "source": "ospe3",
+        "page": 4
+      },
+      {
+        "source": "ospe3",
+        "page": 12
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 3
+      },
+      {
+        "source": "ospe4",
+        "page": 4
+      },
+      {
+        "source": "ospe4",
+        "page": 12
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "monitoring",
+      "disposition"
+    ],
+    "tasks": [
+      {
+        "prompt": "Compare the possible consequences of a result above and below the range.",
+        "marks": null
+      },
+      {
+        "prompt": "Which sampling, dosing and clinical details must you verify before interpreting the result?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-autoinduction",
+    "chapter": "metabolism",
+    "kind": "ospe",
+    "prompt": "Serial trough carbamazepine concentrations fall over the first weeks of treatment despite an unchanged prescription.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 3
+      },
+      {
+        "source": "ospe3",
+        "page": 4
+      },
+      {
+        "source": "ospe4",
+        "page": 3
+      },
+      {
+        "source": "ospe4",
+        "page": 4
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "metabolism",
+      "interactions",
+      "antiepileptics",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "Explain a metabolic cause involving carbamazepine itself.",
+        "marks": null
+      },
+      {
+        "prompt": "How would you investigate a contribution from other drugs?",
+        "marks": null
+      },
+      {
+        "prompt": "Plan a repeat measurement and specify the clinical observations needed to interpret it.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-epilepsy-choice"
+    ]
+  },
+  {
+    "id": "ospe-receptor-antagonism",
+    "chapter": "targets",
+    "kind": "ospe",
+    "prompt": "Use morphine and naloxone to construct a receptor-response demonstration.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "receptors",
+      "response",
+      "opioids"
+    ],
+    "tasks": [
+      {
+        "prompt": "Label the role of each drug at the relevant receptor.",
+        "marks": null
+      },
+      {
+        "prompt": "Sketch the expected morphine dose–response curve before and after adding a fixed concentration of naloxone.",
+        "marks": null
+      },
+      {
+        "prompt": "Mark changes in potency and maximal response on your sketch.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-gout-inventory",
+    "chapter": "arthritis",
+    "kind": "ospe",
+    "prompt": "A patient with recurrent gout wants to use the same medicine for a painful flare and long-term prevention.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 7
+      },
+      {
+        "source": "ospe4",
+        "page": 7
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "gout",
+      "selection",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "Separate the therapeutic objectives and candidate drugs for the two situations.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain what non-drug advice and referral considerations you would include.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-arthritis-review",
+    "chapter": "arthritis",
+    "kind": "ospe",
+    "prompt": "Prepare a review checklist for a patient recently diagnosed with rheumatoid arthritis.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 7
+      },
+      {
+        "source": "ospe4",
+        "page": 7
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "dmards",
+      "counselling",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "Distinguish treatment goals for pain and disease progression.",
+        "marks": null
+      },
+      {
+        "prompt": "Identify a candidate drug for each goal and one safety check for each.",
+        "marks": null
+      },
+      {
+        "prompt": "What information would you share with the referring clinician?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-reversal-check",
+    "chapter": "blockers",
+    "kind": "ospe",
+    "prompt": "A theatre record lists pancuronium during surgery and neostigmine with atropine at the end.",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q395"
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "pancuronium",
+      "reversal",
+      "atropine",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "Annotate the record with the purpose of each agent.",
+        "marks": null
+      },
+      {
+        "prompt": "What would you monitor to assess recovery from neuromuscular blockade?",
+        "marks": null
+      },
+      {
+        "prompt": "Which effects of neostigmine would you look for if atropine were omitted?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "Q395"
+    ]
+  },
+  {
+    "id": "ospe-ear-drops",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "A patient brings prescribed ear drops and asks how to use them.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 10
+      },
+      {
+        "source": "ospe4",
+        "page": 10
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "ent",
+      "routes",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "What ear history and product details should you check first?",
+        "marks": null
+      },
+      {
+        "prompt": "Explain the administration technique and what problems warrant review.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-nasal-drops",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "The dispensary supplies nasal drops. The patient has previously used a metered spray.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 10
+      },
+      {
+        "source": "ospe4",
+        "page": 10
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "ent",
+      "routes",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "Demonstrate positioning and dropper technique in words.",
+        "marks": null
+      },
+      {
+        "prompt": "How would you minimise unwanted swallowing and systemic exposure?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-nasal-spray"
+    ]
+  },
+  {
+    "id": "ospe-depression-inventory",
+    "chapter": "psychiatry",
+    "kind": "ospe",
+    "prompt": "A patient with depression asks about fluoxetine and imipramine.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "antidepressants",
+      "selection",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "Define the therapeutic objective.",
+        "marks": null
+      },
+      {
+        "prompt": "Build a candidate drug inventory and compare the two named options for suitability.",
+        "marks": null
+      },
+      {
+        "prompt": "Outline warnings to discuss and reasons for early review.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-lithium-level",
+    "chapter": "psychiatry",
+    "kind": "ospe",
+    "prompt": "A patient taking lithium has a new plasma result, but the dose time is missing from the request.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 12
+      },
+      {
+        "source": "ospe4",
+        "page": 12
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "bipolar",
+      "monitoring",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "Explain why the time of the last dose and the treatment phase matter.",
+        "marks": null
+      },
+      {
+        "prompt": "List the checks needed to assess the result and the risks to discuss with the patient.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-controlled-release",
+    "chapter": "parkinson",
+    "kind": "ospe",
+    "prompt": "A patient with Parkinson disease brings a prescription for extended-release levodopa with carbidopa.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 13
+      },
+      {
+        "source": "ospe3",
+        "page": 14
+      },
+      {
+        "source": "ospe4",
+        "page": 13
+      },
+      {
+        "source": "ospe4",
+        "page": 14
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "dopamine",
+      "adjuncts",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "Explain the purpose of each ingredient.",
+        "marks": null
+      },
+      {
+        "prompt": "State the route and describe what to check before changing the dosage form.",
+        "marks": null
+      },
+      {
+        "prompt": "What changes in movement or adverse effects would you ask about at follow-up?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-status-kit",
+    "chapter": "seizures",
+    "kind": "ospe",
+    "prompt": "Review an emergency tray containing phenytoin, fosphenytoin and phenobarbital.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "status",
+      "antiepileptics",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "Where could each fit in the management of convulsive status epilepticus?",
+        "marks": null
+      },
+      {
+        "prompt": "Compare administration precautions and monitoring requirements.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-analgesia-routes",
+    "chapter": "anaesthesia",
+    "kind": "ospe",
+    "prompt": "The same patient has separate morphine orders for oral and epidural administration.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "opioids",
+      "routes",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "What would you check on the prescription and product labels before either order could be used?",
+        "marks": null
+      },
+      {
+        "prompt": "How would you monitor benefit and recognise important toxicity?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-scabies-review",
+    "chapter": "skin",
+    "kind": "ospe",
+    "prompt": "A patient reports persistent itching after topical treatment for scabies.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 1
+      },
+      {
+        "source": "ospe3",
+        "page": 6
+      },
+      {
+        "source": "ospe4",
+        "page": 1
+      },
+      {
+        "source": "ospe4",
+        "page": 6
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "scabies",
+      "counselling",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "Review application technique, contact history and the timing of symptoms.",
+        "marks": null
+      },
+      {
+        "prompt": "What would you check before attributing persistence to treatment failure?",
+        "marks": null
+      },
+      {
+        "prompt": "Explain what follow-up and referral advice you would give.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-shared-itch"
+    ]
+  },
+  {
+    "id": "ospe-atropine-monitor",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "The emergency team is reviewing atropine and pralidoxime in suspected organophosphate poisoning.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "poisoning",
+      "antimuscarinics",
+      "atropine",
+      "monitoring"
+    ],
+    "tasks": [
+      {
+        "prompt": "Distinguish the targets of these drugs.",
+        "marks": null
+      },
+      {
+        "prompt": "Design an observation chart to assess the response to atropine and detect toxicity.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain which signs would make you reassess neuromuscular function.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-cholinesterase"
+    ]
+  },
+  {
+    "id": "ospe-p-drug-prescription",
+    "chapter": "safety",
+    "kind": "ospe",
+    "prompt": "An adult has a confirmed first episode of uncomplicated scabies. No medicine has yet been selected.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 1
+      },
+      {
+        "source": "ospe3",
+        "page": 5
+      },
+      {
+        "source": "ospe3",
+        "page": 6
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 1
+      },
+      {
+        "source": "ospe4",
+        "page": 5
+      },
+      {
+        "source": "ospe4",
+        "page": 6
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "prescribing",
+      "counselling",
+      "selection",
+      "scabies"
+    ],
+    "tasks": [
+      {
+        "prompt": "Compare two topical candidates for efficacy, safety, suitability and cost. What patient details might change your choice?",
+        "marks": null
+      },
+      {
+        "prompt": "Write a complete simulated prescription for your chosen P-drug.",
+        "marks": null
+      },
+      {
+        "prompt": "Explain precautions and arrange a review.",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-shared-itch"
+    ]
+  },
+  {
+    "id": "ospe-child-eye",
+    "chapter": "autonomic",
+    "kind": "ospe",
+    "prompt": "A parent is unsure how to instil prescribed eye drops in a child who resists treatment.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 11
+      },
+      {
+        "source": "ospe4",
+        "page": 11
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "ocular",
+      "routes",
+      "counselling"
+    ],
+    "tasks": [
+      {
+        "prompt": "Demonstrate the technique in words.",
+        "marks": null
+      },
+      {
+        "prompt": "Discuss contamination and inadvertent systemic exposure.",
+        "marks": null
+      },
+      {
+        "prompt": "What would you confirm if a second eye preparation were also prescribed?",
+        "marks": null
+      }
+    ],
+    "exhibitRequired": false,
+    "exhibit": null,
+    "relatedIds": [
+      "ospe-latanoprost"
+    ]
+  },
+  {
+    "id": "ospe-methanol",
+    "chapter": "metabolism",
+    "kind": "case",
+    "prompt": "Two patients develop blurred vision after sharing a drink suspected of containing methanol. The emergency team discusses ethanol and fomepizole.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "metabolism",
+      "alcohol",
+      "toxicity"
+    ],
+    "tasks": [
+      {
+        "prompt": "Compare the effects of these agents on methanol metabolism.",
+        "marks": null
+      },
+      {
+        "prompt": "What further information would you need to assess severity and monitor the response?",
+        "marks": null
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-paracetamol",
+    "chapter": "anaesthesia",
+    "kind": "case",
+    "prompt": "A patient reports taking too many paracetamol tablets but cannot give a reliable time of ingestion.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 12
+      },
+      {
+        "source": "ospe3",
+        "page": 15
+      },
+      {
+        "source": "ospe4",
+        "page": 12
+      },
+      {
+        "source": "ospe4",
+        "page": 15
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "nonopioids",
+      "toxicity",
+      "metabolism"
+    ],
+    "tasks": [
+      {
+        "prompt": "How does uncertain timing affect interpretation of a plasma measurement?",
+        "marks": null
+      },
+      {
+        "prompt": "Discuss the rationale and possible routes for N-acetylcysteine.",
+        "marks": null
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-folate-targets",
+    "chapter": "antibiotics",
+    "kind": "viva",
+    "prompt": "Which enzyme does each component of co-trimoxazole affect, and which routes of administration are available?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 13
+      },
+      {
+        "source": "ospe4",
+        "page": 13
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "sulfonamides",
+      "routes"
+    ],
+    "relatedIds": [
+      "ospe-co-trimoxazole"
+    ]
+  },
+  {
+    "id": "ospe-combination-scope",
+    "chapter": "antibiotics",
+    "kind": "viva",
+    "prompt": "Under what circumstances might clavulanate fail to restore amoxicillin activity?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 14
+      },
+      {
+        "source": "ospe4",
+        "page": 14
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "penicillins",
+      "stewardship"
+    ],
+    "relatedIds": [
+      "ospe-co-amoxiclav"
+    ]
+  },
+  {
+    "id": "ospe-antimalarial-pairs",
+    "chapter": "chemotherapy",
+    "kind": "viva",
+    "prompt": "Which other artemisinin combinations can you name, and why must their suitability be checked locally?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 14
+      },
+      {
+        "source": "ospe4",
+        "page": 14
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "malaria"
+    ],
+    "relatedIds": [
+      "ospe-malaria-inventory"
+    ]
+  },
+  {
+    "id": "ospe-adherence-stages",
+    "chapter": "safety",
+    "kind": "viva",
+    "prompt": "How would you distinguish failure to start treatment, irregular use and stopping treatment early?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 5
+      },
+      {
+        "source": "ospe4",
+        "page": 5
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "counselling",
+      "prescribing"
+    ],
+    "relatedIds": [
+      "ospe-adherence-review"
+    ]
+  },
+  {
+    "id": "ospe-modified-release",
+    "chapter": "kinetics",
+    "kind": "viva",
+    "prompt": "How does an enteric coating differ from a sustained-release mechanism? Give a product example for each.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 8
+      },
+      {
+        "source": "ospe3",
+        "page": 9
+      },
+      {
+        "source": "ospe4",
+        "page": 8
+      },
+      {
+        "source": "ospe4",
+        "page": 9
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "routes",
+      "disposition"
+    ],
+    "relatedIds": [
+      "ospe-release-labels"
+    ]
+  },
+  {
+    "id": "ospe-activity-level",
+    "chapter": "kinetics",
+    "kind": "viva",
+    "prompt": "Why must the laboratory method and units be checked before comparing cholinesterase activity with a reference interval?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 12
+      },
+      {
+        "source": "ospe4",
+        "page": 12
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "monitoring",
+      "poisoning"
+    ],
+    "relatedIds": [
+      "ospe-cholinesterase"
+    ]
+  },
+  {
+    "id": "ospe-induction-monitoring",
+    "chapter": "metabolism",
+    "kind": "viva",
+    "prompt": "How might concurrent phenobarbital complicate interpretation of serial carbamazepine levels?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 3
+      },
+      {
+        "source": "ospe3",
+        "page": 4
+      },
+      {
+        "source": "ospe4",
+        "page": 3
+      },
+      {
+        "source": "ospe4",
+        "page": 4
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "metabolism",
+      "interactions",
+      "antiepileptics"
+    ],
+    "relatedIds": [
+      "ospe-autoinduction"
+    ]
+  },
+  {
+    "id": "ospe-antagonist-duration",
+    "chapter": "targets",
+    "kind": "viva",
+    "prompt": "Why might respiratory depression recur after an initial response to naloxone?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "receptors",
+      "response",
+      "opioids"
+    ],
+    "relatedIds": [
+      "ospe-receptor-antagonism"
+    ]
+  },
+  {
+    "id": "ospe-antagonist-comparison",
+    "chapter": "targets",
+    "kind": "viva",
+    "prompt": "Compare the targets of naloxone and flumazenil. What history would affect the safety of flumazenil?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "receptors",
+      "hypnotics"
+    ],
+    "relatedIds": [
+      "ospe-receptor-antagonism"
+    ]
+  },
+  {
+    "id": "ospe-gout-referral",
+    "chapter": "arthritis",
+    "kind": "viva",
+    "prompt": "Which features of a painful swollen joint should prompt reassessment of a presumptive gout diagnosis?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 7
+      },
+      {
+        "source": "ospe4",
+        "page": 7
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "gout"
+    ],
+    "relatedIds": [
+      "ospe-gout-inventory"
+    ]
+  },
+  {
+    "id": "ospe-arthritis-monitoring",
+    "chapter": "arthritis",
+    "kind": "viva",
+    "prompt": "How do the pretreatment checks for methotrexate and etanercept differ?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 7
+      },
+      {
+        "source": "ospe4",
+        "page": 7
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "dmards"
+    ],
+    "relatedIds": [
+      "ospe-arthritis-review"
+    ]
+  },
+  {
+    "id": "ospe-blockade-recovery",
+    "chapter": "blockers",
+    "kind": "viva",
+    "prompt": "What distinguishes recovery of muscle strength from recovery of consciousness after pancuronium?",
+    "refs": [
+      {
+        "source": "master",
+        "record": "Q395"
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "pancuronium",
+      "reversal",
+      "blockade"
+    ],
+    "relatedIds": [
+      "ospe-reversal-check"
+    ]
+  },
+  {
+    "id": "ospe-topical-warning",
+    "chapter": "skin",
+    "kind": "viva",
+    "prompt": "How might age and skin condition affect the choice of a topical scabicide?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 1
+      },
+      {
+        "source": "ospe3",
+        "page": 6
+      },
+      {
+        "source": "ospe4",
+        "page": 1
+      },
+      {
+        "source": "ospe4",
+        "page": 6
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "scabies",
+      "counselling"
+    ],
+    "relatedIds": [
+      "ospe-scabies-review"
+    ]
+  },
+  {
+    "id": "ospe-vertigo",
+    "chapter": "autonomic",
+    "kind": "viva",
+    "prompt": "Compare cinnarizine and flunarizine by drug class, clinical role and a precaution relevant to prolonged use.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "ent",
+      "antihistamines"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-recovery",
+    "chapter": "autonomic",
+    "kind": "viva",
+    "prompt": "What evidence of excessive atropine effect could complicate the assessment of a poisoned patient?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "poisoning",
+      "atropine"
+    ],
+    "relatedIds": [
+      "ospe-atropine-monitor"
+    ]
+  },
+  {
+    "id": "ospe-vasoactive-agents",
+    "chapter": "autonomic",
+    "kind": "viva",
+    "prompt": "How do the receptor profiles of adrenaline, noradrenaline and dopamine affect their haemodynamic actions?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 16
+      },
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 16
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "adrenergic"
+    ],
+    "relatedIds": [
+      "ospe-adrenaline"
+    ]
+  },
+  {
+    "id": "ospe-mood-mechanism",
+    "chapter": "psychiatry",
+    "kind": "viva",
+    "prompt": "Contrast amitriptyline, escitalopram and bupropion by mechanism and a distinguishing adverse effect.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "antidepressants"
+    ],
+    "relatedIds": [
+      "ospe-depression-inventory"
+    ]
+  },
+  {
+    "id": "ospe-attention",
+    "chapter": "psychiatry",
+    "kind": "viva",
+    "prompt": "How does the transporter selectivity of atomoxetine differ from that of fluoxetine, and how do their indications differ?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "antidepressants",
+      "receptors"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-psychosis-cards",
+    "chapter": "psychiatry",
+    "kind": "viva",
+    "prompt": "Classify haloperidol, aripiprazole and clozapine. Which adverse effect would you monitor most closely with each?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe3",
+        "page": 20
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 20
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "antipsychotics"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-benzodiazepines",
+    "chapter": "psychiatry",
+    "kind": "viva",
+    "prompt": "What do alprazolam and diazepam have in common, and how could their durations of action affect withdrawal?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "anxiety",
+      "hypnotics",
+      "dependence"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-anaesthetic-route",
+    "chapter": "anaesthesia",
+    "kind": "viva",
+    "prompt": "How do ketamine and isoflurane differ in route, state of anaesthesia and immediate monitoring needs?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "general",
+      "routes"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-codeine",
+    "chapter": "anaesthesia",
+    "kind": "viva",
+    "prompt": "Compare codeine and morphine by class and explain why codeine responses can vary between patients.",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "opioids",
+      "genetics"
+    ],
+    "relatedIds": [
+      "ospe-analgesia-routes"
+    ]
+  },
+  {
+    "id": "ospe-adsorbent",
+    "chapter": "safety",
+    "kind": "viva",
+    "prompt": "What factors determine whether activated charcoal can be considered after an oral overdose?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 17
+      },
+      {
+        "source": "ospe4",
+        "page": 17
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "toxicity",
+      "routes"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ospe-levodopa",
+    "chapter": "parkinson",
+    "kind": "viva",
+    "prompt": "Which unwanted effects of levodopa may change when carbidopa is added, and which may persist?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 13
+      },
+      {
+        "source": "ospe4",
+        "page": 13
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "dopamine",
+      "adjuncts",
+      "reactions"
+    ],
+    "relatedIds": [
+      "ospe-controlled-release"
+    ]
+  },
+  {
+    "id": "ospe-antiepileptic-levels",
+    "chapter": "seizures",
+    "kind": "viva",
+    "prompt": "How would you compare trough carbamazepine and phenytoin concentrations with their respective therapeutic ranges?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 3
+      },
+      {
+        "source": "ospe3",
+        "page": 4
+      },
+      {
+        "source": "ospe3",
+        "page": 12
+      },
+      {
+        "source": "ospe4",
+        "page": 3
+      },
+      {
+        "source": "ospe4",
+        "page": 4
+      },
+      {
+        "source": "ospe4",
+        "page": 12
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "antiepileptics",
+      "monitoring"
+    ],
+    "relatedIds": [
+      "ospe-drug-level"
+    ]
+  },
+  {
+    "id": "ospe-gabapentin",
+    "chapter": "seizures",
+    "kind": "viva",
+    "prompt": "How would you distinguish gabapentin from carbamazepine by mechanism and clinical use?",
+    "refs": [
+      {
+        "source": "ospe3",
+        "page": 18
+      },
+      {
+        "source": "ospe3",
+        "page": 19
+      },
+      {
+        "source": "ospe4",
+        "page": 18
+      },
+      {
+        "source": "ospe4",
+        "page": 19
+      }
+    ],
+    "origin": "original",
+    "topics": [
+      "antiepileptics"
+    ],
+    "relatedIds": [
+      "ospe-epilepsy-choice"
+    ]
   }
 ]
