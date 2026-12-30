@@ -1,0 +1,191 @@
+sources
+Pharmacology links a substance to its effects in living systems.
+Identify the active ingredient separately from its formulation and brand.
+Explain each source with an example and a manufacturing consequence.
+Origin|Digoxin comes from foxglove, heparin can be isolated from porcine intestinal tissue, and penicillin was discovered in mould. Fermentation lets manufacturers grow a producing organism under controlled conditions and purify its product.
+Semisynthesis|Amoxicillin retains a penicillin nucleus derived from fermentation. Chemists attach a different side chain, changing properties such as antibacterial spectrum. A semisynthetic medicine therefore combines a biological starting material with chemical modification.
+Reading a label|The generic name identifies the active substance. Strength tells you how much is present per unit. Excipients help determine stability and release. Two tablets containing the same mass of active ingredient may release it at different rates.
+
+routes
+Choose the target site, desired onset and duration before choosing a route.
+Bioavailability (F) measures the fraction reaching systemic circulation unchanged.
+Bypassing the gut can prevent degradation and reduce first-pass loss.
+First-pass reasoning|A drug can cross the intestinal wall yet have low systemic availability. If 80% enters portal blood and the liver extracts half on the first pass, only 40% of the original dose reaches systemic blood unchanged.
+Speed versus persistence|A soluble IV preparation reaches blood immediately. A poorly soluble IM suspension dissolves gradually at the injection site. The slow release can prolong action even when the circulating drug itself is cleared quickly.
+Local delivery|An inhaler deposits drug on airway surfaces, limiting the amount needed for bronchodilation. Poor coordination sends more into the mouth and less into the lungs. Technique can therefore explain an apparently ineffective medicine.
+
+disposition
+Volume of distribution (Vd) links drug amount to plasma concentration.
+Clearance (CL) measures the volume of plasma cleared per unit time.
+For linear one-compartment kinetics, half-life equals 0.693 × Vd ÷ CL.
+Apparent volume|If 500 mg in the body gives a plasma concentration of 5 mg/L, Vd is 100 L. This calculated volume can exceed body water because tissue binding leaves little drug measurable in plasma.
+Predict accumulation|Halving clearance at unchanged Vd doubles the half-life. With linear kinetics and an unchanged input rate, average steady-state concentration also doubles. The initial loading requirement can stay the same while the maintenance requirement falls.
+Approach to steady state|With constant input from zero, each half-life closes half the remaining gap. Concentration reaches 50%, 75%, 87.5% and about 94% of its plateau after successive half-lives. Saturable elimination invalidates this simple prediction.
+
+monitoring
+Use a concentration when it can change a treatment decision.
+Interpret the result against the time of sampling and the clinical picture.
+Free drug can rise while total concentration appears reassuring.
+When a level helps|A useful assay measures exposure that predicts benefit or harm better than dose alone. Routine levels add little when the effect is easily measured directly, as with blood pressure during ordinary antihypertensive therapy.
+Sampling error|A sample taken during early distribution may overstate the concentration after equilibration. Digoxin enters tissues slowly, so a sample shortly after ingestion can appear misleadingly high. Check the assay’s recommended sampling window before interpreting it.
+Binding example|Phenytoin binds extensively to albumin. With low albumin, a greater fraction circulates unbound. A low total concentration can coexist with ataxia and nystagmus. A directly measured free concentration can clarify the discrepancy.
+
+metabolism
+Biotransformation may terminate action, activate a precursor or generate toxicity.
+Many oxidative reactions use CYP enzymes in smooth endoplasmic reticulum.
+Predict an interaction by tracing which molecule produces the effect.
+Microsomal oxidation|A CYP enzyme receives electrons from NADPH through a reductase. In a typical hydroxylation, one oxygen atom enters the substrate while the other forms water. The exposed hydroxyl group can then accept a conjugate.
+Beyond the microsome|Plasma esterases can hydrolyse drugs before hepatic metabolism. Cytosolic enzymes carry out many conjugations. Glucuronidation is an important exception because its transferases reside in the endoplasmic reticulum.
+Time course|Induction often requires synthesis of additional enzyme protein. Its effects build gradually and can persist after withdrawal while protein is degraded. Consequently, the concentration of an active substrate may rise several days after its inducer is stopped.
+
+interactions
+Locate the interaction before administration, during disposition or at the site of effect.
+Predict the direction of change in exposure and clinical effect separately.
+Stopping an interacting medicine can be as important as starting one.
+Warfarin example|S-warfarin is cleared largely through CYP2C9. Inhibition by fluconazole can increase anticoagulation and raise the INR. The clinical effect evolves as existing clotting factors disappear, so the first measurement may miss the full change.
+Different mechanism|An NSAID can damage gastric mucosa and impair platelet function. Bleeding risk with warfarin can therefore rise even if the INR stays unchanged. INR reflects coagulation factor activity and cannot capture every cause of bleeding.
+Useful interaction|Probenecid competes for proximal tubular secretion of penicillin. Less penicillin enters urine by this route, prolonging systemic exposure. This example shows how a predictable interaction can sometimes be used intentionally.
+
+receptors
+Affinity describes binding. Efficacy describes the capacity to generate a response.
+A receptor couples molecular recognition to a change in cell function.
+The signalling pathway helps predict onset and duration.
+Milliseconds|At a nicotinic acetylcholine receptor, agonist binding opens a cation channel. Inward current depolarises the motor end plate. The receptor and ion channel belong to the same molecular complex, allowing a rapid response.
+Seconds to minutes|A β₂ receptor activates Gs, which stimulates adenylyl cyclase and increases cyclic AMP. Downstream signalling promotes airway smooth muscle relaxation. By contrast, the insulin receptor uses intrinsic tyrosine kinase activity to recruit intracellular signalling proteins.
+Hours and beyond|Glucocorticoids cross the cell membrane and bind intracellular receptors. The complex changes gene transcription. New protein synthesis helps explain why major anti-inflammatory effects develop gradually and can persist after plasma concentrations fall.
+
+response
+A graded curve measures response magnitude in one preparation.
+A quantal curve measures the fraction of a population reaching a defined endpoint.
+Compare EC₅₀ horizontally and maximal effect vertically on the same axes.
+Reading a graph|Suppose A reaches half its own maximum at 2 units and B at 10. A is five times as potent by EC₅₀. If B reaches a higher plateau, B still has greater maximal efficacy in that preparation.
+Partial agonism|A partial agonist can stimulate an unoccupied receptor population. In the presence of a full agonist, it competes for binding but produces less activation per occupied receptor. The overall response can fall.
+Therapeutic index|Divide the median toxic dose (TD₅₀) by the median effective dose (ED₅₀) for specified population endpoints. A ratio of 10 describes the separation of medians. Individual patients can still experience toxicity within the effective dose range.
+
+reactions
+An adverse event follows exposure. An adverse reaction implies suspected causation.
+Distinguish predictable toxicity from immune injury using timing and phenotype.
+Anaphylaxis can present with airway compromise or shock even without a rash.
+Immediate reactions|In IgE-mediated allergy, antigen cross-links IgE on mast cells. Released mediators produce wheeze, urticaria, vasodilation and capillary leak. Suspected anaphylaxis requires emergency care and prompt intramuscular adrenaline. Antihistamines cannot reverse shock.
+Other immune patterns|Type II reactions involve antibodies against cell-associated antigens (immune haemolysis). Type III reactions involve immune complexes (serum sickness). Type IV reactions involve T cells (contact dermatitis). These mechanisms help explain why reactions can first appear days after exposure.
+Causality|Improvement after withdrawal supports a drug cause, although spontaneous recovery can mimic it. Review previous exposures, competing illnesses and other medicines. A deliberate repeat exposure after a severe reaction can be dangerous.
+
+toxicity
+Stabilisation takes priority over identifying the poison.
+A toxidrome is a pattern of findings that suggests a shared mechanism.
+Early absence of symptoms can conceal evolving organ injury.
+Pattern recognition|Both sympathomimetic and antimuscarinic poisoning can cause agitation, dilated pupils and tachycardia. Sweating favours sympathomimetic excess. Dry skin, reduced bowel sounds and urinary retention favour muscarinic blockade. Mixed exposures can blur these patterns.
+Antidote logic|Acetylcysteine helps restore glutathione after paracetamol overdose, limiting injury from its reactive metabolite. Fomepizole inhibits alcohol dehydrogenase, slowing conversion of methanol or ethylene glycol into toxic metabolites. One supports detoxification while the other blocks toxic activation.
+Limits of charcoal|Activated charcoal adsorbs selected substances still in the gut. It binds alcohols, iron and lithium poorly. Aspiration can cause serious harm, so use depends on substance, timing and airway safety under specialist guidance.
+
+genetics
+Inherited variation can affect drug clearance, activation or tissue vulnerability.
+Low enzyme activity has different consequences for active drugs and prodrugs.
+Genotype is one predictor alongside organ function and interacting medicines.
+Opposite predictions|A CYP2D6 poor metaboliser produces little morphine from codeine and may obtain inadequate analgesia. An ultrarapid metaboliser can generate high morphine concentrations and develop respiratory depression. A strong enzyme inhibitor can reduce activation even with a normal genotype.
+Red cell vulnerability|G6PD generates NADPH needed to maintain reduced glutathione. Oxidant stress can therefore damage haemoglobin and red cell membranes in deficient individuals. Dark urine, pallor and jaundice suggest haemolysis after a trigger.
+Testing pitfall|During acute haemolysis, the most vulnerable older cells disappear first. Remaining young red cells have higher enzyme activity and can give a deceptively normal G6PD result. Repeat assessment after recovery may be needed.
+
+dependence
+Tolerance can reflect faster clearance or weaker target response.
+Physical dependence becomes evident when exposure falls abruptly.
+Withdrawal symptoms often reveal the body’s compensatory response.
+Two mechanisms|Repeated enzyme induction can lower the concentration achieved by a fixed dose (pharmacokinetic tolerance). Receptor desensitisation can weaken the effect despite an unchanged concentration (pharmacodynamic tolerance). Measuring exposure helps separate these mechanisms.
+Rapid loss of response|Tachyphylaxis describes rapidly declining responses to repeated administration. Indirect sympathomimetics such as ephedrine release stored noradrenaline. Closely spaced doses can temporarily deplete the readily releasable pool, weakening the next response.
+Unequal adaptation|Tolerance to opioid analgesia may develop more readily than tolerance to constipation. After abstinence, tolerance to respiratory depression can diminish. Resuming a previously tolerated amount may then cause fatal respiratory depression, a key reason to address overdose prevention during recovery.
+
+essential
+An essential medicines list turns population health priorities into purchasing choices.
+Selection considers clinical benefit, preventable harm, feasibility and total cost.
+Promotional claims need a fair comparator and an absolute measure of benefit.
+From evidence to access|A medicine may perform well in trials yet require refrigeration or laboratory monitoring that a clinic cannot reliably provide. Selection should include the formulation, level of care and resources needed to deliver the expected benefit safely.
+Read the denominator|Imagine a one-year trial in which events fall from 4 in 100 to 3 in 100. A brochure may highlight a 25% relative reduction. The absolute reduction is one percentage point, equivalent to treating 100 similar people for one year to prevent one event on average.
+Audit the claim|Check whether the trial measured patient outcomes or a surrogate marker. Look for comparable doses, complete adverse event reporting and follow-up long enough to detect important harms.
+
+selection
+A personal drug is a preferred choice for a defined clinical problem.
+Compare drug classes first, then select a preparation and regimen.
+Verify that the choice still fits the individual before prescribing.
+Set the endpoint|For uncomplicated fever with distress, the immediate goal may be improved comfort and oral intake. Normalising every temperature reading is a poor substitute for assessing the underlying illness and checking for danger signs.
+Compare alternatives|Paracetamol provides analgesia and antipyresis with little anti-inflammatory activity. Ibuprofen adds anti-inflammatory action but raises gastrointestinal and renal concerns, especially with dehydration. The value of that additional action depends on the treatment objective.
+Recheck the choice|An apparently suitable paracetamol plan may duplicate a combination cold remedy. Review every active ingredient and relevant liver history. Agree on signs of improvement, when to reassess and which worsening symptoms should prompt earlier evaluation.
+
+prescribing
+Dose is the amount given each time. Strength describes the product supplied.
+Distinguish a weight-based daily total from a weight-based single dose.
+Make instructions understandable to the dispenser and the person taking the medicine.
+Calculation exercise|For a fictional liquid containing 100 mg in 5 mL, the concentration is 20 mg/mL. A prescribed 60 mg dose occupies 3 mL. Two doses daily for five days require 30 mL in total. Check by multiplying volume by concentration.
+Prevent decimal errors|Write 0.5 mg because the decimal point in .5 mg can be missed. Write 5 mg because 5.0 mg can be misread as 50 mg. Write micrograms in full to prevent confusion with milligrams.
+Pregnancy review|Establish gestational age and treatment urgency. Exposure during organ formation can affect structure, while later exposure may alter growth or neonatal adaptation. Check medicine-specific evidence and the consequences of leaving maternal disease untreated.
+
+counselling
+Start by asking what the person already understands and what worries them.
+Use familiar terms and connect each instruction to a daily activity.
+Confirm understanding with teach-back and practical demonstration.
+Explain the benefit|A preventive medicine may have no immediately perceptible effect. Explain how progress will be measured and when it will be reviewed. Ask about practical barriers such as shift work, cost, swallowing difficulty and access to refills.
+Demonstrate a skill|For a liquid medicine, show the dose mark on an oral syringe and ask the learner to draw up the intended volume. Check that the syringe scale matches the written instructions. Household teaspoons vary considerably in capacity.
+Close the visit|Ask, “How will you take this when you get home?” If the answer reveals confusion, explain it differently and check again. Provide a written plan distinguishing expected effects, problems needing review and emergencies such as sudden breathing difficulty.
+
+antimicrobials
+β-lactams weaken the cell wall. Polymyxins damage the membrane beneath it.
+Tetracyclines and aminoglycosides act on 30S. Macrolides and linezolid act on 50S.
+Bacteriostatic drugs inhibit growth. Bactericidal drugs kill susceptible bacteria under the conditions tested.
+Selective toxicity|Human cells lack peptidoglycan. Blocking its assembly weakens a growing bacterial wall while sparing that specific host target. Mycoplasma lacks a cell wall altogether, so a β-lactam has no useful target even at high exposure.
+Ribosome contrast|The bacterial 70S ribosome contains 30S and 50S subunits. Tetracyclines interrupt delivery of the next amino acid and usually arrest growth. Aminoglycosides distort decoding, producing abnormal proteins and contributing to bacterial killing despite acting on the same subunit.
+Read a culture result|The minimum inhibitory concentration (MIC) is the lowest tested concentration preventing visible growth under standard conditions. Demonstrating killing requires a separate viability assessment. Neither measurement alone establishes that adequate exposure will occur at the infected site.
+
+stewardship
+Empirical therapy targets likely pathogens while evidence is pending.
+Definitive therapy uses the organism, susceptibility result and clinical response.
+A new infection during treatment requires a fresh diagnosis.
+Selection pressure|Antibiotics suppress susceptible organisms and leave resistant populations with less competition. Exposure for a viral illness can therefore select resistant gut organisms without providing a corresponding benefit to the patient.
+Interpreting cultures|Bacteria in a sample can represent contamination, colonisation or invasive infection. A positive urine culture in a person without urinary symptoms often represents asymptomatic bacteriuria. Important exceptions where treatment may be indicated include pregnancy and selected invasive urological procedures.
+Failure analysis|Persistent fever despite an apparently active agent may reflect an undrained abscess, poor tissue penetration or an incorrect diagnosis. Recheck these possibilities before broadening treatment. New watery diarrhoea after antibiotic exposure raises a different question about C. difficile infection.
+
+sulfonamides
+Sulfonamides mimic PABA and interrupt bacterial folate synthesis.
+Trimethoprim limits regeneration of tetrahydrofolate at a later step.
+Sequential blockade restricts the supply of building blocks for DNA.
+Selective toxicity|Humans obtain folate from the diet and lack dihydropteroate synthase. Human cells do contain dihydrofolate reductase, but trimethoprim has much greater affinity for the bacterial enzyme. This selectivity becomes less protective at high exposure or with pre-existing folate deficiency.
+Why combine them|Sulfonamides reduce the supply of dihydrofolate while trimethoprim restricts use of what remains. The combination can produce greater inhibition than either component alone. Altered target enzymes or increased PABA production can weaken this effect.
+Potassium warning|Trimethoprim can reduce distal nephron sodium entry through epithelial sodium channels. The resulting fall in potassium secretion explains hyperkalaemia risk, especially with impaired renal function or another drug that promotes potassium retention.
+
+gram-negative
+Gram-negative activity requires entry across an outer membrane and survival inside it.
+Pseudomonas needs specific consideration when selecting empirical coverage.
+Aminoglycosides depend on energy-dependent entry and show concentration-dependent killing.
+Three barriers|A porin change reduces incoming drug, an efflux pump removes drug that enters, and a periplasmic β-lactamase can hydrolyse it before it reaches a penicillin-binding protein. Several barriers may operate in the same isolate.
+Aminoglycoside example|Gentamicin and amikacin bind the 30S subunit and promote misreading. Their polar structure limits oral absorption, and renal elimination makes accumulation likely when filtration declines. Monitoring is important because cochlear or vestibular injury can persist after treatment.
+Fluoroquinolone comparison|Ciprofloxacin inhibits bacterial DNA topoisomerases and has activity against some susceptible Pseudomonas isolates. Moxifloxacin lacks reliable antipseudomonal activity. Class membership alone cannot predict coverage, and resistance can emerge through target changes or efflux.
+
+penicillins
+The β-lactam ring reacts with enzymes that cross-link growing cell walls.
+Side chains influence acid stability, bacterial entry and susceptibility to hydrolysis.
+For penicillins, time above the MIC is a key predictor of activity.
+Structure and delivery|Penicillin G is acid labile, making oral exposure unreliable. Penicillin V has greater acid stability. Benzathine penicillin G forms a slowly absorbed intramuscular depot, giving prolonged low concentrations that are unsuitable for infections requiring high cerebrospinal fluid exposure.
+Resistance logic|A β-lactamase opens the ring before the drug reaches its target. Clavulanate can inhibit selected enzymes. An altered target such as PBP2a in MRSA still binds most β-lactams poorly even when hydrolysis is prevented.
+Allergy history|Ask how soon symptoms began and whether there were hives, breathing difficulty, blistering or organ injury. Isolated nausea suggests intolerance. An immediate systemic reaction or severe delayed skin reaction changes future antibiotic decisions substantially.
+
+cephalosporins
+Use generation to organise examples, then learn the exceptions by name.
+Access to the infected compartment matters as much as in-vitro activity.
+Check for intrinsic gaps such as Enterococcus and Listeria.
+Within one generation|Ceftriaxone and ceftazidime are both third-generation agents. Ceftriaxone is useful against susceptible pneumococci, whereas ceftazidime adds antipseudomonal activity and has weaker Gram-positive coverage. Substituting one for the other can leave the likely pathogen untreated.
+Meningitis reasoning|Inflammation increases penetration of selected drugs across the blood–brain barrier. Cefotaxime and ceftriaxone can attain useful cerebrospinal fluid levels against susceptible organisms. When Listeria is a concern, their intrinsic spectrum gap still requires separate consideration.
+Elimination and harm|Many cephalosporins rely heavily on renal clearance. Accumulated cefepime can cause confusion, myoclonus or seizures. Ceftriaxone also undergoes biliary excretion and can precipitate with calcium in bile, producing reversible sludge.
+
+tetracyclines
+Tetracyclines occupy the 30S A site and prevent addition of new amino acids.
+Intracellular distribution helps explain activity against rickettsiae and chlamydiae.
+Chelation links impaired gut absorption with deposition in mineralising tissues.
+Translation sequence|Normally a charged transfer RNA enters the acceptor site with its amino acid. Blocking that entry deprives the growing chain of its next residue. Translation pauses without the decoding errors characteristic of aminoglycosides.
+Resistance mechanisms|An efflux pump lowers the concentration reaching the ribosome. A ribosomal protection protein instead helps translation continue despite drug exposure. Both mechanisms reduce activity even when the organism possesses the usual 30S target.
+Choosing a member|Older tetracycline depends substantially on renal elimination. Doxycycline has significant intestinal elimination and is less prone to accumulation in renal impairment. When counselling, distinguish reduced absorption with mineral supplements from local oesophageal injury when a capsule lodges after swallowing.
+
+anaerobes
+Suspect anaerobes when infection follows mucosal disruption into poorly oxygenated tissue.
+Low oxygen favours metronidazole activation and limits aminoglycoside uptake.
+Abscess drainage can be decisive even when the organism is susceptible.
+Where to look|A perforated bowel can seed both facultative Gram-negative bacilli and obligate anaerobes such as Bacteroides fragilis. Tissue necrosis and reduced perfusion favour anaerobic growth. Gas or foul odour may provide clues, but their absence cannot exclude infection.
+Specimen quality|Deep aspirate or tissue collected with appropriate anaerobic transport preserves organisms vulnerable to oxygen. A superficial swab may capture colonising flora and miss the organisms driving a deep infection.
+Compare options|Metronidazole damages DNA after reductive activation. Clindamycin inhibits translation at 50S and covers some oral anaerobes, but resistance limits its reliability against B. fragilis. Its association with C. difficile colitis also matters when weighing alternatives.

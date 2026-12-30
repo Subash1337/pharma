@@ -1,0 +1,191 @@
+antivirals
+Aciclovir depends on a herpes enzyme for its first activation step.
+HIV reverse transcriptase makes DNA, integrase inserts it and protease enables maturation.
+A falling HIV RNA level indicates suppression. Latent infection can persist.
+Selective activation|In HSV-infected cells, viral thymidine kinase starts phosphorylation. The active triphosphate competes with dGTP and lacks the group needed to extend DNA. Loss of viral kinase activity can therefore confer resistance even when the polymerase remains susceptible.
+Two routes to one target|Lamivudine mimics a nucleoside and tenofovir a nucleotide. Their active forms interrupt DNA elongation. Efavirenz binds a separate pocket on HIV-1 reverse transcriptase and changes its shape without entering the DNA strand.
+Why combine drugs?|A resistant variant that survives one drug may still be susceptible to another. For example, dolutegravir plus two active nucleoside or nucleotide analogues puts pressure on two separate replication steps. Missed doses and interactions can undermine that protection.
+
+malaria
+Blood-stage parasites produce the fever and organ complications of falciparum malaria.
+Travel prophylaxis depends on destination, resistance and individual risk.
+Severe malaria requires urgent parenteral therapy even if the patient can swallow.
+Prevention window|Doxycycline chiefly suppresses blood stages, so protection must continue while parasites can still emerge from the liver after travel. Atovaquone–proguanil also acts on developing liver stages of falciparum and has a shorter post-travel course.
+Why pair drugs?|Artemisinin derivatives act rapidly but disappear rapidly. In artemether–lumefantrine, lumefantrine persists to clear residual parasites. Reduced susceptibility to the partner drug compromises cure even after an early improvement in fever.
+Recurrence vocabulary|Survival of the original blood infection causes recrudescence. A new mosquito inoculation causes reinfection. Relapse from dormant liver forms occurs in vivax and ovale malaria. Primaquine can cause oxidative haemolysis in G6PD deficiency, so radical cure requires assessment of enzyme activity.
+
+parasites
+Microfilariae circulate in blood while adult lymphatic filariae inhabit lymphatic vessels.
+Coexisting filarial infections can change the safety of population treatment.
+Visceral leishmaniasis involves macrophages in the spleen, liver and marrow.
+Transmission versus disability|Lowering circulating microfilariae reduces the chance that mosquitoes acquire the parasite. Established lymphatic damage can persist after parasite clearance. Skin care, management of secondary infection and lymphoedema care therefore address a separate source of morbidity.
+Inflammatory reactions|Rapid killing of microfilariae may provoke fever and itching. Diethylcarbamazine can provoke serious ocular inflammation in onchocerciasis. Heavy Loa loa microfilaraemia raises the risk of neurological complications with certain microfilaricides, including ivermectin.
+Why a liposomal drug?|The macrophage system takes up lipid particles, helping deliver amphotericin B to infected tissues. The drug binds parasite membrane sterols. Liposomal delivery reduces renal exposure compared with conventional amphotericin, yet potassium loss and kidney injury remain possible.
+
+cancer
+S-phase cells are particularly vulnerable to depletion of DNA precursors.
+Folinic acid bypasses the enzyme blocked by methotrexate.
+Delayed renal clearance prolongs exposure and can turn a planned course into severe toxicity.
+Tissues at risk|Marrow progenitors and intestinal crypt cells also divide rapidly. Damage explains the combination of infection risk from neutropenia, bleeding from thrombocytopenia and painful mucosal ulceration. Different cell turnover times mean these effects may emerge after the infusion ends.
+A cycle of toxicity|Methotrexate and its metabolites can precipitate in acidic urine. Tubular injury impairs drug elimination, which increases systemic exposure and further injury. Rising creatinine and a concentration above the expected time curve are therefore linked warning signs.
+Match protection to injury|Leucovorin restores usable folates during methotrexate rescue. Mesna instead supplies a sulfhydryl group that binds the reactive metabolite acrolein in urine during ifosfamide treatment. Each protects against a particular mechanism of injury.
+
+immunosuppression
+Ciclosporin and tacrolimus both reduce production of IL-2.
+Sirolimus interferes with the proliferative response to IL-2.
+Rising creatinine in a transplant recipient requires assessment for both drug toxicity and rejection.
+Follow the signal|T-cell receptor activation raises intracellular calcium. Calcineurin then removes phosphate from NFAT, allowing this transcription factor to enter the nucleus. The ciclosporin–cyclophilin complex interrupts that step and reduces cytokine transcription.
+Compare binding partners|Tacrolimus binds FKBP12 to inhibit calcineurin. Sirolimus binds the same intracellular protein but the complex inhibits mTOR instead. The shared binding partner alone cannot predict which stage of T-cell activation the drug affects.
+Predict an interaction|Clarithromycin inhibits CYP3A and can raise ciclosporin exposure, worsening renal vasoconstriction and hypertension. Rifampicin induces metabolism and can reduce immunosuppression. Changes in concurrent treatment warrant specialist review of concentrations and graft function.
+
+nsaids
+Prostaglandins sensitise pain endings and help maintain renal and gastric protection.
+Aspirin’s platelet effect persists for the life of the affected platelet.
+COX-2 selectivity reduces some gastrointestinal toxicity while renal and vascular risks remain.
+Why inflamed tissue hurts|PGE₂ lowers the activation threshold of peripheral pain fibres. Suppressing its synthesis reduces the exaggerated response to pressure or movement. This explains why an NSAID can ease a swollen joint without correcting the underlying autoimmune process.
+Predict kidney injury|During volume depletion, local prostaglandins help dilate the afferent arteriole. NSAID exposure removes this support. A diuretic can worsen volume depletion and an ACE inhibitor can lower efferent resistance, further reducing glomerular filtration pressure.
+Explain ulceration|Loss of mucosal prostaglandins reduces mucus, bicarbonate and blood flow. Aspirin also impairs platelet aggregation, so an existing lesion can bleed more readily. Taking tablets with food may ease dyspepsia but cannot eliminate ulcer risk.
+
+gout
+Treat the painful inflammatory flare and the underlying urate excess as separate problems.
+Colchicine reduces neutrophil activity without lowering serum urate.
+A normal serum urate during a flare cannot exclude gout.
+From crystal to pain|Macrophages ingest monosodium urate crystals, activating the inflammasome and releasing IL-1β. Recruited neutrophils amplify swelling and tenderness. Colchicine disrupts microtubule assembly, impairing the migration and activity of these inflammatory cells.
+Why prevention takes time|Xanthine oxidase normally converts hypoxanthine to xanthine and then to uric acid. Inhibiting this enzyme lowers new urate production. Existing deposits dissolve slowly and early mobilisation can trigger flares, explaining temporary anti-inflammatory prophylaxis when starting urate lowering.
+Interaction to remember|Xanthine oxidase also inactivates mercaptopurine, an active product of azathioprine. Combining these medicines with a xanthine oxidase inhibitor can cause profound marrow suppression. Check for thiopurines before selecting preventive therapy.
+
+dmards
+Persistent synovitis can damage cartilage and bone despite adequate pain relief.
+Methotrexate for rheumatoid arthritis is generally taken once weekly.
+The target of treatment is remission or low disease activity, assessed repeatedly.
+Bridge versus maintenance|Glucocorticoids can quickly suppress swollen joints while a conventional disease-modifying drug takes effect. Prolonged glucocorticoid exposure increases infection, osteoporosis and metabolic risk. Joint counts, function and inflammatory markers help judge response beyond the immediate change in pain.
+Weekly dosing safety|Specify a single day of the week. New mouth ulcers, bruising or fever may signal methotrexate toxicity. Impaired renal clearance or additional antifolate exposure from trimethoprim can increase risk even at previously tolerated doses.
+Why screen for tuberculosis?|TNF helps maintain granulomas containing mycobacteria. Blocking it can release this restraint and allow latent infection to reactivate. A negative symptom history alone cannot rule out latent infection before starting a TNF inhibitor.
+
+blockade
+An agonist and an antagonist can both produce flaccid paralysis by different mechanisms.
+Train-of-four fade suggests competitive blockade or a phase II depolarising block.
+A paralysed patient may be fully conscious and able to feel pain.
+Normal transmission|Acetylcholine briefly opens nicotinic channels at the motor end plate. The resulting local potential recruits voltage-gated sodium channels to start a muscle action potential. Rapid acetylcholine hydrolysis allows the membrane to reset for the next impulse.
+Two ways to fail|Rocuronium reduces the number of available receptors so the potential may never reach threshold. Succinylcholine initially reaches threshold, but sustained depolarisation prevents sodium channels recovering from inactivation. This explains the initial visible twitching with succinylcholine.
+Locate the effect|Baclofen reduces spinal excitatory transmission and can ease spasticity. Dantrolene acts beyond the neuromuscular junction, reducing calcium release inside the muscle fibre. Neither mechanism depends on competing for the end-plate receptor.
+
+succinylcholine
+A brief depolarising block can become prolonged when plasma enzyme activity is low.
+Established denervation or major burns can greatly increase potassium release.
+Ventilation and adequate anaesthesia must continue throughout unexpected paralysis.
+Two different enzymes|Junctional acetylcholinesterase rapidly removes acetylcholine but poorly hydrolyses succinylcholine. The drug diffuses away from the junction and is broken down by plasma butyrylcholinesterase. An inherited enzyme variant may first become apparent as prolonged apnoea after anaesthesia.
+Interpreting a dibucaine number|Dibucaine inhibits typical plasma cholinesterase strongly. A low percentage of inhibition suggests an atypical enzyme. Measuring total enzyme activity separately helps distinguish altered enzyme quality from a reduced quantity of normal enzyme.
+Potassium versus heat|Depolarisation permits potassium efflux through many extra receptors after denervation. Malignant hyperthermia has a different mechanism involving uncontrolled muscle calcium release. Rising expired carbon dioxide and rigidity can precede marked fever during this anaesthetic emergency.
+
+pancuronium
+Pancuronium blocks muscle nicotinic receptors without activating them.
+Long duration and renal elimination make residual paralysis a concern.
+Cardiac vagal blockade can increase heart rate during anaesthesia.
+From receptor to twitch|A normal motor impulse releases more acetylcholine than is usually needed for contraction. As pancuronium occupies increasing numbers of receptors, this safety margin shrinks. Eventually the local depolarisation cannot initiate a propagated muscle action potential.
+Compare aminosteroids|Pancuronium acts for longer and has more prominent vagolytic effects than vecuronium. Rocuronium has a comparatively fast onset. These differences influence the choice of agent when rapid airway control, stable heart rate or predictable recovery is important.
+Why weakness can persist|Renal impairment slows elimination. Magnesium and aminoglycosides can also reduce acetylcholine release and intensify weakness. Visible breathing may return before pharyngeal strength, so unaided respiratory movement alone cannot establish safe recovery.
+
+reversal
+Neostigmine raises junctional acetylcholine and requires some spontaneous recovery.
+Glycopyrrolate limits unwanted muscarinic stimulation during reversal.
+A quantitative train-of-four ratio of at least 0.9 is a recovery criterion.
+Read the trace|Four stimuli are delivered to a peripheral motor nerve. Compare the fourth twitch amplitude with the first. Four visible twitches can still conceal significant residual block, for example when the fourth response is only 60% as strong as the first.
+Why reversal has a ceiling|Once acetylcholinesterase is extensively inhibited, further neostigmine provides little extra acetylcholine. In deep competitive block too few receptors are available. In phase I depolarising block, more agonist activity can sustain the problem.
+A different strategy|Sugammadex encapsulates free rocuronium or vecuronium in plasma. This favours movement of blocker away from the junction without raising acetylcholine. Its specificity explains why the same approach does not reverse atracurium or succinylcholine.
+
+myasthenia
+Fatigable weakness reflects impaired transmission at the motor end plate.
+Pyridostigmine improves transmission while immune therapy addresses ongoing injury.
+New difficulty swallowing, weak cough or breathlessness may signal impending crisis.
+Why repetition matters|In common antibody-positive disease, fewer functional acetylcholine receptors remain and junctional folds are damaged. The normal decline in transmitter release during repeated activity can then drop some end-plate potentials below threshold. Ptosis may worsen during sustained upward gaze.
+Two causes of worsening weakness|Disease progression and excessive cholinesterase inhibition can both impair strength. Profuse salivation, diarrhoea, small pupils and fasciculations suggest cholinergic excess. Respiratory deterioration needs urgent assessment before changing medication.
+Match treatment to timing|Plasma exchange removes circulating pathogenic antibodies. IV immunoglobulin modifies immune activity. Both can act faster than maintenance agents such as azathioprine. Their benefit is temporary, so longer-term disease control remains a separate goal.
+
+antihistamines
+H1 signalling contributes to the wheal, flare and itch of urticaria.
+Brain penetration predicts much of the difference in sedation between agents.
+Anaphylaxis with breathing or circulatory compromise requires immediate IM adrenaline.
+Explain the skin response|Histamine increases permeability of small venules, allowing plasma to enter tissue and form the raised wheal. Vasodilation and sensory nerve reflexes contribute to surrounding redness. Stimulation of sensory endings produces itch.
+Inverse agonism|H1 receptors can signal spontaneously. An inverse agonist favours their inactive state. It can reduce responses to released histamine while other mediators, such as leukotrienes, continue to act. This helps explain incomplete relief of nasal obstruction.
+Choosing by task|Promethazine enters the brain and dampens vestibular signals, which can help motion sickness but impairs alertness. Fexofenadine has little central activity and better suits daytime allergy. Older adults are especially vulnerable to confusion and falls with sedating antimuscarinic agents.
+
+antifungals
+Polyenes bind existing membrane sterol while azoles impair its production.
+Echinocandins weaken the glucan wall, a structure absent from human cells.
+Infection site, fungal species and host immunity all influence drug selection.
+Target versus toxicity|Fungal membranes contain ergosterol while human membranes contain cholesterol. Amphotericin B preferentially binds ergosterol, yet incomplete selectivity contributes to host injury. Renal tubular dysfunction can cause potassium and magnesium wasting even before major changes in filtration.
+Why tissue access matters|Swallowed nystatin has negligible systemic absorption, which suits local exposure in oral candidiasis. A bloodstream infection requires an agent that reaches the circulation. Echinocandins are useful in candidemia but have poor urinary concentrations for bladder infection.
+Combination example|Amphotericin B and flucytosine can be combined during induction for cryptococcal meningitis. Flucytosine resistance emerges readily during monotherapy. Reduced kidney function increases flucytosine exposure and the risk of marrow toxicity, linking renal monitoring to blood counts.
+
+leprosy
+Multidrug therapy combines rapid bacterial killing with protection against resistance.
+New nerve pain or weakness needs urgent assessment even during effective treatment.
+Dapsone can impair oxygen delivery through both haemolysis and methaemoglobinaemia.
+Classify before counting months|Under WHO operational criteria, one to five lesions without demonstrated bacilli or nerve involvement generally indicate paucibacillary disease. More extensive lesions, nerve involvement or bacilli on a slit-skin smear support multibacillary classification. Apply the current national programme criteria.
+Reaction or relapse?|A type 1 reaction may acutely inflame existing lesions and nerves. Type 2 reaction (erythema nodosum leprosum) often presents with tender new nodules and systemic symptoms. Immune reactions can occur after bacterial killing and do not alone establish resistance.
+Counselling by colour|Rifampicin can turn tears and urine orange. Clofazimine darkens skin over time. In contrast, blue lips or unexplained breathlessness during dapsone exposure warrant urgent evaluation for oxidised haemoglobin that cannot carry oxygen normally.
+
+scabies
+Scabies mites burrow into superficial skin. Head lice live on scalp hair.
+Permethrin preparations for scabies and lice differ in concentration and use.
+New burrows are more suggestive of active scabies than persistent itch alone.
+Why contacts matter|Itching largely reflects hypersensitivity to mite products. Symptoms can take several weeks to appear after a first infestation. An apparently well household contact can therefore carry mites and reinfest someone who has completed treatment.
+Explain the repeat application|A few eggs may survive the initial exposure. Appropriately timed retreatment targets newly hatched mites. Before assuming resistance, check whether hands were washed without reapplication, areas under nails were missed or close contacts remained untreated.
+Recognise high burden|Crusted scabies may cause extensive thick scale with surprisingly little itch. Large mite numbers increase spread through bedding and contact. Specialist management often combines oral ivermectin with topical therapy and measures to improve penetration through crusts.
+
+psoriasis
+Plaques reflect immune-driven inflammation with accelerated epidermal turnover.
+Skin thickness, treated area and vehicle all influence topical steroid exposure.
+Vitamin D analogues can help control plaques while limiting steroid exposure.
+Why plaques form|IL-23 sustains immune cells that release IL-17, a signal that drives skin inflammation. Keratinocytes proliferate rapidly and mature abnormally. Accumulated surface cells produce scale while dilated vessels and inflammation contribute to redness.
+Pair actions|A topical corticosteroid reduces inflammatory signalling. Calcipotriol binds the vitamin D receptor and helps regulate keratinocyte proliferation and differentiation. Their complementary effects explain combined preparations for suitable plaque sites. Calcipotriol may irritate delicate skin.
+Think beyond potency|A thick elbow plaque limits penetration, while thin flexural skin and natural occlusion increase absorption. Using the same potent ointment at both sites can cause avoidable damage in folds. New prolonged morning stiffness or swollen digits warrants assessment for associated arthritis.
+
+acne
+Follicular plugging produces comedones. Inflammation produces papules and pustules.
+Retinoids reduce formation of new microcomedones across acne-prone skin.
+Pregnancy risk must be assessed before choosing retinoids or tetracyclines.
+Build the mechanism|Androgens increase sebum production. Retained keratin and sebum obstruct the follicle and favour Cutibacterium acnes growth. Inflammatory signalling and rupture of the follicular wall can then produce deeper lesions with a greater risk of scarring.
+Why combine topical agents?|Adapalene helps clear follicular obstruction. Benzoyl peroxide releases reactive oxygen species that reduce bacterial numbers without the usual selection for antibiotic resistance. Combined irritation can reduce adherence, so gentle cleansing and a non-comedogenic moisturiser can support continued use.
+Escalation clues|Persistent painful nodules, scarring or severe psychological impact justify timely review. Oral isotretinoin reduces sebaceous gland size and sebum production. Dry lips are common, while changes in liver enzymes and lipids require appropriate monitoring.
+
+vitiligo
+Vitiligo involves loss of functional melanocytes and sharply demarcated depigmentation.
+Suppressing active disease and restoring pigment are distinct therapeutic goals.
+Hair follicles can supply cells for repigmentation, helping explain differences by site.
+Why pigment returns in dots|Surviving melanocyte precursors in follicles can migrate into nearby epidermis. Small islands of pigment may first appear around hairs and then enlarge. Fingertips and areas with white hairs often respond less readily than hair-bearing facial skin.
+Choose by site|Topical tacrolimus suppresses calcineurin-dependent T-cell signalling. It can cause transient burning but avoids steroid-induced skin thinning, an advantage around thin facial skin. Response is gradual and can be assessed with photographs under consistent lighting.
+Compare light treatments|Narrowband UVB can modulate local immunity and stimulate melanocyte activity without a photosensitiser. PUVA combines psoralen with UVA and requires additional precautions against phototoxic burns and eye exposure. Both require supervised treatment.
+
+cholinergic
+All autonomic preganglionic fibres release acetylcholine onto neuronal nicotinic receptors.
+Most parasympathetic effector responses and sympathetic sweating use muscarinic receptors.
+Acetylcholinesterase inhibition amplifies transmission wherever the drug reaches active cholinergic synapses.
+Trace the exceptions|A sympathetic fibre to an eccrine sweat gland releases acetylcholine at its target. The adrenal medulla receives preganglionic cholinergic input directly. Its chromaffin cells respond through Nn channels by releasing catecholamines into blood.
+Same receptor, different response|M3 signalling increases intracellular calcium. In bronchial smooth muscle this favours contraction. In vascular endothelium it activates nitric oxide synthesis. Nitric oxide then diffuses to adjacent smooth muscle and raises cyclic GMP, producing relaxation.
+Predict distribution|Neostigmine carries a permanent positive charge and enters the brain poorly. Donepezil reaches central cholinergic synapses. This difference helps explain why an enzyme inhibitor used for peripheral muscle weakness cannot simply substitute for one used in dementia.
+
+poisoning
+Respiratory failure can result from secretions, bronchospasm, muscle weakness and central depression together.
+Atropine treats muscarinic effects while respiratory muscle weakness may persist.
+Oxime benefit depends on the compound and how much inhibited enzyme remains reactivatable.
+Sort the findings|Wet lungs, sweating, diarrhoea and slow pulse point to muscarinic excess. Twitching followed by weakness suggests nicotinic involvement at the motor end plate. Confusion or seizures indicate central toxicity. A normal pulse cannot exclude serious poisoning.
+What ageing means|The phosphorylated enzyme can undergo a further chemical change that stabilises the bond. After this change, pralidoxime cannot restore that enzyme molecule. The rate varies between organophosphates, making early specialist input important.
+Monitor beyond secretions|Air entry may improve after atropine while neck flexion, cough and respiratory effort remain weak. An intermediate syndrome can appear over the following days after apparent improvement. Continued respiratory assessment is essential even when the chest sounds clearer.
+
+adrenergic
+α₁ stimulation constricts vessels, β₁ increases cardiac drive and β₂ relaxes airways.
+Indirect sympathomimetics depend on available neuronal transmitter.
+IM adrenaline addresses several life-threatening features of anaphylaxis simultaneously.
+Receptor to response|α₁ couples to Gq and raises smooth muscle calcium. Both β₁ and β₂ couple to Gs and raise cyclic AMP. Cardiac cells respond with increased calcium availability, whereas bronchial smooth muscle becomes less responsive to the contractile stimulus.
+Predict the pulse|Phenylephrine raises vascular resistance and arterial pressure. Baroreceptor activation can then increase vagal activity and slow the heart. A fall in pulse rate here reflects a reflex despite stimulation of an adrenergic receptor.
+Explain the emergency choice|An inhaled β₂ agonist may help persistent wheeze but cannot adequately reverse widespread vasodilation or laryngeal oedema. Adrenaline adds vasoconstriction and cardiac support. Its β₂ activity also helps limit further mediator release from mast cells.
+
+antagonists
+α₁ blockade lowers vascular tone and can impair compensation on standing.
+β₁ blockade slows the heart and reduces renin release.
+In pheochromocytoma, establish adequate α blockade before any required β blockade.
+Why sequence matters|A catecholamine-secreting tumour can generate intense α-mediated vasoconstriction. Starting a nonselective β blocker first removes β₂-mediated vasodilation while leaving vascular constriction intact. The resulting rise in resistance can precipitate a dangerous hypertensive crisis.
+Explain reflex tachycardia|Presynaptic α₂ receptors normally restrain noradrenaline release. Nonselective α antagonists remove this feedback as well as lowering vascular resistance. A selective α₁ antagonist preserves more of the feedback, although postural dizziness can still occur.
+Diabetes and asthma|β blockade can mask the palpitations and tremor of hypoglycaemia while cholinergic sweating persists. β₂ blockade can also impair glucose recovery and narrow airways. Relative β₁ selectivity reduces some of these concerns but declines at higher exposure.

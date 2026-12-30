@@ -1,0 +1,223 @@
+atenolol
+β₁ blockade slows the sinus node and conduction through the AV node.
+Reduced contractility and rate lower oxygen demand in exertional angina.
+Renal impairment can prolong exposure and exaggerate bradycardia.
+Trace the signal|Cardiac β₁ receptors normally activate Gs and adenylyl cyclase. Blocking that signal reduces cyclic AMP, slowing pacemaker depolarisation and decreasing calcium entry into contracting cells.
+Explain the pressure fall|The immediate change is a fall in cardiac output. Reduced renin release from juxtaglomerular cells also limits angiotensin II formation and aldosterone secretion.
+Compare with propranolol|Atenolol is relatively hydrophilic and enters the brain less readily. Its preference for β₁ receptors reduces bronchial effects at usual exposure, but asthma still warrants caution.
+Recognise a withdrawal effect|Abrupt interruption after regular use can provoke rebound tachycardia and worsening angina. A supervised reduction is especially important in ischaemic heart disease.
+
+nicotine
+Neuronal nicotinic receptors are ligand-gated cation channels.
+Rapid peaks reinforce smoking behaviour. Slower delivery helps control withdrawal.
+Tobacco smoke induces CYP1A2 through combustion products.
+From puff to reward|Inhaled nicotine quickly reaches the brain. Activation of α4β2-containing receptors in reward circuits promotes dopamine release in the nucleus accumbens. Repeated pairing with activities such as eating creates learned triggers for craving.
+Why combine formulations?|A patch supplies background nicotine. Gum or lozenges add a shorter pulse for a specific craving. Rapid continuous chewing encourages swallowing and can produce hiccups or nausea.
+Partial agonism|Varenicline supplies some receptor stimulation during abstinence. Its high affinity also limits the extra reward from nicotine if smoking resumes. Nausea and vivid dreams can affect adherence.
+Interaction to remember|Stopping smoking can increase clozapine exposure even during nicotine replacement because smoke-related enzyme induction fades. Medication review may prevent toxicity.
+
+ocular
+Pupil diameter and lens accommodation depend on different muscles.
+Aqueous pressure reflects production and resistance to drainage.
+Topical eye drops can reach the systemic circulation.
+Follow the fluid|The ciliary processes secrete aqueous humour into the posterior chamber. It passes through the pupil into the anterior chamber and drains mainly through the trabecular meshwork and Schlemm canal. A second route runs through the ciliary muscle.
+Compare pressure treatments|Dorzolamide inhibits carbonic anhydrase in the ciliary epithelium. Reduced bicarbonate transport decreases fluid secretion. Prostaglandin analogues enhance outflow and may gradually darken the iris or lengthen lashes.
+Explain near blur|Ciliary muscle contraction relaxes zonular tension so the lens rounds for near vision. A muscarinic antagonist prevents this response. An isolated radial muscle stimulant preserves accommodation.
+Reduce systemic exposure|Gentle eyelid closure and pressure over the tear duct after administration limit drainage into the nose, where vascular mucosa can absorb the drug.
+
+ent
+Localise ear pain before selecting a preparation.
+Intranasal steroids target inflammation across several phases of allergic rhinitis.
+Suppressing vertigo for too long can delay vestibular compensation.
+Early versus late allergy|Mast-cell histamine stimulates sensory nerves and causes itching and sneezing. Later recruitment of inflammatory cells sustains congestion. H₁ blockade often relieves itching sooner, while regular nasal corticosteroids improve persistent obstruction over several days.
+Explain spray technique|Directing the spray away from the nasal septum reduces local trauma and bleeding. A gentle sniff limits runoff into the throat. Check technique before attributing persistent symptoms to treatment failure.
+Ear-drop safety|Pain on moving the pinna suggests external canal inflammation. A perforation or ventilation tube allows drops to enter the middle ear, making potentially ototoxic aminoglycoside preparations a concern.
+Positional vertigo|Brief spinning triggered by head movement may reflect displaced otoliths. Repositioning addresses the mechanical cause, whereas sedating antihistamines mainly blunt symptoms.
+
+antimuscarinics
+Organ effects depend on receptor subtype, local exposure and baseline cholinergic tone.
+Tertiary amines generally enter the brain more readily than quaternary compounds.
+Sweat glands receive sympathetic cholinergic fibres.
+Predict the organ response|M₃ activation normally raises intracellular calcium through Gq signalling. Blockade reduces gland secretion and detrusor contraction. The same mechanism that relieves bladder urgency can worsen incomplete emptying in someone with outlet obstruction.
+Why little vascular effect?|Many vessels have endothelial muscarinic receptors but little resting parasympathetic innervation. Blocking these receptors usually produces less direct change in vascular tone than blocking sympathetic α₁ receptors.
+Targeting by delivery|Inhaled ipratropium concentrates the effect in airways and reduces vagal bronchoconstriction. Its low lipid solubility also restricts central exposure. Aerosol reaching the eye can still cause local pupil dilation.
+Count the combined burden|A bladder drug, a sedating antihistamine and a tricyclic antidepressant can together cause confusion, constipation and blurred vision.
+
+atropine
+Atropine competes with acetylcholine at muscarinic receptors.
+In poisoning, clearing airway secretions is a key sign of response.
+Muscle weakness can persist after the lungs sound clearer.
+Read a poisoning vignette|A wet chest, pinpoint pupils, diarrhoea and fasciculations suggest excess acetylcholine. Bronchial secretion and bronchoconstriction arise through muscarinic receptors. Fasciculations reflect nicotinic transmission at the motor end plate.
+Separate the antidote roles|Atropine shields effector receptors while excess acetylcholine remains. An oxime may restore inhibited acetylcholinesterase before ageing in selected organophosphate exposures. Ventilatory support can be lifesaving regardless of antidote response.
+Recognise excessive blockade|Hot dry skin, dilated pupils, urinary retention, tachycardia and disorientation form an antimuscarinic pattern. Dryness helps distinguish it from sympathetic stimulant toxicity, which commonly causes sweating.
+Explain a cardiac limitation|Removing vagal restraint has little effect on a conduction lesion far below the AV node. Severe distal block may require pacing.
+
+gram-positive
+Species, infection site and susceptibility determine the value of Gram-positive coverage.
+MSSA and MRSA differ in susceptibility to standard antistaphylococcal penicillins.
+Vancomycin relies on access to the exposed cell wall precursor.
+Two routes to resistance|A staphylococcal penicillinase hydrolyses susceptible β-lactams. A penicillinase-resistant agent such as cloxacillin can overcome that mechanism. The altered binding protein PBP2a in MRSA retains cross-linking activity despite exposure to most β-lactams.
+Why binding matters|Some resistant enterococci replace the terminal D-Ala-D-Ala with D-Ala-D-Lac. The change weakens vancomycin binding and allows wall synthesis to continue. Gram-negative outer membranes also restrict entry of the bulky glycopeptide.
+Interpret a culture|When a blood isolate proves to be MSSA, a suitable antistaphylococcal β-lactam such as cefazolin is generally preferred over continuing empirical vancomycin. Look for an infected device or abscess that also needs source control.
+
+antidepressants
+Transporter inhibition begins quickly, while functional recovery takes longer.
+Off-target receptor actions explain many differences in tolerability.
+Clonus and hyperreflexia are important clues to serotonin toxicity.
+Match the symptom to the drug|A sedating antidepressant may help when depression includes insomnia and low appetite, yet daytime sedation and weight gain may be costly. Document baseline sleep, appetite and sexual function so later changes can be interpreted.
+Explain a bleeding interaction|Platelets acquire serotonin through uptake from plasma. SSRI exposure gradually reduces platelet serotonin stores and can impair aggregation. Concurrent NSAID use adds gastrointestinal mucosal injury and increases bleeding risk.
+Recognise an emergency|A new serotonergic combination followed by agitation, sweating, diarrhoea, tremor and inducible clonus warrants urgent assessment. Check recently added analgesics such as tramadol as well as antidepressants.
+Withdrawal or relapse?|Dizziness, electric-shock sensations and nausea soon after sudden interruption suggest discontinuation symptoms. A shorter elimination half-life generally increases this risk.
+
+bipolar
+Choose treatment by current episode and previous response.
+Lithium follows sodium handling in the kidney.
+Toxicity assessment combines symptoms, sampling time and renal function.
+Why levels change|Volume depletion increases proximal sodium reclamation. More filtered lithium is reabsorbed alongside sodium, so a previously stable dose can become toxic during an illness with fluid loss. Reduced glomerular filtration further limits clearance.
+Explain excessive thirst|Lithium can impair collecting-duct responsiveness to vasopressin. Dilute urine and compensatory thirst suggest nephrogenic diabetes insipidus. Restricted access to water can then aggravate dehydration and lithium accumulation.
+Distinguish tremors|A fine postural tremor may occur at therapeutic exposure. New coarse shaking with slurred speech or an unsteady gait raises concern for neurological toxicity and requires urgent evaluation.
+Why phase matters|Lamotrigine needs gradual titration to reduce the risk of serious rash. Its value in depressive relapse prevention does not translate into rapid control of acute mania.
+
+antipsychotics
+D₂ blockade has different consequences in motor, endocrine and limbic pathways.
+The timing and pattern of abnormal movements guide the differential diagnosis.
+Fever and widespread rigidity demand emergency assessment.
+Hours to days|Painful neck twisting, jaw spasm or sustained upward eye deviation soon after exposure suggests acute dystonia. Laryngeal involvement threatens the airway. Emergency treatment may include a parenteral antimuscarinic such as benztropine.
+Days to weeks|Akathisia combines distressing inner restlessness with movement. Mistaking pacing for worsening psychosis and escalating the dose may aggravate it. Slowness with rigidity and reduced arm swing instead suggests drug-induced parkinsonism.
+Months to years|Repeated tongue protrusion, chewing or lip movements after prolonged exposure suggest tardive dyskinesia. Antimuscarinics may worsen this syndrome. Specialist review can include a VMAT2 inhibitor.
+Beyond movement|Olanzapine has substantial weight and metabolic liabilities. Comparing agents requires assessment of diabetes risk alongside motor symptoms, prolactin effects and previous response.
+
+anxiety
+Time to relief and durability of benefit are separate treatment goals.
+Benzodiazepines need endogenous GABA to enhance inhibition.
+Physical dependence can arise during prescribed use.
+Link receptor to behaviour|Benzodiazepines bind at an allosteric site on susceptible GABA-A receptors. Enhanced inhibitory signalling in limbic circuits reduces anxiety, while effects in other circuits impair memory formation, coordination and alertness.
+Choose by context|A musician troubled mainly by tremor and palpitations has a different target from a student with pervasive worry, avoidance and poor sleep for months. Peripheral β blockade addresses physical symptoms, while persistent anxiety needs a broader treatment plan.
+Metabolic distinction|Diazepam undergoes oxidation and generates active metabolites. Lorazepam mainly undergoes glucuronidation to an inactive conjugate. This difference matters when oxidative metabolism is impaired, although sedation remains possible with either drug.
+Rebound symptoms|Anxiety emerging between doses can reflect falling drug concentrations. Abrupt cessation after sustained use can cause severe withdrawal, including seizures.
+
+obesity
+Compare treatments by site of action, sustained benefit and adverse effects.
+Appetite suppression and reduced intestinal fat absorption are distinct mechanisms.
+Assess metabolic health and physical function alongside weight.
+Central sympathetic effect|Increasing noradrenergic signalling can reduce hunger, yet the same pharmacology can disturb sleep and raise pulse or blood pressure. Extra stimulant exposure can increase toxicity even when appetite suppression has diminished.
+Gut enzyme inhibition|Orlistat inhibits gastric and pancreatic lipases, so less dietary triglyceride becomes absorbable fatty acids and monoglycerides. Unabsorbed fat explains oily stools and urgency. Reduced absorption of fat-soluble vitamins is another consideration.
+Incretin signalling|Semaglutide activates GLP-1 receptors, increasing satiety and reducing energy intake. Delayed gastric emptying contributes to early fullness. Nausea, vomiting and gallbladder complications influence suitability.
+Read the evidence|Compare the proportion achieving a meaningful change with the control group, follow-up duration and withdrawals due to adverse events. Short-term appetite ratings alone cannot establish durable benefit.
+
+general
+Blood–gas solubility helps predict inhaled induction speed.
+Minimum alveolar concentration (MAC) measures potency for immobility.
+Unconsciousness, analgesia and paralysis have different pharmacological targets.
+Explain uptake|A highly blood-soluble agent dissolves in a large blood reservoir before its partial pressure rises appreciably. With a less soluble agent such as sevoflurane, alveolar and brain partial pressures rise more quickly under comparable conditions.
+Interpret MAC|At one atmosphere, one MAC prevents movement in response to a standard surgical incision in half of subjects. A lower MAC indicates greater potency. This endpoint alone cannot establish amnesia or adequate pain control.
+Why an IV bolus wears off|Highly perfused brain tissue receives thiopental rapidly. Redistribution into muscle lowers the brain concentration before most drug has been metabolised. Repeated administration fills peripheral stores and can prolong recovery.
+Spot the crisis|An unexplained rise in expired carbon dioxide with tachycardia and rigidity during volatile anaesthesia suggests malignant hyperthermia. Fever may appear later.
+
+local
+Local anaesthetics bind most readily to open or inactivated sodium channels.
+Tissue pH influences how much drug crosses the axonal membrane.
+Loss of pain sensation can precede loss of motor function.
+Predict onset|Most local anaesthetics are weak bases. At the same tissue pH, a lower pKa generally provides more uncharged molecules for membrane diffusion. Acidification increases the charged fraction outside the nerve, slowing access to the internal binding site.
+Explain use dependence|Rapidly firing axons cycle more often through susceptible channel states and allow less time for drug dissociation. This creates cumulative block during a train of impulses. Fibre size, myelination and position in the nerve also affect sensitivity.
+Compare clearance|Plasma cholinesterases hydrolyse many ester agents. Most amides depend substantially on hepatic metabolism. Low liver blood flow can reduce lignocaine clearance, particularly during prolonged administration.
+Clinical distinction|A patient may feel pressure despite an effective pain block. Sharp pain warrants reassessment of anaesthetic coverage.
+
+premedication
+Select each premedication for a specific perioperative risk.
+Anterograde amnesia prevents new memory formation but leaves pain transmission possible.
+Sedative and opioid effects on breathing can reinforce one another.
+Compare antisecretory agents|Glycopyrrolate carries a permanent charge and enters the brain poorly. It can reduce salivation with fewer central effects than atropine. Neither reliably protects against aspiration of gastric contents.
+Separate volume from acidity|A nonparticulate antacid neutralises acid already present. An H₂ antagonist suppresses further acid secretion. Metoclopramide promotes gastric emptying in suitable patients, but mechanical obstruction precludes this strategy.
+Antiemetic reasoning|Ondansetron blocks 5-HT₃ signalling in vagal afferents and brainstem pathways. A history of postoperative vomiting raises the value of prophylaxis. Check concurrent QT-prolonging drugs and electrolyte abnormalities.
+Predict recovery|A frail patient with obstructive sleep apnoea may lose upper airway tone after sedation. Residual opioids also blunt ventilatory responses to carbon dioxide, increasing postoperative monitoring needs.
+
+hypnotics
+Benzodiazepines increase opening frequency. Barbiturates prolong opening duration.
+A shorter half-life can reduce residual sedation but favour rebound symptoms.
+Sleep quality includes next-day function and continuity as well as sleep duration.
+Why safety margins differ|At usual exposure benzodiazepine action depends on available GABA. Barbiturates at high concentrations can open channels directly. This helps explain their progression from hypnosis to profound respiratory depression in overdose.
+Match timing to symptoms|A rapidly cleared hypnotic may shorten the time taken to fall asleep while leaving early morning awakening unchanged. Slower elimination can prolong sleep yet impair reaction time the following morning.
+Flumazenil limitation|Flumazenil competes at the benzodiazepine recognition site. It cannot reverse barbiturate intoxication and may precipitate seizures after chronic benzodiazepine exposure or mixed overdose. Its use requires careful clinical selection.
+Interpret a sleep history|Loud snoring, witnessed pauses and daytime sleepiness point toward sleep-disordered breathing. Simply increasing sedation can aggravate airway obstruction.
+
+opioids
+μ-receptor signalling reduces nociceptive transmission and ventilatory drive.
+Tolerance develops unevenly across opioid effects.
+Recurrent respiratory depression is possible after initial naloxone response.
+Locate the analgesia|At spinal dorsal horn terminals, reduced calcium entry limits release of glutamate and substance P. Postsynaptic hyperpolarisation also reduces transmission. Supraspinal actions recruit descending pathways that dampen pain signalling.
+Connect gut and pupil|Enteric μ activation reduces propulsive motility and increases sphincter tone. Central activation of parasympathetic pathways constricts the pupil. Constipation and miosis often persist after tolerance develops to some sedating effects.
+Compare affinity and efficacy|Buprenorphine binds tightly but activates μ receptors less fully than morphine. If it replaces a full agonist while substantial receptor stimulation is still needed, net signalling falls and withdrawal can begin.
+Explain observation|Naloxone can leave receptors while a longer-acting opioid remains present. Reassess respiratory depth and rate repeatedly, even after the person initially wakes.
+
+nonopioids
+Fever involves a raised hypothalamic set point.
+Aspirin irreversibly suppresses platelet thromboxane production.
+Early wellbeing cannot exclude significant paracetamol poisoning.
+Fever versus hyperthermia|In infection, inflammatory cytokines promote hypothalamic prostaglandin synthesis. Lowering the set point permits sweating and skin vasodilation. Heat stroke involves failed heat balance and requires emergency cooling even when antipyretics are available.
+Duration of aspirin action|Platelets lack nuclei and cannot adequately replace acetylated cyclooxygenase. The effect therefore outlasts circulating aspirin and fades as new platelets enter circulation. Ibuprofen binding is reversible.
+Renal consequence|During volume depletion, local prostaglandins help maintain afferent arteriolar dilation. NSAIDs remove this protection and can lower glomerular filtration, especially with a diuretic and a renin–angiotensin system blocker.
+Toxic metabolite|A small fraction of paracetamol undergoes oxidative metabolism. When glutathione reserves fall, reactive NAPQI binds cellular proteins and damages centrilobular hepatocytes. Urgent evaluation should precede symptoms.
+
+alcohol
+Ethanol metabolism raises the hepatic NADH to NAD⁺ ratio.
+Withdrawal reflects compensatory excitation unmasked by falling alcohol exposure.
+Acute withdrawal management and long-term relapse prevention have different aims.
+Explain fasting hypoglycaemia|Excess NADH favours pyruvate conversion to lactate and oxaloacetate conversion to malate. This limits gluconeogenesis. Someone who has eaten little and depleted hepatic glycogen is particularly vulnerable.
+Why withdrawal is dangerous|With persistent exposure, neural circuits compensate for enhanced inhibition and reduced glutamatergic excitation. A sudden fall in alcohol exposure can reveal tremor, sweating and tachycardia, progressing in severe cases to seizures or delirium.
+Compare relapse medicines|Naltrexone blocks opioid-mediated reward and can reduce heavy drinking. Current opioid dependence creates a risk of precipitated withdrawal. Acamprosate supports abstinence and depends on renal clearance. Disulfiram relies on anticipation of an unpleasant reaction.
+Interpret apparent tolerance|Less obvious impairment at a given concentration does not protect against aspiration, trauma or chronic organ injury.
+
+dopamine
+Dopamine replacement improves bradykinesia and rigidity.
+Levodopa reaches the brain through an amino acid carrier.
+Carbidopa preserves peripheral levodopa for central conversion.
+Understand the circuit|Striatal dopamine normally favours movement by facilitating the direct pathway through D₁ receptors and restraining the indirect pathway through D₂ receptors. Dopamine loss increases inhibitory output from the basal ganglia to the thalamus, making movement harder to initiate.
+Explain a delayed response|Levodopa is absorbed mainly in the proximal small intestine. Delayed gastric emptying postpones absorption. Large neutral amino acids from food can also compete for transport into the brain, adding variability to a previously predictable response.
+Peripheral versus central toxicity|Carbidopa limits dopamine formation outside the brain. It can reduce nausea while leaving hallucinations and involuntary movements possible because central dopamine formation continues.
+Medication conflict|A central D₂ antagonist such as metoclopramide can worsen parkinsonian symptoms. A new prescription for nausea may explain deterioration despite unchanged levodopa dosing.
+
+adjuncts
+Match the adjunct to the timing and type of disability.
+COMT inhibition extends levodopa exposure. MAO-B inhibition slows dopamine breakdown.
+New compulsive behaviour may be a dopamine agonist adverse effect.
+Read the diary|A predictable return of stiffness before each dose suggests short duration of benefit. A long wait for benefit after breakfast suggests delayed absorption. Irregular writhing movements during best mobility suggest excess peak stimulation. These patterns require different reviews.
+Compare enzyme locations|Entacapone acts mainly outside the brain. Tolcapone inhibits COMT both centrally and peripherally but carries serious hepatic risk. Rasagiline acts on a separate enzyme that metabolises dopamine within the brain.
+Direct receptor stimulation|A dopamine agonist bypasses the need for conversion from a precursor. Effects outside motor circuits can include gambling, compulsive shopping and sudden sleep episodes. Family observations may uncover changes the patient has missed.
+Renal clue|New confusion or hallucinations after declining kidney function should prompt review of renally eliminated drugs such as amantadine.
+
+antiepileptics
+Classify seizure onset before choosing a maintenance drug.
+Pure typical absence and mixed generalised syndromes require different coverage.
+Protein binding and metabolic saturation complicate phenytoin monitoring.
+Follow the history|A brief stereotyped sensory warning followed by unilateral jerking and then bilateral convulsions suggests focal onset. Morning arm jerks with sudden dropping of objects raise suspicion of a generalised myoclonic syndrome and change drug selection.
+Link the network to the target|Thalamocortical oscillations contribute to typical absence seizures. Ethosuximide reduces low-threshold calcium currents involved in burst firing, but it does not provide reliable protection against generalised tonic-clonic seizures.
+Explain a concentration jump|As phenytoin-metabolising enzymes approach capacity, clearance falls relative to concentration. A small increase in maintenance exposure can produce disproportionate nystagmus and ataxia. A free concentration can clarify symptoms when albumin is low.
+Check for induction|Carbamazepine accelerates its own metabolism and can reduce exposure to other medicines, including several hormonal contraceptives. Review interactions before attributing recurrence to disease progression.
+
+valproate
+Several complementary mechanisms contribute to broad seizure coverage.
+Protein binding is concentration dependent.
+Reproductive risk assessment is essential before initiation and throughout treatment.
+Why a broad spectrum matters|A patient with brief staring spells, morning myoclonus and generalised convulsions needs coverage across several seizure networks. Valproate has activity across these types, but pregnancy-related harms and local prescribing restrictions can make alternatives preferable.
+Interpret the laboratory result|As albumin binding sites become occupied, a larger fraction circulates unbound. Hypoalbuminaemia can also raise the active fraction. A seemingly acceptable total concentration may coexist with toxicity, so consider symptoms and free levels when available.
+Important interaction|Valproate inhibits lamotrigine glucuronidation, slowing clearance and increasing exposure. Combined use requires a specific slow titration plan because rapid escalation can increase serious rash risk.
+Unexpected drowsiness|Vomiting, confusion or deteriorating consciousness warrants urgent assessment for hyperammonaemic encephalopathy. Liver enzymes may remain normal, so ammonia measurement can add important information.
+
+status
+Five minutes of continuing convulsions is an emergency treatment threshold.
+Recurrent seizures without recovery also qualify.
+Treat the seizure and investigate the precipitating cause in parallel.
+Why time matters|Sustained seizure activity increases metabolic demand and can impair oxygenation. Changes in surface GABA-A receptor availability during prolonged seizures may reduce benzodiazepine responsiveness. Delayed treatment can make control harder.
+Route versus onset|An IV drug acts rapidly once delivered, but establishing access can consume critical time. A suitable non-IV rescue route can shorten the interval to actual treatment. Include doses already given before arrival when assessing cumulative sedation.
+Choose the next agent|Levetiracetam has relatively few pharmacokinetic interactions. Fosphenytoin requires cardiovascular monitoring. Severe hepatic disease and reproductive considerations influence valproate selection. Follow the applicable emergency protocol.
+When shaking stops|Persistent impaired consciousness can reflect a postictal state, sedative exposure, a metabolic disturbance or continuing nonconvulsive seizures. Recheck ventilation and glucose and seek urgent EEG assessment when appropriate.
+
+analeptics
+Effective breathing requires respiratory drive, a patent airway and functioning muscles.
+Naloxone targets opioid receptors. Doxapram stimulates respiratory drive.
+A rapid shallow pattern may provide very little alveolar ventilation.
+Use the equation|Alveolar ventilation = respiratory rate × (tidal volume − dead space per breath). When tidal volume approaches dead space, most movement of air fails to refresh gas in the alveoli.
+Localise the failure|A patient with residual neuromuscular blockade may have intact central drive but weak respiratory muscles. Increasing chemical stimulation cannot restore motor transmission. Mechanical obstruction likewise requires airway intervention.
+Read the monitors|Supplemental oxygen can keep oxygen saturation relatively high while carbon dioxide accumulates. Respiratory effort, chest expansion, capnography and blood gases provide additional information about effective ventilation.
+A distinct indication|Caffeine citrate antagonises adenosine receptors and increases respiratory drive in apnoea of prematurity under neonatal supervision. This specialised role cannot be extrapolated to routine treatment of sedative overdose.

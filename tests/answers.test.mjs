@@ -64,3 +64,18 @@ test("all topics have a recall prompt, explanation and printed page pointer", ()
     assert.ok(answer.trim().length > 60, id);
   }
 });
+
+test("each topic has three essentials, explanatory notes and a complete pathway", () => {
+  const guides = ["core-guide", "systems-guide", "neuro-guide"].flatMap(blocks);
+  const topics = [...blocks("topics"), ...blocks("neuro")];
+  assert.deepEqual(guides.map(([id]) => id).sort(), topics.map(([id]) => id).sort());
+  for (const [id, ...lines] of guides) {
+    assert.ok(lines.length >= 6, id);
+    for (const point of lines.slice(0, 3)) assert.match(point, /^[^|]+$/, id);
+    for (const row of lines.slice(3)) assert.match(row, /^[^|]+\|[^|]+$/, id);
+  }
+  for (const [id, , , flow] of topics) {
+    const steps = flow.split("→");
+    assert.ok(steps.length >= 3 && steps.every(step => step.trim()), id);
+  }
+});

@@ -43,6 +43,7 @@ Pacing with inner restlessness after haloperidol suggests akathisia. Review dose
 anxiety
 Anxiolytics by onset and objective
 Chs. 29, 33 · pp. 424–437, 492–496
+Diazepam enhances GABA action at GABA-A receptors → more frequent chloride channel opening → reduced neuronal excitability → rapid anxiolysis with possible sedation
 Immediate relief|Diazepam, lorazepam and alprazolam enhance GABA-A inhibition. Rapid relief can help a selected short crisis. Sedation, amnesia, falls and dependence limit repeated use.
 Persistent worry|CBT and an SSRI such as sertraline or escitalopram, or an SNRI such as venlafaxine, support longer-term control. Benefit takes weeks and initial anxiety can increase.
 Buspirone|5-HT₁A partial agonist for generalised anxiety. Slow onset and low sedative liability. Unsuitable for immediate panic relief or benzodiazepine withdrawal.
@@ -65,7 +66,7 @@ Verify ingredients, strength, manufacturer and regulator registration. Compare a
 general
 General anaesthesia and ketamine
 Ch. 27 · pp. 399–414
-I Analgesia → II Excitement → III Surgical anaesthesia → IV Medullary paralysis
+I · Analgesia → II · Excitement → III · Surgical anaesthesia → IV · Medullary paralysis (overdose)
 Guedel stages|I extends to loss of consciousness. II features irregular breathing and exaggerated reflexes. III gives progressively deeper relaxation and reflex suppression. IV is dangerous respiratory and circulatory failure. Modern balanced techniques obscure these ether stages.
 Inhaled|Nitrous oxide is a gaseous analgesic adjunct. Isoflurane, sevoflurane and halothane are volatile liquids. Inspired concentration and blood solubility affect onset and recovery.
 Four IV induction drugs|Propofol, thiopental, etomidate and ketamine. The first three facilitate GABA-A inhibition and provide little analgesia. Propofol can cause hypotension and apnoea, etomidate adrenal suppression.
@@ -139,7 +140,7 @@ Overdose saturates normal conjugation routes. Excess reactive NAPQI exhausts glu
 alcohol
 Ethanol disposition and treatment goals
 Ch. 28 · pp. 415–423
-Ethanol → alcohol dehydrogenase → acetaldehyde → aldehyde dehydrogenase → acetate
+Ethanol → alcohol dehydrogenase forms acetaldehyde → aldehyde dehydrogenase forms acetate
 Kinetics|At low concentrations clearance is approximately first order. Alcohol dehydrogenase saturates, so a near-fixed amount is eliminated per hour at intoxicating concentrations. Chronic exposure induces CYP2E1.
 Acute exposure|Disinhibition progresses to impaired judgement, incoordination, coma and respiratory depression. Sedatives and opioids magnify risk. Consider aspiration, injury and hypoglycaemia.
 Chronic injury|Fatty liver, hepatitis, cirrhosis, pancreatitis, cardiomyopathy, peripheral neuropathy, cognitive injury, malnutrition, tolerance and dependence.
@@ -151,7 +152,7 @@ Long-term relapse prevention includes psychosocial care and, where appropriate, 
 dopamine
 Why carbidopa accompanies levodopa
 Ch. 31 · pp. 452–461
-Nigrostriatal dopamine loss → impaired basal ganglia motor control → oral levodopa crosses the blood–brain barrier → cerebral decarboxylation restores dopamine
+Carbidopa reduces peripheral levodopa conversion → more levodopa reaches the brain → central decarboxylation forms dopamine → motor symptoms may improve
 Levodopa|A dopamine precursor carried into the brain by a large neutral amino acid transporter. Dopamine itself crosses poorly. Bradykinesia and rigidity often improve more consistently than tremor or balance.
 Carbidopa|Inhibits peripheral aromatic L-amino acid decarboxylase and enters the brain poorly. Less levodopa is wasted outside the CNS, allowing a lower oral dose and preserving central conversion.
 Peripheral benefit|Less peripheral dopamine reduces nausea, vomiting and cardiac effects. Orthostatic symptoms can still occur.
@@ -188,7 +189,7 @@ Protect against injury, time the seizure and place on the side when safe. Never 
 valproate
 Valproic acid and sodium valproate
 Ch. 30 · pp. 439–449
-Sustained rapid firing reduced + enhanced inhibition → broader control of focal and generalised seizure networks
+Valproate favours sodium channel inactivation → fewer repetitive neuronal discharges → reduced seizure propagation
 Sodium channels|Favours inactivation of voltage-gated sodium channels, reducing repetitive high-frequency firing and seizure spread.
 GABA|Increases inhibitory GABA availability through effects on synthesis and degradation. Several pathways contribute to efficacy.
 Calcium channels|Reduction of low-threshold T-type calcium currents helps explain activity against absence seizures.
