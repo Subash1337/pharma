@@ -1,0 +1,62 @@
+.station-exhibit {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 260px;
+  margin: 1rem auto;
+  border-radius: 8px;
+}
+.oral-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.oral-controls .control {
+  max-width: 100%;
+  min-width: 0;
+  background: var(--panel);
+  color: var(--text);
+}
+.oral-controls [aria-pressed="true"] {
+  background: var(--mint);
+  color: var(--bg);
+}
+.oral-bank section {
+  border: 1px solid var(--line);
+  padding: 1rem;
+  margin: 1rem 0;
+  background: var(--panel);
+  border-radius: 12px;
+}
+.oral-bank small,
+.oral-bank > p {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.oral-bank li {
+  margin: 0.4rem 0;
+}
+.oral-bank ol,
+.oral-bank ul {
+  padding-left: 1.5rem;
+}
+.oral-bank summary {
+  color: var(--mint);
+  font-weight: 700;
+}
+.oral-bank section p {
+  font-weight: 650;
+  margin: 0.55rem 0;
+}
+.station-plot {
+  display: block;
+  width: min(100%, 440px);
+  margin: 1rem auto;
+}
+.oral-bank summary::after {
+  content: "+";
+  margin-left: auto;
+}
+.oral-bank details[open] summary::after {
+  content: "−";
+}

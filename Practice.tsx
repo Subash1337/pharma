@@ -1,3 +1,5 @@
+import StationImage from "./StationImage";
+import Answer from "./Answer";
 import {
   useCallback,
   useEffect,
@@ -14,10 +16,10 @@ import {
   Shuffle,
   Timer,
 } from "lucide-react";
-import { catalog, syllabus } from "./study";
+import { practiceStations, syllabus } from "./study";
 import "./practice.css";
 
-type Station = (typeof catalog.playableStations)[number] & {
+type Station = (typeof practiceStations)[number] & {
   durationSeconds?: number;
 };
 type Session = {
@@ -28,7 +30,7 @@ type Session = {
 };
 const key = "pharma.ospe.v1";
 const stations = new Map<string, Station>(
-  catalog.playableStations.map((q) => [q.id, q]),
+  practiceStations.map((q) => [q.id, q]),
 );
 const seconds = (id: string) => stations.get(id)!.durationSeconds ?? 120;
 const time = (s: number) =>
@@ -304,6 +306,7 @@ export default function Practice() {
         </StationClock>
         <section className="pr-panel" key={"panel-" + id}>
           <h2>{station.prompt}</h2>
+          {station.exhibitRequired && <StationImage id={station.id} />}
           <Tasks station={station} />
           <label className="pr-label" htmlFor="pr-draft">
             Your draft <small>Optional</small>
@@ -381,7 +384,9 @@ export default function Practice() {
             </summary>
             <div className="pr-review">
               {q.prompt}
+              {q.exhibitRequired && <StationImage id={q.id} />}
               <Tasks station={q} />
+              <Answer q={q} />
               {attempted && (
                 <>
                   <small>Your draft</small>

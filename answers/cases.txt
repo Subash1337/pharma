@@ -1,0 +1,556 @@
+ospe-methanol
+Ch. 28 · Methanol poisoning
+Alcohol dehydrogenase converts methanol to formaldehyde, then aldehyde dehydrogenase generates formate. Formate impairs mitochondrial respiration, damaging the optic pathway and causing acidosis.
+Fomepizole directly inhibits alcohol dehydrogenase. Ethanol competes as its preferred substrate but complicates glucose and consciousness monitoring. Neither removes accumulated formate.
+Establish exposure time, product, quantity, co-ingested alcohol, visual status, breathing and mental state. Assess both patients urgently, even if severity differs.
+Follow blood gas, electrolytes, anion and osmolal gaps, renal function and specific alcohol levels. A late normal osmolal gap does not exclude toxicity. Visual symptoms warrant immediate toxicology and dialysis assessment.
+
+ospe-paracetamol
+Ch. 14 · Paracetamol toxicity
+The nomogram requires a reliable time after a single acute ingestion and a sample drawn at least four hours later. An unknown time makes plotting unsafe.
+Obtain paracetamol concentration, transaminases, INR, creatinine and glucose promptly. Repeat as advised. A late low level can coexist with liver damage.
+N-acetylcysteine supplies cysteine to restore glutathione, helping detoxify NAPQI. Benefit is greatest early but persists after injury begins.
+Seek urgent toxicology guidance and start treatment promptly if toxicity cannot be excluded. IV delivery suits vomiting or impaired consciousness. Oral protocols require a safe airway and reliable retention.
+
+revision-paracetamol-delay
+Ch. 14 · Paracetamol toxicity
+Excess substrate overwhelms usual conjugation pathways. Oxidative metabolism forms reactive NAPQI faster than glutathione can neutralise it.
+Protein binding and mitochondrial injury precede centrilobular necrosis. Early wellbeing can give way to right upper abdominal pain and rising transaminases.
+Check timed history, co-ingestants, blood concentration, serial ALT/AST, INR, glucose, acid–base status and creatinine. Confusion or worsening coagulation suggests liver failure.
+Do not delay urgent N-acetylcysteine assessment after a potentially toxic exposure. Benefit is highest within eight hours but late injury can still benefit. Use clinical and laboratory endpoints for continuation.
+
+revision-pesticide-exposure
+Ch. 7 · Cholinesterase inhibitor poisoning
+Avoid secondary contamination. Trained responders use appropriate protective equipment, remove contaminated clothing, isolate it and wash exposed skin thoroughly while securing breathing.
+Muscarinic excess produces bronchial secretions, wheeze, miosis and bradycardia. Nicotinic stimulation causes fasciculations followed by weakness. Central effects include seizures and coma.
+Prioritise suction, oxygenation and ventilatory support. Atropine antagonises muscarinic effects. Judge response by clearing chest secretions, better ventilation and perfusion, not pupil size alone.
+Early oxime therapy may reactivate inhibited enzyme before ageing in susceptible exposures. Follow strength, respiratory mechanics, ECG and recurrence, including delayed respiratory weakness.
+
+revision-phenytoin-dose
+Ch. 30 · Phenytoin
+Near saturation of hepatic metabolism, elimination becomes capacity limited. A small increase in input can require a disproportionately large rise in concentration to match it.
+Acute concentration-related toxicity produces nystagmus, diplopia, dysarthria, ataxia and eventually reduced alertness.
+Longer exposure may cause gingival enlargement, hirsutism, neuropathy and bone disease. New ataxia still requires urgent assessment for other neurological causes.
+Review formulation, dose timing, adherence, interacting medicines, albumin and hepatic and renal function. Check a properly timed level and consider free phenytoin when binding changes.
+Reassess safety and seizure control before supervised small adjustments with repeat levels. Abrupt unsupervised withdrawal risks seizures.
+
+revision-tricyclic-overdose
+Ch. 33 · Tricyclic antidepressants
+Muscarinic blockade dries secretions and accelerates the pulse. Alpha-1 blockade reduces vascular tone, compounded by myocardial depression.
+Fast sodium-channel blockade slows ventricular conduction. Widening QRS, hypotension and ventricular arrhythmia signal severe poisoning.
+Watch for sedation, seizures, aspiration, hyperthermia and acidosis, which can worsen cardiotoxicity.
+Urgent resuscitation requires continuous ECG, repeat 12-lead tracings, blood pressure, oxygenation, neurological assessment, glucose, blood gases and electrolytes. Sodium bicarbonate is used for significant cardiotoxicity under emergency protocols.
+
+revision-opioid-reversal
+Ch. 34 · Opioid poisoning
+Assess airway protection, breathing depth and rate, oxygenation, carbon dioxide, consciousness, pulse and pressure. Small pupils support opioid toxicity but may be absent.
+Identify formulation, timing and alcohol or sedative co-exposure. Support airway and ventilation immediately.
+Naloxone competes at opioid receptors. Dependence increases the risk of abrupt withdrawal, vomiting and agitation. Clinicians titrate to adequate ventilation rather than complete arousal when feasible.
+Long-acting opioids can outlast naloxone. Continue monitored observation for recurrent sedation and respiratory depression, with additional antagonist therapy as required.
+
+revision-carbamazepine-ingestion
+Ch. 30 · Carbamazepine
+Delayed and erratic absorption, especially with modified-release tablets, can cause deterioration after initially mild ataxia.
+Escalating drowsiness, agitation, seizures, hypoventilation, hypotension, QRS widening and arrhythmias are danger signs.
+Obtain emergency paediatric toxicology assessment. Follow serial consciousness, respiration, circulation, ECG, glucose, electrolytes and drug concentrations until clinically recovering and levels falling.
+Consider formulation, timing, likely dose, bowel motility and airway safety. Sedation, vomiting, seizures and ileus increase charcoal complications. Never induce vomiting or give charcoal to a child with an unprotected airway.
+
+tripathi-pneumonia-route
+Ch. 1 · exercise 1.1
+Chest indrawing and dehydration suggest significant illness. Assess oxygen saturation, danger signs, fluid status and ability to take oral medicines urgently.
+For severe illness needing hospital therapy, IV administration provides rapid, predictable systemic exposure. Poor perfusion may make IM absorption unreliable and oral intake may fail.
+Collect indicated cultures before antibiotics if immediately feasible. Do not delay effective empirical therapy for results. Review susceptibility and switch to oral treatment once stable and absorbing.
+
+tripathi-iron-absorption
+Ch. 2 · exercise 2.1
+Acid facilitates iron solubility. Antacids raise gastric pH and some also bind iron in the gut, reducing the fraction absorbed.
+Separate iron and antacid by several hours. Review the need for the antacid and adjust iron schedule or formulation for tolerability.
+Check elemental iron intake, adherence and subsequent haemoglobin response. Persistent failure prompts evaluation for bleeding, malabsorption or another anaemia.
+
+tripathi-aspirin-glibenclamide
+Ch. 2 · exercise 2.2
+Glibenclamide stimulates pancreatic insulin release. Sweating and tremor reflect autonomic activation, while confusion suggests neuroglycopenia.
+High salicylate exposure can augment glucose lowering. Displacement of protein-bound glibenclamide may transiently increase its active fraction.
+Check serial glucose because sulfonylurea hypoglycaemia may recur after apparent recovery. Review renal function and meal intake.
+Treat the dental cause. Paracetamol is a reasonable short-term alternative after checking liver risk and avoiding duplicate preparations.
+
+tripathi-contraception-failure
+Ch. 3 · exercise 3.1
+Rifampicin induces hepatic and intestinal drug-metabolising enzymes, increasing clearance of contraceptive steroids.
+Lower hormone exposure may allow ovulation despite correct pill use. Adherence alone cannot overcome induction.
+Discuss the interaction before starting treatment and arrange an unaffected method such as an intrauterine device. Induction persists after withdrawal, so follow guidance for backup duration.
+Do not interrupt tuberculosis therapy independently. Coordinate pregnancy and tuberculosis care promptly.
+
+tripathi-oral-loading
+Ch. 3 · exercise 3.2
+Convert the distribution volume first. 1.4 L/kg × 60 kg = 84 L.
+The target body amount is 6 mg/L × 84 L = 504 mg. Oral loading dose = 504/0.70 = 720 mg.
+Total clearance = 80 mL/h/kg × 60 kg = 4.8 L/h. At target concentration the body eliminates 28.8 mg/h.
+Oral maintenance input = 28.8/0.70 = 41.1429 mg/h, equivalent to 987.43 mg/day before rounding. Rounding first to 41 mg/h gives the textbook approximation of 984 mg/day.
+The supplied half-life is unnecessary for this calculation. It differs from the simple one-compartment estimate of 0.693 × 84/4.8 ≈ 12.1 h.
+
+tripathi-folate-rescue
+Ch. 4 · exercise 4.1
+Methotrexate competes at the substrate site of dihydrofolate reductase. Tight binding makes displacement by ordinary substrate concentrations ineffective.
+Reduced folate depletion limits thymidylate and purine synthesis. Rapidly renewing oral mucosa and marrow are particularly vulnerable.
+Folic acid needs enzymatic reduction through the blocked pathway. Folinic acid (leucovorin) supplies reduced folate and bypasses the block.
+Suspected toxicity calls for urgent blood counts, renal assessment, dosing-error review and protocol-directed rescue. Routine folate supplementation serves a different purpose.
+
+tripathi-cirrhosis-monitoring
+Ch. 5 · exercise 5.1 · Ch. 42 · exercise 42.1
+Rapid sodium and water loss lowers effective circulating volume. Orthostatic hypotension and falling renal perfusion can follow despite residual ascites.
+Distal sodium delivery and aldosterone promote potassium and hydrogen loss. Chloride depletion sustains alkalosis. Both hypokalaemia and alkalosis may aggravate hepatic encephalopathy.
+Reduced renal delivery of furosemide and compensatory sodium retention can blunt further diuresis. Escalation could worsen kidney injury.
+Severe alkalosis, confusion and oliguria require urgent monitored reassessment. Hold diuresis pending assessment, check ECG, electrolytes and creatinine, correct deficits cautiously and investigate other precipitants.
+After stabilisation review sodium intake, daily weight, fluid balance and suitability of spironolactone-based therapy.
+
+tripathi-jaundice-suspects
+Ch. 6 · exercise 6.1
+Symptomatic hepatitis with jaundice requires urgent review and interruption of hepatotoxic agents. Usual stopping thresholds include ALT at least three times normal with symptoms or five times without.
+Isoniazid, rifampicin and pyrazinamide can injure the liver. Ethambutol is a less likely culprit. Timing alone cannot distinguish them.
+Check bilirubin, enzymes, INR and other exposures. Exclude viral hepatitis and biliary disease. Track biochemical recovery after withdrawal.
+Coordinate with the TB programme for a sufficient combination of active, less hepatotoxic agents if treatment cannot pause. Reintroduce selected agents sequentially after recovery with monitoring and adjust duration for omissions.
+
+tripathi-fatigable-weakness
+Ch. 7 · exercise 7.1
+Fatigable ocular and bulbar weakness suggests impaired neuromuscular transmission. Assess swallowing and respiratory reserve first.
+Temporary improvement after a short-acting cholinesterase inhibitor can support the diagnosis, but false results, bradycardia and bronchospasm limit testing. Prefer antibody testing and electrophysiology.
+Pyridostigmine prolongs acetylcholine action for symptomatic relief. Persistent generalised disease may need immunotherapy, which acts more slowly.
+Image the thymus. Refer for thymoma assessment and consider thymectomy in suitable patients with generalised acetylcholine-receptor-antibody-positive disease even without a tumour.
+
+tripathi-vertigo-retention
+Ch. 8 · exercise 8.1
+Dimenhydrinate blocks H1 receptors and also has antimuscarinic activity.
+Reduced M3 signalling weakens detrusor contraction. Pre-existing prostatic obstruction may convert incomplete emptying into acute retention.
+The time course supports a drug trigger. Arrange urgent bladder assessment and decompression, review anticholinergic burden and investigate the underlying obstruction.
+
+tripathi-pupil-dilation
+Ch. 9 · exercise 9.1
+Halos with elevated pressure raise concern for angle closure. Pain, red eye or sudden visual deterioration requires urgent ophthalmic assessment.
+Evaluate anterior chamber depth and angle by gonioscopy before elective dilation. Mid-dilation can precipitate pupillary block in a susceptible eye.
+Avoid routine dilation in an occludable angle pending specialist management. Both sympathomimetic and antimuscarinic agents can provoke closure.
+If the angle is judged safe, a short-acting agent such as tropicamide limits duration. Phenylephrine contracts the iris dilator without cycloplegia but requires cardiovascular precautions.
+
+tripathi-terazosin-collapse
+Ch. 10 · exercise 10.1
+Alpha-1 blockade relaxes smooth muscle at the bladder neck and prostate. It reduces dynamic outflow resistance without shrinking the gland.
+The same blockade impairs reflex vasoconstriction on standing. Venous pooling reduces preload and cerebral perfusion, especially after the first dose.
+Start at the lowest recommended dose, usually at bedtime, and titrate slowly. Review diuretics, vasodilators and volume depletion.
+Check standing pressure and advise gradual position changes and fall precautions. Recurrent syncope needs assessment for other causes.
+
+tripathi-glaucoma-wheeze
+Ch. 10 · exercise 10.2
+Eye drops drain into the nasopharynx, where absorption partly bypasses hepatic first-pass metabolism.
+Nonselective timolol blocks bronchial beta-2 receptors, causing bronchospasm and potentially weakening the response to beta-2 agonists. Severe wheeze is an emergency.
+Review glaucoma type, target pressure, other medicines and cardiopulmonary disease. For open-angle disease a prostaglandin analogue such as latanoprost avoids beta blockade.
+Punctal occlusion reduces systemic exposure but does not make timolol suitable in asthma.
+
+tripathi-driver-rhinitis
+Ch. 11 · exercise 11.1
+Fexofenadine or loratadine provides peripheral H1 blockade with relatively little CNS penetration. Check individual alertness before driving.
+Avoid sedating agents such as chlorpheniramine and promethazine. Even cetirizine causes drowsiness in some drivers.
+For predictable seasonal symptoms, regular intranasal corticosteroid therapy begun before exposure controls inflammation and congestion. Nasal cromoglicate is another preventive option requiring frequent use.
+Review pollen avoidance, spray technique, eye symptoms and possible asthma.
+
+tripathi-recurrent-headache
+Ch. 12 · exercise 12.1
+Document attack frequency, disability, aura pattern, vomiting and analgesic days. Look for sudden onset, new deficits or changing pattern requiring investigation.
+Review cardiovascular disease, blood pressure, pregnancy and interactions before a triptan. Use early in the headache phase of established migraine.
+Vomiting favours a nasal or subcutaneous route where appropriate. An antiemetic can improve tolerance of oral rescue.
+Frequent disabling attacks, poor response or medication overuse warrant prevention. Select an agent such as propranolol or amitriptyline according to comorbidity and track headache days.
+
+tripathi-knee-pain-aspirin
+Ch. 14 · exercise 14.1
+Previous infarction and stenting confer high baseline cardiovascular risk. Preserve prescribed antiplatelet therapy and prioritise exercise, physiotherapy and local pain control.
+Systemic NSAIDs may raise blood pressure, promote fluid retention and increase thrombotic and gastrointestinal risk. Diclofenac and COX-2 selective agents raise particular vascular concerns.
+Ibuprofen can compete with aspirin for platelet COX-1 and blunt irreversible inhibition. Even naproxen increases bleeding risk with aspirin.
+Topical NSAIDs give useful knee analgesia with lower systemic exposure. Check skin integrity and avoid duplicating oral products.
+
+tripathi-hand-stiffness
+Ch. 15 · exercise 15.1
+Switching NSAIDs may improve pain or tolerance but will not prevent erosions. Persistent synovitis warrants early rheumatology-directed disease modification.
+Consider weekly methotrexate with folate supplementation where suitable. Review pregnancy plans, liver disease, infection risk, lung history, blood count, renal and liver tests.
+Explain that improvement takes several weeks. Monitor laboratory safety and joint disease activity, adjusting to target over successive visits.
+Reassess pantoprazole when the NSAID is reduced. Prior ulcer, age, anticoagulation and continued NSAID exposure influence ongoing gastroprotection.
+
+tripathi-frequent-inhaler
+Ch. 16 · exercise 16.1
+Salbutamol activates bronchial beta-2 receptors. Increased cyclic AMP relaxes smooth muscle rapidly but leaves the inflammatory process largely untreated.
+Daily symptoms and nocturnal waking indicate poor control. Assess current severity, exacerbations, lung function, adherence, technique and triggers.
+Use inhaled corticosteroid-containing treatment. In appropriate adults, low-dose ICS–formoterol can serve as both maintenance and reliever therapy according to the treatment step.
+Where this is unavailable, use regular controller therapy and a compatible reliever. Provide a written action plan and review response promptly.
+
+tripathi-theophylline-interaction
+Ch. 16 · exercise 16.2
+Theophylline has a narrow therapeutic index. Erythromycin can reduce hepatic clearance and sustained fever can further slow elimination.
+Accumulation explains vomiting, CNS stimulation and tachycardia. Severe toxicity may progress to arrhythmias or seizures.
+Urgently review dosing and hold suspected therapy pending assessment. Check a timed level, serial ECG, electrolytes and clinical status.
+Review antibiotic indication, choose a less interacting option when suitable and arrange concentration monitoring whenever clearance changes, including after stopping the interacting medicine.
+
+tripathi-delayed-response
+Ch. 18 · exercise 18.1
+Carbimazole is converted to methimazole, which blocks thyroid peroxidase-dependent iodination and coupling. Stored hormone continues to enter circulation for weeks.
+A suitable beta blocker can reduce tremor and tachycardia while synthesis inhibition takes effect. Screen for bronchospasm and conduction problems.
+High TSH with low free T4 suggests excessive suppression. TSH stimulation can enlarge the gland despite hypothyroidism.
+Review adherence and dose, assess structural enlargement and adjust antithyroid therapy against serial thyroid tests. Fever or sore throat warrants urgent assessment for agranulocytosis.
+
+tripathi-steroid-surgery
+Ch. 20 · exercise 20.1
+Prolonged supraphysiological steroid exposure suppresses the hypothalamic–pituitary–adrenal axis. A taper does not establish normal cortisol reserve.
+Trauma and major surgery raise cortisol requirements. Inadequate replacement risks refractory hypotension, hypoglycaemia and adrenal crisis.
+Inform anaesthesia of dose and duration. Maintain necessary baseline coverage and provide perioperative stress glucocorticoids when suppression is possible, using parenteral therapy while oral intake is unreliable.
+Monitor circulation, glucose, infection and wound healing. Reduce supplemental treatment as stress resolves and resume a supervised taper guided by the underlying disease and adrenal recovery.
+
+tripathi-prostate-pain
+Ch. 21 · exercise 21.1
+Continuous triptorelin initially stimulates pituitary GnRH receptors, briefly increasing LH and testosterone. This tumour flare can precede receptor downregulation and androgen suppression.
+Early worsening alone does not prove resistance. Urgently exclude retention, pathological fracture or spinal compression, particularly with back pain or neurological signs.
+An androgen receptor antagonist around initiation can blunt flare. A GnRH antagonist avoids the initial surge.
+Match analgesia to pain severity and organ function. Consider palliative radiotherapy for a painful focal lesion and oncology-directed skeletal protection when indicated.
+
+tripathi-tamoxifen-monitoring
+Ch. 22 · exercise 22.1
+Tamoxifen antagonises oestrogen signalling in breast tissue but has partial agonist activity in the endometrium. Polyps, hyperplasia and carcinoma are relevant possibilities.
+Ultrasound thickening alone is nonspecific in asymptomatic users. Review bleeding, discharge, risk factors and imaging findings with gynaecology. Any postmenopausal bleeding needs prompt investigation.
+Balance recurrence reduction against thromboembolic and uterine risk, tolerance, treatment duration and pathology.
+In a confirmed postmenopausal patient, an aromatase inhibitor may be an alternative. Assess fracture risk and bone density when comparing options.
+
+tripathi-contraceptive-screening
+Ch. 22 · exercise 22.2
+Establish pregnancy likelihood, recent intercourse, lactation, return of menses and contraceptive preferences. At nine months, breastfeeding alone is unreliable contraception.
+Ask about migraine aura, smoking and age, thromboembolism, hypertension, vascular disease, breast cancer, liver disease and interacting enzyme inducers.
+Measure blood pressure before combined hormonal contraception. A progestogen-only pill may suit lactation or oestrogen-related vascular concerns after checking its own eligibility criteria.
+Routine pelvic examination, cervical screening, coagulation and metabolic panels are unnecessary solely to start pills. Use pregnancy testing and targeted investigations as clinically indicated.
+
+tripathi-burn-intubation
+Ch. 25 · exercise 25.1
+Major burns induce extrajunctional nicotinic receptors. Widespread depolarisation by suxamethonium can then cause massive potassium release and cardiac arrest.
+Risk rises after roughly the first day or two and can persist for months. A normal baseline potassium does not exclude it.
+With uncertain timing favour a nondepolarising rapid-onset agent such as rocuronium under anaesthetic supervision.
+Burns may increase nondepolariser requirements. Use quantitative monitoring, planned reversal and ventilatory support until recovery.
+
+tripathi-labour-analgesia
+Ch. 26 · exercise 26.1
+A lumbar epidural permits incremental analgesia and maintenance through a catheter. Combined spinal–epidural analgesia can provide faster onset.
+Low-concentration bupivacaine or ropivacaine blocks sensory conduction while limiting motor weakness. An opioid adjunct can reduce local anaesthetic requirements.
+Consider duration, motor block, systemic toxicity and maternal cardiovascular status. Ropivacaine generally has a wider cardiac safety margin than bupivacaine.
+Check consent, coagulation and infection risks. Monitor maternal pressure, block height and fetal wellbeing.
+
+tripathi-breakthrough-seizures
+Ch. 28 · exercise 28.1
+Sleep deprivation lowers seizure threshold. Heavy drinking may disrupt dosing and sleep, and falling alcohol levels can increase neuronal excitability.
+Review the seizure description, injury, adherence, vomiting, timing of doses, interacting substances and possible metabolic triggers. Check sodium and a timed carbamazepine level when useful.
+A provoked breakthrough does not automatically require a higher maintenance dose. Reassess once reversible factors are addressed.
+Discuss regular sleep, avoiding binge drinking, medication adherence, seizure first aid and local driving and water-safety restrictions.
+
+tripathi-late-night-hypnotic
+Ch. 29 · exercise 29.1
+Clarify sleep pattern, available sleep time, naps, caffeine, anxiety, pain, nocturia and possible sleep apnoea. Assess falls, cognition and other sedatives.
+Prioritise behavioural insomnia treatment and a regular wake time. A late dose leaves little time for elimination before morning activities.
+Long half-life, active metabolites and reduced hepatic clearance increase residual effects. Older adults also have increased pharmacodynamic sensitivity.
+Even short-acting hypnotics can impair balance and memory. Avoid routine benzodiazepines and Z-drugs in this setting, especially with limited sleep time or alcohol exposure.
+
+tripathi-new-seizures
+Ch. 30 · exercise 30.1
+Time the seizure, clear hazards, cushion the head and turn onto the side when safe. Never restrain or insert objects into the mouth. Call emergency services for prolonged or repeated seizures, injury or breathing problems.
+Right-arm onset suggests a focal seizure spreading bilaterally. Exclude acute metabolic precipitants and assess structural injury promptly.
+Two unprovoked seizures over 24 hours apart usually justify treatment while arranging EEG and imaging. Discuss recurrence risk and safety.
+Choose focal-seizure monotherapy such as lamotrigine or levetiracetam according to titration needs, mood, interactions and reproductive considerations. Optimise one agent before substitution or combination.
+
+tripathi-levodopa-fluctuations
+Ch. 31 · exercise 31.1
+Early-morning and pre-meal stiffness suggests low levodopa exposure at the end of a dose interval. Facial movements around peak effect suggest peak-dose dyskinesia.
+Document dose times, meals, mobility and abnormal movements. Review delayed absorption and competition with dietary amino acids.
+Smaller, more frequent doses can smooth peaks and troughs. A modified night schedule may address morning immobility.
+A COMT or MAO-B inhibitor can prolong benefit but may worsen dyskinesia unless levodopa is reduced. Consider amantadine for troublesome dyskinesia and avoid abrupt withdrawal.
+
+tripathi-pacing-haloperidol
+Ch. 32 · exercise 32.1
+An inner urge to move with repetitive pacing soon after haloperidol escalation suggests akathisia from dopamine D2 blockade.
+Ask specifically about restlessness, relief with movement, hallucinations, distress and suicidality. Screen for rigidity, fever or autonomic disturbance requiring emergency assessment.
+Increasing the dose for presumed relapse may worsen akathisia. Review reduction or switching to an agent with lower extrapyramidal liability.
+Propranolol can help if blood pressure, pulse and airway history permit. A short supervised benzodiazepine course carries sedation and dependence risks.
+
+tripathi-sertraline-first-week
+Ch. 33 · exercise 33.1
+Serotonin reuptake inhibition begins early, but mood improvement usually takes several weeks. Nausea, headache and activation may precede benefit.
+Assess suicidal thoughts, severe agitation, akathisia, manic symptoms and serotonergic combinations. Fever, clonus or confusion requires urgent assessment.
+If tolerable and safe, provide support and close follow-up. Slower titration may reduce adverse effects.
+Review adherence, diagnosis, dose and adequate trial duration before switching. Avoid unnecessary combination therapy and plan drug-specific tapering or washout when changing agents.
+
+tripathi-crush-analgesia
+Ch. 34 · exercise 34.1
+Reduced consciousness and a weak rapid pulse suggest shock or associated head injury. Prioritise airway, oxygenation, haemorrhage control, immobilisation and resuscitation.
+Reduced responsiveness does not establish pain relief. Assess pain alongside neurological and circulatory changes.
+IM and subcutaneous uptake is unpredictable during hypoperfusion. Oral therapy risks aspiration. Monitored IV titration permits prompt adjustment.
+Morphine may worsen hypotension and respiratory depression. A trauma clinician may consider carefully titrated fentanyl or ketamine according to physiology, with airway capability and continuous monitoring.
+
+tripathi-donepezil-tolerance
+Ch. 35 · exercise 35.1
+Donepezil reversibly inhibits acetylcholinesterase. Increased muscarinic activity increases gut motility and secretion. Nicotinic effects can contribute to cramps.
+Check fluid loss, weight, pulse, syncope and concomitant rate-slowing medicines. Severe symptoms require prompt review before further dosing.
+One week is too early to judge cognitive benefit. Record baseline function and caregiver observations and reassess over weeks to months.
+Delay escalation if poorly tolerated. Consider a different cholinesterase inhibitor such as transdermal rivastigmine or, in appropriate dementia stages, memantine.
+
+tripathi-captopril-collapse
+Ch. 36 · exercise 36.1
+Furosemide rapidly reduces circulating volume, increasing dependence on angiotensin II to maintain pressure. Captopril removes that compensatory vasoconstriction.
+First-dose hypotension may be profound. Assess airway, perfusion, ECG, oxygenation, renal function and electrolytes urgently and exclude arrhythmia, bleeding or cardiogenic shock.
+Position safely and withhold further pressure-lowering doses pending evaluation. Give cautious monitored fluid replacement only if depleted, considering pulmonary congestion.
+Assess volume status before initiation, avoid excessive diuresis and start low with supervised pressure and renal checks.
+
+tripathi-beta-blocker-timing
+Ch. 38 · exercise 38.1
+Beta blockade initially reduces heart rate and contractility. Starting during shock or unstable decompensation can worsen output.
+Over time, reducing sympathetic toxicity, arrhythmia risk and adverse remodelling improves survival in stable heart failure with reduced ejection fraction.
+Begin an evidence-based agent such as carvedilol, bisoprolol or extended-release metoprolol succinate once adequately decongested and haemodynamically stable.
+Use a low starting dose and gradual titration. Monitor pulse, pressure, conduction, weight and worsening congestion alongside other guideline-directed therapies.
+
+tripathi-angina-bronchodilator
+Ch. 40 · exercise 40.1
+Nonselective beta blockade may constrict airways and oppose inhaled salbutamol. Ipratropium does not eliminate this risk.
+If beta blockade is indicated, a low-dose beta-1 selective agent such as bisoprolol may suit stable COPD. Selectivity decreases at higher exposure. Monitor wheeze and exercise capacity.
+A calcium-channel blocker such as amlodipine can prevent angina without bronchial beta blockade. Sublingual nitrate provides rapid symptom relief.
+Address long-term event risk separately through lipid lowering, appropriate antiplatelet therapy, smoking cessation and blood pressure control.
+
+tripathi-iron-route
+Ch. 44 · exercise 44.1
+Verify iron deficiency, daily elemental iron content rather than mixture volume, adherence and interfering food or medicines.
+Ferric iron needs solubilisation and reduction for efficient uptake. Rabeprazole suppresses gastric acid and can impair absorption of non-haem iron.
+Review the indication for acid suppression and consider a suitable ferrous salt with a tolerable schedule. Check haemoglobin response and replenish stores.
+Investigate malabsorption and occult loss if response remains inadequate. IV iron is appropriate when oral therapy fails, is intolerable or rapid replacement is necessary.
+
+tripathi-bleeding-antibiotic
+Ch. 45 · exercise 45.1
+Broad-spectrum antibiotics may reduce intestinal vitamin K production. Illness, altered intake and interacting medicines can amplify warfarin activity.
+Check baseline and early repeat INR during antibiotic therapy and after cessation. Counsel about bruising, haematuria and gastrointestinal bleeding.
+Active bleeding with falling haemoglobin needs urgent assessment of circulation, bleeding site, blood count and coagulation. Withhold warfarin and review the antibiotic.
+Major bleeding generally requires urgent four-factor prothrombin complex concentrate plus IV vitamin K alongside resuscitation. Lesser bleeding is managed according to INR, severity and thrombotic risk.
+
+tripathi-ulcer-antibiotic
+Ch. 47 · exercise 47.1
+Recurrent duodenal ulcer raises suspicion of H. pylori. Review NSAIDs, adherence and alarm features, and provide appropriate acid suppression for healing.
+Seek referral for stool antigen, breath testing or endoscopic assessment when feasible. Recent antibiotics and proton pump inhibitors can produce false-negative results.
+If testing is genuinely unavailable, weigh empiric eradication against resistance and unnecessary exposure under regional guidance. Document prior nitroimidazole and fluoroquinolone exposure.
+Use a complete locally supported combination, avoiding empiric reuse of resistance-prone drugs. Arrange proof of eradication at least four weeks after antibiotics and two weeks off a PPI when feasible.
+
+tripathi-antiemetic-reaction
+Ch. 48 · exercise 48.1
+Torticollis, jaw spasm and sustained upward gaze soon after an antiemetic suggest acute dystonia with an oculogyric crisis.
+Metoclopramide or prochlorperazine can block nigrostriatal D2 receptors, producing relative cholinergic excess. Children are particularly susceptible.
+Stop the suspected medicine, verify the administered dose and assess airway urgently because laryngeal involvement can threaten ventilation.
+Emergency clinicians use an age-appropriate parenteral anticholinergic or antihistamine such as diphenhydramine. Observe for recurrence and document the reaction.
+
+tripathi-febrile-diarrhoea
+Ch. 49 · exercise 49.1
+Check pulse, pressure, mucosa, urine output and ability to drink. Replace ongoing losses with oral rehydration solution and continue feeding. IV fluid is indicated if severe dehydration develops or drinking fails.
+Fever, tenesmus or blood suggests inflammatory disease. Assess sepsis, immune status and exposure history. Obtain stool studies, including Shiga toxin testing when indicated.
+Many cases resolve without antibiotics. Severe presumptive shigellosis or systemic illness may justify empiric treatment guided by local susceptibility, followed by targeted therapy. Avoid antibiotics in suspected Shiga toxin-producing E. coli infection.
+Avoid loperamide and other motility suppressants with fever or inflammatory diarrhoea because of retention and colonic complications. Reassess worsening pain or systemic signs.
+
+tripathi-surgical-prophylaxis
+Ch. 50 · exercise 50.1
+Distinguish low-risk elective laparoscopy, often requiring no prophylaxis, from open or higher-risk biliary operations. Assess diabetes, immune suppression, jaundice, recent inflammation and likely spillage or conversion.
+If indicated, target expected skin and biliary organisms using the local surgical protocol. Check severe allergy history and prior resistant isolates.
+A typical prophylactic example in a 60 kg adult is cefazolin 2 g IV within 60 minutes before incision. Confirm local agent choice, weight thresholds and contraindications.
+Redose for prolonged surgery according to drug half-life or major blood loss. Stop at closure in uncomplicated prophylaxis. Established infection requires a separate treatment plan.
+
+tripathi-sinusitis-antidepressant
+Ch. 51 · exercise 51.1
+Purulence alone does not distinguish viral from bacterial disease. Establish whether symptoms persist without improvement for at least ten days, begin severely with sustained high fever and facial pain, or worsen after initial recovery.
+Assess orbital or neurological signs urgently. Uncomplicated early illness often warrants supportive care and safety-net review.
+Moxifloxacin and amitriptyline can both prolong QT, increasing the risk of torsades, especially with electrolyte depletion.
+If bacterial treatment is justified, consider amoxicillin with or without clavulanate according to local guidance, allergy and prior exposure. Other QT-prolonging drugs also require scrutiny.
+
+tripathi-suspected-enteric-fever
+Ch. 52 · exercise 52.1
+Assess hydration, mental state, abdominal guarding, bleeding and sepsis. Obtain cultures before treatment when feasible. Deterioration warrants prompt empirical therapy rather than waiting for results.
+Clarify prior tablets and regional resistance. Oral azithromycin may suit uncomplicated susceptible infection. Severe disease generally needs admission and parenteral treatment, such as ceftriaxone where likely active.
+The exercise illustrates 75 mg/kg × 25 kg = 1,875 mg ceftriaxone per day. Check the current paediatric protocol for dose ceiling and full course, often 10–14 days with ceftriaxone, adjusted for complications.
+One active drug generally suffices. Suspected extensive resistance or complications warrant specialist input. Review susceptibility and response before broadening or narrowing coverage.
+
+tripathi-cervicitis-partner
+Ch. 53 · exercise 53.1
+Pelvic tenderness and dyspareunia raise concern for ascending pelvic inflammatory disease. Check pregnancy, systemic illness, guarding and abscess risk. Exclude ectopic pregnancy urgently when relevant.
+Obtain gonococcal and chlamydial tests where possible without delaying indicated empiric treatment. Offer HIV and syphilis testing.
+For likely PID in a suitable nonpregnant outpatient, a common approach combines ceftriaxone, doxycycline and metronidazole to cover gonococci, chlamydia and anaerobes. Pregnancy, severe illness or unreliable follow-up favours referral.
+Arrange evaluation and presumptive treatment of recent partners for both infections. Avoid sexual contact until treatment is completed, symptoms settle and partners are treated. Reassess within 72 hours.
+
+tripathi-renal-antibiotic-dosing
+Ch. 54 · exercise 54.1
+Confirm clinical and radiological evidence of ventilator-associated pneumonia. Obtain respiratory and blood cultures and review prior antibiotics, resistant isolates and the ICU antibiogram.
+Cefotaxime does not reliably cover Pseudomonas. Gentamicin has limited pulmonary penetration and renal toxicity. Check whether a better active antipseudomonal backbone is available before accepting this pair.
+Verify weight, stability of creatinine clearance and urine output. Use a renal dosing reference separately for each drug. Loading exposure depends mainly on distribution, while maintenance depends on clearance.
+At 50 mL/min gentamicin may accumulate. Apply the institutional weight-based regimen and correctly timed concentrations to determine subsequent doses or intervals. Monitor creatinine, hearing and concomitant nephrotoxins.
+Review cultures early and discontinue unnecessary combination therapy.
+
+tripathi-recurrent-cystitis
+Ch. 55 · exercise 55.1
+Fever makes simple cystitis uncertain. Check flank pain, vomiting, haemodynamics, pregnancy status, renal function and prior cultures. Suspected pyelonephritis during pregnancy warrants urgent hospital assessment.
+Choose pregnancy-compatible therapy with adequate tissue penetration guided by local resistance, such as a suitable cephalosporin. Adjust to urine susceptibility. Nitrofurantoin and oral fosfomycin are unsuitable for renal infection.
+Support hydration and consider paracetamol after checking contraindications. Symptom relief alone cannot treat systemic infection.
+Document culture-confirmed recurrences, triggers and structural risks before prevention. Persistent recurrence may justify susceptibility-guided continuous or post-coital prophylaxis with pregnancy-specific review.
+
+tripathi-interrupted-therapy
+Ch. 56 · exercise 56.1
+Previous interruption raises concern for relapse with acquired resistance. Reinfection is also possible. Smear positivity establishes neither species nor susceptibility.
+Institute airborne precautions, notify the TB programme and urgently transfer specimens for rapid molecular testing, culture and susceptibility testing, including rifampicin and isoniazid.
+Review the previous regimen, treatment interruptions, adverse effects, contacts and HIV status. Arrange prompt specialist-guided treatment after sampling, particularly if clinically unwell.
+Use current programme regimens selected by resistance profile. Avoid simply restarting leftovers, adding a single drug or automatically using obsolete retreatment schedules.
+Arrange adherence support, toxicity checks, sputum follow-up and contact evaluation.
+
+tripathi-leprosy-recurrence
+Ch. 57 · exercise 57.1
+Distinguish relapse or reinfection from inflammatory reactions, including erythema nodosum leprosum. Persistent smear positivity may include nonviable bacilli.
+Review original classification, treatment duration, adherence, interval since cure, lesion evolution and serial bacterial indices. Seek specialist histology and resistance testing when possible.
+Document sensory and motor deficits. New nerve-function impairment requires urgent assessment and treatment to prevent disability.
+Confirmed susceptible multibacillary recurrence generally requires programme-directed multidrug therapy with rifampicin, clofazimine and dapsone. Resistance requires a specialist alternative. Reactions need separate anti-inflammatory care.
+
+tripathi-candida-diabetes
+Ch. 58 · exercise 58.1
+Oesophageal involvement requires systemic therapy. Oral fluconazole is well absorbed and commonly used for 14–21 days if swallowing is possible and susceptibility is likely.
+If oral treatment is impractical, consider IV fluconazole or an echinocandin, then switch when able. Reassess persistent symptoms for resistant Candida or other diagnoses.
+Fluconazole inhibits CYP2C9 and can raise glibenclamide exposure. Reduced food intake further increases the risk of prolonged hypoglycaemia.
+Monitor glucose closely and arrange supervised adjustment of diabetes therapy. Review renal and liver function, other interactions and underlying immune risks.
+
+tripathi-occupational-exposure
+Ch. 60 · exercise 60.1
+A puncture with blood from an untreated HIV-positive source is a significant exposure. Wash with soap and water, report immediately and document depth, device, visible blood and timing.
+Urgently initiate eligible prophylaxis as soon as possible, ideally within hours and generally no later than 72 hours. Do not wait for baseline test results.
+Verify current national HIV programme or WHO PEP guidance and institutional occupational-exposure protocol. A common three-drug course uses tenofovir, lamivudine or emtricitabine, and dolutegravir for 28 days.
+Check renal function, pregnancy, interactions, dosing by age and weight, source resistance and baseline HIV, hepatitis B and C status. Arrange follow-up testing, hepatitis B protection and adherence support.
+
+tripathi-vivax-recurrence
+Ch. 61 · exercise 61.1
+Early recurrent parasitaemia suggests inadequate blood-stage clearance from vomiting, poor absorption, incorrect dosing, substandard medicine or chloroquine resistance. Relapse, reinfection and missed mixed infection remain possible.
+Repeat species identification and quantify parasitaemia. Evaluate severity and verify weight-based intake, product and local resistance patterns.
+Treat suspected chloroquine-resistant uncomplicated vivax with an effective locally recommended artemisinin combination. Severe malaria needs urgent parenteral treatment.
+Primaquine targets hypnozoites and cannot replace effective blood-stage therapy. Review the completed radical-cure course, quantitative G6PD result, haemoglobin, haemolysis, pregnancy and breastfeeding before continuing or repeating it.
+
+tripathi-liver-abscess-route
+Ch. 62 · exercise 62.1
+Metronidazole acts against invasive trophozoites. Vomiting initially compromises oral dosing, making IV delivery reasonable.
+High oral bioavailability supports switching once intake is reliable. Count both routes toward the planned tissue-active course.
+Radiological healing may lag for months. A shrinking cavity with clinical recovery alone does not require repeated metronidazole.
+Follow tissue therapy with a luminal amoebicide such as paromomycin to eliminate intestinal carriage even if stool examination is negative.
+Persistent fever, enlargement or rupture risk warrants reassessment of diagnosis, bacterial infection and drainage indications.
+
+tripathi-neurocysticercosis
+Ch. 63 · exercise 63.1
+Confirm viable parenchymal disease and exclude ocular involvement, hydrocephalus, diffuse oedema and extraparenchymal cysts. Assess intracranial pressure before provoking inflammation.
+Control seizures promptly with an appropriate antiseizure agent. Address raised intracranial pressure first and defer antiparasitic drugs while unsafe.
+For more than two viable parenchymal cysts without contraindications, specialist protocols generally combine albendazole and praziquantel for 10–14 days.
+Begin corticosteroid coverage before antiparasitic therapy to limit inflammatory oedema. Review interactions, blood counts and liver safety. Repeat imaging and individualise seizure-treatment duration.
+
+practice-rash
+Chs. 6 and 51 · Antimicrobial hypersensitivity
+Establish latency from first and last doses, rash morphology, distribution, itching, recurrence, prior tolerance and response to withdrawal. Review photographs or hospital records.
+Urticaria, swelling, breathing difficulty or hypotension suggests immediate hypersensitivity. Blisters, painful mucosa, fever, facial oedema or organ injury raise concern for severe delayed reactions.
+Record co-trimoxazole as trimethoprim plus sulfamethoxazole, including route, date, treatment and all concurrent drugs or infections. Either component may be responsible.
+Avoid an indiscriminate label covering every antibiotic. Seek specialist evaluation before future exposure and avoid rechallenge after severe cutaneous reactions.
+
+practice-slimming
+Chs. 9 and 35 · Adrenergic and central stimulation
+Identify the actual product, ingredients, dose escalation and timing. Include nicotine replacement, smoking, caffeine, decongestants and possible undeclared stimulants.
+Sympathomimetic appetite suppressants can increase catecholamine signalling. Nicotine stimulates autonomic ganglia and adrenal release, adding to tachycardia, hypertension and insomnia.
+Check pulse, pressure, temperature, mental state and ECG. Chest pain, syncope, severe hypertension, arrhythmia or agitation requires emergency assessment.
+Assess tolerance, craving, impaired control, withdrawal, continued use despite harm and disordered eating. Avoid further unverified stimulant exposure and arrange support.
+
+practice-garden
+Chs. 7 and 8 · Cholinergic toxicity
+The combination suggests cholinesterase inhibition. Muscarinic stimulation causes lacrimation, bronchial secretion and bronchospasm. Nicotinic overstimulation leads from fasciculation to neuromuscular failure.
+Atropine blocks muscarinic receptors and improves secretions and ventilation. It neither reactivates the enzyme nor directly restores skeletal muscle transmission.
+Progressive weakness despite a clearer chest is dangerous. Reassess respiratory strength, gas exchange and airway protection continuously and provide ventilatory support as needed.
+Identify the active chemical and exposure route safely. Consult toxicology regarding oximes for suspected organophosphates, delayed weakness and alternative diagnoses.
+
+practice-sleep-shifts
+Chs. 29 and 33 · Hypnotics and anxiety
+Establish sleep opportunity, shift timing, caffeine, apnoea symptoms, persistent excessive worry, mood symptoms and effects on safe driving.
+Circadian disruption calls for protected sleep, appropriate timing of light and behavioural strategies. Chronic anxiety may respond to psychotherapy or an SSRI over several weeks.
+A benzodiazepine can rapidly sedate and reduce anxiety but impairs reaction time, especially with long half-life, active metabolites or alcohol.
+Repeated use can lead to tolerance, dependence and rebound symptoms. Avoid borrowed medication and driving when sleepy or impaired. Review occupational safety before prescribing.
+
+practice-family-screen
+Chs. 6 and 61 · G6PD deficiency and antimalarials
+Ask about the original itinerary, drug or brand, timing, pallor, dark urine, fever, transfusion and concurrent infection. Seek the prescription and previous laboratory results.
+Familial episodes suggest inherited G6PD deficiency. Oxidant agents such as primaquine can precipitate haemolysis. Exclude hepatic injury and malaria itself.
+Quantitative G6PD activity may appear normal during acute haemolysis as older deficient cells disappear, or after transfusion. Repeat after recovery when needed.
+Choose prophylaxis by destination, species, resistance, pregnancy and comorbidities. Do not use primaquine or tafenoquine without appropriate quantitative eligibility testing.
+
+practice-dental-culture
+Chs. 50 and 52 · Antibacterial selection
+Reassess drainage, facial spread, trismus, airway symptoms and systemic illness. Fever supports adjunctive antibiotics, while deep-space infection requires urgent referral.
+Identify the implicated penicillin, timing, symptoms, treatment and subsequent tolerance. Distinguish gastrointestinal intolerance from anaphylaxis or severe delayed skin injury.
+Cover oral streptococci and anaerobes as clinically indicated. Metronidazole alone leaves aerobic streptococcal gaps. Select alternatives according to allergy risk and local guidance.
+Review culture quality, susceptibility and response to source control. Narrow therapy and reassess persistent fever rather than automatically broadening coverage.
+
+practice-antacid
+Ch. 53 · Tetracycline absorption
+Doxycycline binds polyvalent cations such as iron, calcium, magnesium and aluminium, forming poorly absorbed complexes.
+Verify supplement and antacid ingredients, interval between products, dose, formulation, vomiting, diarrhoea and storage. Separate mineral products according to the specific product instructions.
+Take with adequate water and remain upright to reduce oesophageal injury. Determine whether the prescribed duration and expected response interval have elapsed.
+Reassess diagnosis, adherence, susceptibility and complications before concluding resistance or changing antibiotics. Persistent fever after travel needs prompt evaluation.
+
+practice-formulary
+Chs. 5 and 19 · Essential medicines and insulin
+Compare licensed source, quality assurance, human insulin versus analogue, concentration, device, onset, peak and duration. Match basal or meal coverage to actual patient needs.
+Assess meal regularity, monitoring capacity, dexterity, hypoglycaemia risk and ability to understand switching instructions. One product may not cover every regimen.
+Verify unopened cold-chain requirements and product-specific in-use temperature and expiry limits. Avoid freezing or excessive heat and plan safe storage during transport and power interruptions.
+Compare independent evidence for glucose control, severe hypoglycaemia and adherence. Include needles, testing, training, wastage and supply continuity in total cost rather than relying on promotional claims.
+
+practice-transplant
+Chs. 58, 65 and 71 · Ciclosporin interactions
+Several azoles inhibit CYP3A-mediated ciclosporin metabolism and some affect intestinal transport. The magnitude varies by azole, formulation and dose.
+Increased exposure can constrict renal arterioles, reducing filtration and raising creatinine. Hypertension and hyperkalaemia may coexist.
+Verify baseline and correctly timed repeat ciclosporin concentrations, renal trend, urine output, pressure, electrolytes and other nephrotoxins. Consider dehydration, rejection, obstruction and infection.
+Contact the transplant team urgently for monitored adjustment or an alternative antifungal. Repeat monitoring after azole discontinuation because ciclosporin levels may fall.
+
+practice-gout
+Chs. 14 and 15 · Gout and anti-inflammatory therapy
+Podagra suggests a gout flare. Exclude septic arthritis urgently when indicated, even if crystals are present. Consider trauma, cellulitis and calcium pyrophosphate disease.
+Review renal function, ulcer history, anticoagulants, interacting drugs and the exact old prescription. Serum urate may be normal during an attack.
+NSAIDs risk recurrent bleeding and kidney injury. Reduced renal clearance and strong CYP3A or P-glycoprotein inhibitors increase colchicine toxicity.
+A short corticosteroid course or intra-articular treatment may be suitable once infection is excluded. Consider glycaemic effects. Long-term urate control is separate from acute symptom relief.
+
+practice-recovery
+Ch. 25 · Residual neuromuscular blockade
+Pancuronium competitively blocks muscle nicotinic receptors without producing unconsciousness. Wakefulness and hand grip do not establish adequate recovery.
+Support airway and ventilation immediately. Assess carbon dioxide, oxygenation, temperature, opioids, renal function and quantitative train-of-four response at the adductor pollicis.
+After adequate spontaneous recovery, neostigmine increases acetylcholine to compete with the blocker. Pair with an antimuscarinic such as glycopyrrolate to limit bradycardia and secretions.
+Deep blockade may require continued ventilation. Confirm a quantitative train-of-four ratio of at least 0.9 and adequate clinical airway function before extubation.
+
+practice-facial-cream
+Chs. 20 and 66 · Topical treatment and corticosteroid toxicity
+Identify every ingredient, steroid potency, quantity, application frequency and duration. Ask about eyelids, occlusion, other cosmetics and sharing of prescription medicines.
+Thin facial skin increases absorption. Potent corticosteroids can cause acneiform eruptions, atrophy, telangiectasia, perioral dermatitis and pigment change.
+Confirm vitiligo against fungal infection, post-inflammatory change and drug-related hypopigmentation. Review lesion borders, scale, distribution and progression.
+Arrange supervised withdrawal or adjustment of inappropriate products. For confirmed facial vitiligo consider specialist-guided topical calcineurin inhibition, sun protection and follow-up.
+
+practice-exercise
+Ch. 10 · Beta-adrenoceptor blockade
+Atenolol reduces beta-1-mediated sinus acceleration, atrioventricular conduction and contractility. Resting pulse falls and peak exercise cardiac output may be limited.
+Assess timing, resting and standing pressure, heart rate, hydration, renal function and ECG. Distinguish drug effect from conditioning and conduction disease.
+Syncope, chest pain, severe breathlessness, hypotension or marked symptomatic bradycardia requires urgent evaluation.
+Review verapamil, diltiazem, digoxin and other rate-slowing agents, including beta-blocker eye drops. Reassess indication and dose without abrupt unsupervised cessation.
+
+practice-activation
+Chs. 32 and 33 · Mania and antidepressant activation
+Decreased need for sleep, increased activity and risky spending suggest mania or hypomania. A previous spontaneous episode increases suspicion of bipolar illness rather than isolated antidepressant activation.
+Clarify duration, impairment, psychosis, mood elevation or irritability, family history and collateral observations. Review antidepressant changes, steroids, stimulants, substances and thyroid disease.
+Assess suicide risk, agitation, exploitation, finances, driving and capacity. Severe impairment or immediate danger calls for emergency psychiatric care.
+Obtain prompt specialist review of antidepressant continuation and appropriate antimanic treatment. Avoid escalating antidepressant monotherapy.
+
+practice-procedure
+Chs. 27 and 29 · Premedication and sedation
+Snoring and witnessed pauses suggest obstructive sleep apnoea. Clarify prior drug, dose, delayed recovery, airway intervention, daytime somnolence, CPAP use and sedative co-exposures.
+Sedatives reduce upper-airway tone and arousal. Opioids further depress ventilatory drive. Routine sedation may carry more risk than benefit.
+Use explanation and reassurance for anxiety. If medication is essential, anaesthesia staff should individualise and titrate it with monitoring and airway support available.
+Communicate suspected apnoea and prior oversedation at handover. Plan opioid-sparing analgesia, appropriate CPAP, monitored oxygenation and ventilation, and observation before discharge.
+
+practice-convulsions
+Ch. 30 · Convulsive status epilepticus
+Repeated seizures without recovery constitute an emergency. Ask onset, last normal consciousness, duration, drug names, doses, routes, times and effects, including prehospital rescue medication.
+Protect the airway, support ventilation and circulation, check glucose immediately and assess reversible causes while treatment proceeds.
+A rapidly acting benzodiazepine is first line. IV lorazepam suits established access. IM midazolam or an approved buccal or intranasal rescue route avoids waiting for a vein.
+Count prior doses to avoid excessive sedation. Monitor breathing, oxygenation, ECG and pressure continuously with assisted ventilation ready.
+Persistent convulsions require prompt escalation to a protocol-directed longer-acting agent such as levetiracetam and intensive care for refractory seizures.

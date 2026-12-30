@@ -1,0 +1,33 @@
+body:has(.resource-dialog[open]) {
+  overflow: hidden;
+}
+.resource-dialog {
+  width: min(960px, 96vw);
+  max-width: 96vw;
+  max-height: 92dvh;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 0;
+  border-radius: 18px;
+  overscroll-behavior: contain;
+}
+.resource-dialog::backdrop {
+  background: #060c18bf;
+  backdrop-filter: blur(4px);
+}
+.resource-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: var(--side);
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line);
+  z-index: 5;
+}
+.resource-body {
+  padding: clamp(12px, 3vw, 28px);
+  overflow-wrap: anywhere;
+}

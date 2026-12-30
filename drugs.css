@@ -1,0 +1,56 @@
+.drug-review {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.drug-review > p, .drug-review small, .drug-count {
+  color: var(--muted);
+  font-size: .88rem;
+}
+.drug-review input {
+  background: var(--bg);
+  width: 100%;
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 10px;
+}
+.drug-filters, .drug-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 14px 0;
+}
+.drug-filters button, .drug-count button {
+  font-size: .86rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 8px 12px;
+}
+.drug-filters button[aria-pressed=true] {
+  background: var(--mint);
+  color: var(--side);
+}
+.drug-count { justify-content: space-between }
+.drug-count button, .drug-detail strong { color: var(--mint) }
+.drug-row { border-top: 1px solid var(--line) }
+.drug-row button {
+  width: 100%;
+  padding: 14px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  font-weight: 700;
+}
+.drug-row button svg { flex: none }
+.drug-row button[aria-expanded=true] svg { transform: rotate(180deg) }
+.drug-row small { display: block; font-weight: 500; font-size: .8rem }
+.drug-detail {
+  padding: 0 10px 0 14px;
+  margin: 0 0 18px;
+  border-left: 2px solid var(--mint);
+}
+.drug-detail p { margin: 8px 0 }
+.drug-review button:hover { color: var(--mint); border-color: var(--mint) }
+.drug-review button[aria-pressed=true]:hover { color: var(--side) }

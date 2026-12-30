@@ -1,0 +1,517 @@
+sources
+From molecule to medicine
+Ch. 1 · p. 1
+A drug modifies biological function. A medicine is a preparation used to prevent, diagnose or treat disease, formulated for a particular route and dose.
+Natural|Morphine is an opium alkaloid. Purification and standardisation reduce variability.
+Synthetic|Paracetamol is made by chemical synthesis, permitting reproducible large-scale manufacture.
+Biological|Recombinant insulin uses engineered cells. Protein degradation limits oral delivery.
+
+routes
+Choosing a route
+Ch. 1 · pp. 1–14
+Swallow tablet → disintegration and dissolution → intestinal uptake → portal blood → first pass → systemic circulation
+Oral|Paracetamol tablets are convenient, cheap and suitable for self-use. Food, vomiting, gut disease and first-pass loss make exposure variable.
+Sublingual|Glyceryl trinitrate enters systemic veins rapidly and avoids initial hepatic extraction. Only small, potent doses fit.
+Rectal|Diazepam can be given when swallowing fails. Absorption varies and hepatic bypass is partial.
+Intravenous|Immediate systemic delivery, bioavailability 100%, precise titration. Rapid toxicity is hard to reverse. Requires sterile access and risks phlebitis.
+IM / SC|Depot antipsychotics release slowly from muscle. Insulin absorbs from subcutaneous tissue. Pain, infection and poor perfusion limit both.
+Other|Inhaled salbutamol targets airways. Topical hydrocortisone targets skin. Transdermal nicotine provides sustained systemic delivery.
+Injections bypass gastrointestinal degradation and allow treatment in unconscious patients. Consider bleeding risk before IM injection and avoid oral administration with an unprotected airway.
+
+disposition
+Disposition and elimination kinetics
+Chs. 2–3 · pp. 15–44
+Absorption → plasma and tissue distribution → metabolism → renal or biliary excretion
+First order|A constant fraction disappears per unit time. Rate = k × concentration. Half-life is constant. Most drugs follow this within the therapeutic range.
+Zero order|Saturated pathways eliminate a nearly fixed amount per unit time. Half-life changes with concentration. Examples include ethanol at usual intoxicating levels and high-dose salicylate.
+Example|Starting at 100 mg, 50% removal per hour leaves 50 then 25 mg. Fixed removal of 30 mg per hour leaves 70 then 40 mg.
+Filtration acts on free drug. Active secretion and passive tubular reabsorption modify renal clearance.
+Loading dose depends on target concentration × apparent volume of distribution ÷ bioavailability. Maintenance rate depends on target concentration × clearance ÷ bioavailability.
+Reduced renal clearance prolongs half-life and increases accumulation. Review renal function, lower maintenance exposure or extend the interval as appropriate. Protein binding changes can make total levels misleading.
+
+monitoring
+Therapeutic drug monitoring
+Chs. 3, 5, 7
+Confirm indication → record dose and sampling time → assay → compare with response and toxicity → reassess
+Useful for narrow therapeutic windows, unexplained toxicity, adherence questions or unpredictable clearance. Examples include lithium, phenytoin and aminoglycosides.
+Separate plasma or serum as specified. Calibrated immunoassays use antibody binding. Chromatography separates analytes before detection. Run controls and check units.
+A trough is sampled just before a dose when indicated. Steady state often takes four to five half-lives. Suspected poisoning needs urgent assessment without waiting for steady state.
+Check albumin, kidney function, interacting drugs and time since last dose. Follow trends under comparable conditions. Clinical toxicity can occur within a reported range.
+After pesticide exposure, red cell acetylcholinesterase better reflects synaptic inhibition than plasma butyrylcholinesterase. Compare serial activity with baseline where available. Treat clinical findings urgently.
+
+metabolism
+Biotransformation and CYP enzymes
+Chs. 3 and 71 · pp. 28, 987
+Lipid-soluble parent → functionalisation or conjugation → usually more polar product → easier elimination
+Phase I|Oxidation, reduction or hydrolysis exposes a functional group. Hepatic microsomal CYP enzymes mediate many oxidations.
+Phase II|Glucuronidation, acetylation, sulfation and glutathione conjugation can occur directly without phase I.
+Inactivation|Lidocaine undergoes extensive hepatic metabolism, limiting oral availability for systemic antiarrhythmic action.
+Activation|Enalapril is hydrolysed to enalaprilat. Codeine forms morphine via CYP2D6. Diazepam yields longer-lived active metabolites.
+Toxic products|Paracetamol forms some NAPQI. Glutathione normally detoxifies it. Excess formation with depleted stores injures hepatocytes.
+Inducers|Rifampicin, carbamazepine, phenytoin and phenobarbital increase enzyme capacity over days. Rifampicin can lower hormonal contraceptive exposure and efficacy.
+Inhibitors|Clarithromycin, erythromycin, ketoconazole and cimetidine inhibit selected enzymes. Reduced clearance may rapidly raise substrate toxicity.
+Predict the effect separately for active parent and active metabolite. Inducing clearance usually weakens an active parent, while blocking prodrug activation can cause treatment failure.
+
+interactions
+Predict an interaction
+Ch. 71 · p. 987
+Pharmaceutical|Incompatible drugs precipitate or degrade before reaching the patient. Check IV compatibility.
+Pharmacokinetic|Calcium chelates tetracycline in the gut. Enzyme induction reduces exposure to many substrates. Inhibiting renal secretion can prolong exposure.
+Pharmacodynamic|Opioids and benzodiazepines add respiratory depression. NSAIDs and anticoagulants increase bleeding by different mechanisms.
+Reconcile prescriptions, nonprescription drugs and supplements. Check recent starts and stops, choose alternatives where possible and specify monitoring for both toxicity and loss of effect.
+
+receptors
+Pharmacodynamics and drug targets
+Ch. 4 · pp. 45–70
+Drug binds target → signal changes → cellular response → organ effect
+Pharmacodynamics describes what a drug does to the body, including mechanism and the relation between concentration and effect.
+Receptors|Salbutamol stimulates β₂ receptors. Atropine competitively blocks muscarinic receptors.
+Enzymes|Aspirin irreversibly acetylates cyclooxygenase. Enalaprilat inhibits ACE.
+Ion channels|Lidocaine blocks voltage-gated sodium channels. Amlodipine blocks L-type calcium channels.
+Transporters|Fluoxetine inhibits serotonin reuptake. Furosemide inhibits the Na/K/2Cl cotransporter.
+Physical or chemical actions|Mannitol retains tubular water by osmosis. Antacids neutralise gastric acid without receptor binding.
+
+response
+Dose–response and physiological antagonism
+Ch. 4 · p. 45
+Potency|A lower EC50 means less drug is needed for half-maximal effect. A right shift means reduced potency.
+Efficacy|The maximum effect is Emax. A partial agonist produces less maximal response than a full agonist in the same system.
+Competitive antagonism|Reversible competition at one receptor typically shifts the agonist curve right with preserved maximum.
+Physiological antagonism|Two agonists at different receptors produce opposite effects on one function. Histamine contracts bronchi through H1 while adrenaline relaxes them through β₂. Insulin lowers glucose while glucagon raises it.
+Functional opposition requires no displacement. Its magnitude depends on tissue reserve and baseline tone. A parallel shift is not implied.
+Age, receptor desensitisation, disease and genetic variants can change sensitivity or maximal response. Reduced clearance changes exposure at a given dose even if receptor sensitivity is unchanged.
+
+reactions
+Adverse drug reactions
+Chs. 5–6 · pp. 71, 92
+An ADR is a harmful, unintended response at doses normally used for prevention, diagnosis or treatment. Iatrogenic disease is illness caused by medical intervention.
+A · augmented|Predictable and dose related. Insulin causes hypoglycaemia and warfarin causes bleeding.
+B · bizarre|Unpredictable from ordinary pharmacology. Examples include penicillin anaphylaxis and haemolysis after primaquine in G6PD deficiency.
+C / D|Chronic exposure can suppress the adrenal axis with steroids. Delayed harm includes fetal malformation from teratogen exposure.
+E / F|End-of-use reactions include clonidine rebound hypertension. Failure includes reduced contraceptive efficacy during enzyme induction.
+Allergy involves immunity. Idiosyncrasy denotes unusual individual susceptibility. Document agent, timing, phenotype and severity. Assess alternative causes, manage harm and report suspected reactions.
+Pregnancy requires balancing untreated disease against fetal and maternal risks. Check gestational age, placental transfer and current safety data. Prefer established options, avoid unnecessary combinations and use effective minimum exposure. Review essential therapy before changing it.
+
+toxicity
+Recognising toxicity
+Chs. 5–6, 8
+Excess intake or impaired elimination → excessive target effect or organ damage → clinical syndrome
+Assess airway, breathing, circulation, temperature, ECG and glucose. Establish timing, formulation and co-exposures. Seek emergency toxicology advice.
+For antimuscarinic delirium look for dry flushed skin, enlarged pupils, tachycardia, urinary retention and hyperthermia. Stop exposure, support ventilation, cool and monitor.
+Severe agitation or seizures may require monitored benzodiazepines. Specialist use of physostigmine is limited to selected pure antimuscarinic syndromes after ECG assessment. Avoid in suspected tricyclic poisoning or conduction block.
+
+genetics
+Pharmacogenetic susceptibility
+Chs. 4, 6, 25, 30, 61
+G6PD deficiency|Reduced antioxidant defence makes erythrocytes susceptible to oxidant haemolysis with primaquine. Check enzyme activity before radical cure.
+CYP2C9|Reduced function decreases phenytoin clearance. Saturable metabolism amplifies toxicity. Monitor nystagmus, ataxia and levels.
+HLA-B*15:02|Increased severe cutaneous reaction risk with carbamazepine and phenytoin. Consider ancestry, testing guidance and alternatives.
+BCHE variants|Slow plasma hydrolysis of succinylcholine can prolong paralysis and apnoea. Maintain sedation and ventilation until recovery.
+NAT2|Slow acetylation increases isoniazid exposure and neuropathy risk. CYP2D6 variation alters codeine activation and analgesia.
+
+dependence
+Tolerance, dependence and withdrawal
+Chs. 6, 28, 29, 34
+Repeated exposure → compensatory adaptation → withdrawal after abrupt cessation
+Tolerance means less response to the same exposure. Physical dependence produces withdrawal. Compulsive use despite harm is a separate behavioural disorder.
+Opioids|Yawning, lacrimation, mydriasis, cramps and diarrhoea. Address dehydration, craving and relapse risk.
+Alcohol or sedatives|Tremor, autonomic overactivity, seizures or delirium can be life-threatening. Arrange monitored withdrawal and individualised tapering where relevant.
+Nicotine|Irritability, craving, sleep disturbance and appetite change. Behavioural support improves cessation.
+Prevent complications, relieve symptoms, maintain engagement and plan long-term care. Reduced opioid tolerance after abstinence increases overdose risk.
+
+essential
+Essential medicines
+Ch. 5 · p. 71
+Essential medicines meet priority health needs and should be continuously available in appropriate dosage forms, assured quality and affordable quantities.
+Selection weighs disease burden, comparative benefit, safety, feasibility and cost-effectiveness. Use generic names and align the list with standard treatment guidance.
+A limited evidence-based list simplifies procurement, quality control, training, stock management and equitable access.
+Update for changing resistance, evidence and local needs. A population list informs a personal formulary but each prescription still requires patient-specific checks.
+
+selection
+Choosing a personal drug
+Chs. 5 and 50
+Define problem → set measurable objective → compare groups → select prototype → verify suitability → review outcome
+Efficacy|Compare clinically meaningful outcomes, evidence quality and time to benefit against a relevant alternative.
+Safety|Check allergies, pregnancy, age, renal and hepatic function, interactions and predictable adverse reactions.
+Suitability|Check route, dosing frequency, adherence, available formulations and monitoring capacity.
+Cost|Compare total course, administration, tests and management of harms.
+A P-drug is a prescriber’s preselected option for a defined indication. Recheck it for every patient. Challenge advertising with absolute risk differences, trial population, comparator, withdrawals and funding.
+
+prescribing
+Write a safe prescription
+Ch. 5 · p. 71
+Identify patient, date, age and relevant weight. Confirm diagnosis, indication, allergy history and current medicines.
+Specify generic name, strength, dosage form, dose with unambiguous units, route, frequency, duration and total quantity. Include a maximum for as-needed medicines.
+Use a leading zero for fractions, omit trailing zeros and avoid ambiguous abbreviations. Check duplication, contraindications and organ function.
+Provide directions, review date, prescriber identity, registration details and signature according to local requirements.
+
+counselling
+Close the communication loop
+Ch. 5 · p. 71
+Explain purpose, expected onset, method, duration and condition-specific precautions in accessible language.
+Demonstrate technique, discuss likely adverse effects, urgent warning signs, storage and medicine-specific missed-dose instructions.
+Ask for teach-back. Agree on follow-up, what to monitor and when to seek help.
+
+antimicrobials
+Antibacterials by site of action
+Chs. 50–55 · pp. 739–814
+Cell wall|Penicillins and cephalosporins inhibit transpeptidation. Vancomycin binds D-Ala-D-Ala on peptidoglycan precursors.
+Membrane|Polymyxins disrupt Gram-negative membranes. Daptomycin depolarises susceptible Gram-positive membranes.
+30S ribosome|Tetracyclines prevent aminoacyl-tRNA entry. Aminoglycosides cause misreading and disturb initiation.
+50S ribosome|Macrolides interfere with translocation. Chloramphenicol inhibits peptidyl transferase. Linezolid impairs initiation.
+Nucleic acids|Fluoroquinolones inhibit DNA gyrase and topoisomerase IV. Rifampicin inhibits bacterial RNA polymerase.
+Folate pathway|Sulfonamides compete with PABA. Trimethoprim inhibits bacterial dihydrofolate reductase.
+Distinguish the biochemical target from clinical spectrum. Penetration, resistance and growth state determine whether target inhibition is achieved.
+
+stewardship
+Empirical therapy and superinfection
+Ch. 50 · p. 739
+Identify site and severity → obtain appropriate cultures without delaying urgent care → empirical coverage → review susceptibility and response → narrow or stop
+Consider local resistance, prior antibiotics, hospital exposure, immune status, allergy phenotype, pregnancy, age, renal and hepatic function and interacting medicines.
+Check tissue penetration, route, exposure and source control. Review culture quality, clinical improvement, opportunities for oral therapy and shortest effective duration.
+Superinfection is a new infection emerging during treatment as susceptible normal flora are suppressed and resistant organisms proliferate. Risk rises with prolonged broad-spectrum exposure and immunosuppression.
+Examples include oral or vaginal candidiasis and C. difficile colitis. Reassess the original indication, identify the new pathogen and manage specifically. Persistent original infection alone is treatment failure.
+
+sulfonamides
+Sequential folate blockade
+Ch. 51 · p. 755
+PABA → dihydropteroate synthase blocked by sulfonamide → reduced dihydrofolate → reductase blocked by trimethoprim → deficient tetrahydrofolate and DNA synthesis
+Sulfadiazine|Used with pyrimethamine in toxoplasmosis. Resistance limits single-agent systemic use.
+Silver sulfadiazine|Topical antimicrobial for selected burns. Assess wound healing and local protocols.
+Cotrimoxazole|Sulfamethoxazole plus trimethoprim produces synergistic blockade. Uses include Pneumocystis pneumonia and selected susceptible urinary infections.
+Watch for rash, severe mucocutaneous reactions, crystalluria and G6PD-related haemolysis. Trimethoprim adds hyperkalaemia and marrow toxicity. Check neonatal, pregnancy, renal and interaction risks.
+
+gram-negative
+Gram-negative coverage
+Chs. 50–55
+The outer membrane limits entry, efflux lowers intracellular exposure and beta-lactamases destroy susceptible drugs. Species and local susceptibility matter.
+Enterobacterales|Ceftriaxone covers many susceptible isolates but ESBL production can defeat it. Aminoglycosides act at 30S and risk renal and auditory injury.
+Pseudomonas|Potential options include piperacillin–tazobactam, ceftazidime, cefepime and meropenem if susceptible. Ceftriaxone and ertapenem lack reliable activity.
+Assess severity, prior isolates, devices, recent hospitalisation and antibiotics. Obtain cultures and address infected devices. Review combination coverage promptly once susceptibilities return.
+
+penicillins
+Penicillins and the β-lactam family
+Ch. 52 · p. 766
+Bind penicillin-binding proteins → inhibit transpeptidation → deficient peptidoglycan cross-links → wall failure and lysis during growth
+Natural|Penicillin G for susceptible streptococci and appropriate formulations for syphilis. Oral penicillin V for susceptible streptococcal pharyngitis.
+Penicillinase resistant|Cloxacillin or flucloxacillin for susceptible methicillin-sensitive staphylococcal skin and soft tissue infections. Altered PBPs in MRSA defeat these drugs.
+Aminopenicillins|Amoxicillin for selected respiratory infections. Ampicillin for susceptible enterococci and Listeria. Clavulanate protects amoxicillin against some beta-lactamases.
+Extended spectrum|Piperacillin with tazobactam covers susceptible Pseudomonas and mixed infections including anaerobes.
+Other β-lactams|Cephalosporins such as cefazolin, carbapenems such as meropenem and the monobactam aztreonam share a ring and PBP target.
+Adverse effects include rash, immediate anaphylaxis, diarrhoea, superinfection, interstitial nephritis, injection pain and seizures with excessive CNS exposure in renal dysfunction.
+Clarify the allergy phenotype. Stop the culprit in serious reactions and treat suspected anaphylaxis immediately with IM adrenaline and emergency support. Select alternatives by organism and allergy assessment.
+
+cephalosporins
+Cephalosporins by generation
+Ch. 52 · p. 766
+β-lactam ring binds PBPs → cross-linking fails → bactericidal action
+First|Cefazolin for surgical prophylaxis and susceptible MSSA. Cephalexin for selected skin infections. Strong Gram-positive activity.
+Second|Cefuroxime adds respiratory Gram-negative coverage. Cefoxitin is a cephamycin with anaerobic activity.
+Third|Ceftriaxone or cefotaxime for susceptible bacterial meningitis. Ceftriaxone also treats gonorrhoea. Ceftazidime covers Pseudomonas but is weaker against Gram-positive cocci.
+Fourth|Cefepime provides broad coverage including susceptible Pseudomonas in serious hospital infections.
+Anti-MRSA|Ceftaroline binds PBP2a and can treat susceptible MRSA skin infections. It does not reliably cover Pseudomonas.
+Generations are a guide, not a susceptibility result. Enterococci and Listeria are major gaps. Monitor hypersensitivity, diarrhoea and renal accumulation including cefepime neurotoxicity. Ceftriaxone can cause biliary sludge.
+
+tetracyclines
+Tetracyclines · mechanism, indications and toxicity
+Ch. 53 · p. 784
+Bacterial uptake → reversible binding to 30S → aminoacyl-tRNA excluded from A site → peptide elongation stops → bacteriostasis
+Spectrum|Broad activity including intracellular organisms. Efflux and ribosomal protection limit empirical use.
+Doxycycline|Useful for rickettsial and chlamydial infections, atypical respiratory pathogens, acne and selected malaria prophylaxis.
+Tetracycline|A component of bismuth quadruple therapy for H. pylori.
+Mineral binding|Deposition in developing teeth and bone can discolour teeth and affect growth. Avoid routine use during tooth development and pregnancy. Short doxycycline courses have specific exceptions such as rickettsial disease.
+Metal ions in antacids, iron or calcium can reduce absorption by chelation. Water and remaining upright reduce pill oesophagitis.
+Other effects include nausea, diarrhoea, photosensitivity, candidiasis, hepatic injury at high exposure and vestibular symptoms with minocycline. Degraded tetracycline can cause Fanconi syndrome.
+
+anaerobes
+Anaerobic infection
+Chs. 50, 52, 55, 62
+Low redox potential → metronidazole reduction → reactive intermediates → DNA injury
+Metronidazole targets obligate anaerobes but leaves aerobic pathogens uncovered. Mixed intra-abdominal infection may require complementary coverage and drainage.
+Selected beta-lactam/inhibitor combinations and carbapenems cover many anaerobes. Check local susceptibility. Aminoglycoside uptake depends on oxygen-linked transport.
+Broad spectrum does not imply anaerobic activity. Avoid duplicate anaerobic coverage and review prolonged therapy for neuropathy and microbiome disruption.
+
+antivirals
+Herpes versus HIV
+Chs. 59–60 · pp. 849, 860
+Viral thymidine kinase activates aciclovir → host kinases form triphosphate → viral DNA polymerase inhibition and chain termination
+Herpes|Aciclovir suppresses active HSV and VZV replication without clearing latency. Renal accumulation can cause crystal nephropathy and neurotoxicity.
+HIV reverse transcriptase|Tenofovir and lamivudine inhibit DNA synthesis after activation. Efavirenz acts allosterically.
+Integration and maturation|Dolutegravir blocks strand transfer. Protease inhibitors such as darunavir prevent normal viral protein processing.
+Combine active agents to suppress replication and reduce selection of resistant variants. Monitor adherence, interactions, viral load, organ function and coinfections.
+
+malaria
+Falciparum malaria
+Ch. 61 · p. 873
+Prophylaxis|Prevent infection or symptomatic disease during travel. Choose by destination resistance, exposure dates, pregnancy and contraindications. Examples include atovaquone–proguanil, doxycycline and mefloquine.
+Uncomplicated falciparum|An effective locally recommended artemisinin combination pairs rapid parasite reduction with a longer-acting partner to eliminate survivors. Avoid oral artemisinin monotherapy.
+Severe malaria|Reduced consciousness, shock, severe anaemia, acidosis or kidney injury require emergency hospital treatment with parenteral artesunate and supportive care followed by a complete oral course when tolerated.
+Confirm species and parasitaemia urgently. Check glucose and organ function. Falciparum lacks dormant hepatic hypnozoites. Radical cure for vivax or ovale raises separate G6PD safety questions.
+
+parasites
+Filariasis and visceral leishmaniasis
+Chs. 62–63 · pp. 893, 906
+Lymphatic filariasis|Diethylcarbamazine is active against microfilariae and some adult worms. Reactions to dying parasites can cause fever and inflammation. Check for onchocerciasis and high Loa loa burden before treatment.
+Population control|Ivermectin, albendazole and diethylcarbamazine combinations depend on local co-endemic infections. Mass administration and individual treatment have different goals.
+Kala-azar|Liposomal amphotericin B is important in South Asia. Miltefosine and paromomycin have context-specific roles. Check regional resistance, pregnancy and immune status.
+Monitor renal function and electrolytes with amphotericin. Miltefosine carries fetal risk. Assess relapse and complications of visceral infection.
+
+cancer
+Methotrexate, rescue and prevention of chemotherapy toxicity
+Ch. 64 · p. 915
+Methotrexate inhibits dihydrofolate reductase → reduced folate depletion → less thymidylate and purine synthesis → impaired S-phase replication
+Uses|Antifolate used in selected leukaemias, lymphomas, osteosarcoma and gestational trophoblastic disease. Low-dose immune modulation has separate indications.
+Leucovorin|Folinic acid supplies reduced folate downstream of the blocked enzyme. Normal tissues can resume nucleotide synthesis despite DHFR inhibition.
+Timing|Protocol-timed rescue after high-dose methotrexate limits mucositis and marrow injury. Premature rescue can reduce tumour killing. Serial methotrexate concentrations and renal function guide duration and intensity.
+Renal protection|Hydration and urinary alkalinisation reduce high-dose methotrexate precipitation. Review interacting medicines and delayed clearance urgently.
+Combine drugs with different targets and limiting toxicities to reduce resistance. Schedule cycles to allow marrow recovery. Monitor counts, liver and kidney function, mucosa and infection.
+Use risk-adapted antiemetics, growth factors where indicated and tumour lysis prevention. Mesna reduces urothelial toxicity of ifosfamide. Discuss fertility preservation and pregnancy risks before therapy.
+
+immunosuppression
+Ciclosporin
+Ch. 65 · p. 937
+Binds cyclophilin → inhibits calcineurin → less NFAT activation → reduced IL-2 transcription → diminished T-cell proliferation
+Used to prevent transplant rejection and in selected severe psoriasis or autoimmune disease. It relatively spares marrow compared with many cytotoxic agents.
+Dose-limiting nephrotoxicity, hypertension, hyperkalaemia, tremor, gingival enlargement and hypertrichosis are characteristic. Immunosuppression raises infection and malignancy risk.
+Monitor drug levels where indicated, kidney function, potassium and blood pressure. CYP3A inhibitors can increase toxicity while inducers may precipitate rejection.
+
+nsaids
+NSAIDs and dose-dependent aspirin effects
+Ch. 14 · p. 209
+Aspirin irreversibly acetylates COX → less prostaglandin and thromboxane synthesis → analgesia, antipyresis and platelet inhibition
+Nonselective|Salicylates such as aspirin, propionates such as ibuprofen and naproxen, acetic acid derivatives such as indomethacin and oxicams such as piroxicam.
+COX-2 preference|Meloxicam preferentially inhibits COX-2. Celecoxib and etoricoxib are selective agents. Cardiovascular and renal risks remain.
+Low aspirin exposure|Platelet thromboxane A₂ falls. Anucleate platelets cannot replace COX, so the effect outlasts plasma drug.
+Intermediate exposure|Reduced peripheral sensitisation relieves pain. Reduced hypothalamic PGE₂ lowers fever.
+High repeated exposure|Anti-inflammatory action becomes prominent, with greater risk of tinnitus, GI bleeding and metabolic toxicity.
+For soft-tissue injury consider local measures and topical NSAIDs. Assess ulcer, anticoagulant, renal, cardiovascular and asthma risks. Avoid aspirin in children with viral illness because of Reye syndrome.
+
+gout
+Acute gout versus urate lowering
+Ch. 15 · p. 227
+Urate crystals → innate immune activation → neutrophil recruitment → painful joint inflammation
+NSAIDs|Naproxen reduces prostaglandins. Avoid with major bleeding risk, advanced kidney disease or decompensated heart failure.
+Colchicine|Binds tubulin and impairs neutrophil trafficking. Most useful early. Diarrhoea, marrow injury and myopathy limit use. Check renal function and CYP3A/P-gp inhibitors.
+Corticosteroids|Oral or intra-articular treatment suppresses inflammation when appropriate. Exclude joint infection before injection. Monitor glucose.
+Rest and cool the joint. Exclude septic arthritis. Aspirin is unsuitable as flare therapy. Continue established urate lowering unless a contraindication emerges.
+Allopurinol and febuxostat inhibit xanthine oxidase to prevent future attacks. They do not directly relieve acute inflammation.
+
+dmards
+Rheumatoid arthritis and low-dose methotrexate
+Chs. 15, 64 · pp. 227, 915
+Inhibit AICAR transformylase → increased extracellular adenosine → reduced inflammatory cell activity → slower joint damage
+Symptom relief|NSAIDs and short courses of glucocorticoids reduce symptoms while slower therapies take effect. NSAIDs alone do not prevent erosions.
+Conventional DMARDs|Methotrexate, sulfasalazine, hydroxychloroquine and leflunomide. Assess disease activity and functional response.
+Biological DMARDs|Etanercept binds TNF as a soluble receptor. Adalimumab and infliximab bind TNF as antibodies. Tocilizumab blocks IL-6 receptors, rituximab targets CD20 and abatacept limits T-cell costimulation.
+Targeted synthetic|JAK inhibitors such as tofacitinib interfere with cytokine signalling. Review infection, thrombotic and cardiovascular risk.
+Methotrexate for arthritis is normally weekly. Daily dosing errors can be fatal. Folic acid reduces selected adverse effects. Benefit develops over weeks.
+Check blood counts and renal and liver function. Toxicities include nausea, ulcers, marrow suppression, hepatotoxicity, pneumonitis and fetal harm. Review trimethoprim interactions.
+Screen for relevant infections including TB and hepatitis B before biological treatment, review vaccination and monitor for opportunistic infection.
+
+blockade
+Skeletal muscle relaxants
+Ch. 25 · p. 373
+Depolarising|Succinylcholine activates muscle nicotinic receptors. Fasciculations precede flaccid paralysis. Phase I shows little train-of-four fade and is prolonged by anticholinesterases.
+Non-depolarising|Pancuronium, vecuronium, rocuronium and atracurium competitively antagonise Nm receptors. Train-of-four fade occurs. Adequate spontaneous recovery permits anticholinesterase reversal.
+Central|Baclofen stimulates GABA-B receptors. Tizanidine stimulates central α₂ receptors. Both reduce spasticity.
+Direct muscle action|Dantrolene limits calcium release from sarcoplasmic reticulum and treats malignant hyperthermia.
+Neuromuscular blockers facilitate intubation, operative relaxation and controlled ventilation. They provide neither unconsciousness nor analgesia. Maintain anaesthesia and ventilation and confirm quantitative recovery before extubation.
+
+succinylcholine
+Succinylcholine
+Ch. 25 · p. 373
+Nm agonism → persistent end-plate depolarisation → voltage-gated Na channels remain inactivated → fasciculation then paralysis
+Rapid onset and brief action reflect rapid hydrolysis in plasma by butyrylcholinesterase. Deficiency prolongs apnoea and requires continued ventilation with sedation.
+Examples include rapid sequence intubation, brief airway procedures such as rigid laryngoscopy, modified electroconvulsive therapy and emergency relief of refractory laryngospasm under anaesthetic care.
+Avoid with susceptibility to malignant hyperthermia or major hyperkalaemia risk, including established major burn injury, denervation and certain myopathies. Upregulated extrajunctional receptors increase potassium release.
+Other effects include postoperative myalgia, bradycardia with repeat exposure and transient raised intraocular pressure. Prolonged exposure can produce a phase II block with fade.
+
+pancuronium
+Pancuronium
+Ch. 25 · p. 373
+Competitive Nm antagonism → inadequate end-plate potential → no propagated muscle action potential → flaccid paralysis
+A long-acting aminosteroid blocker. It prevents acetylcholine action without depolarising the end plate. Early fasciculations are absent.
+Used for operative relaxation with adequate anaesthesia and ventilatory support. Paralysis includes respiratory muscles. Residual weakness increases aspiration and hypoventilation risks.
+Cardiac vagolysis can cause tachycardia, hypertension and increased myocardial oxygen demand. Renal impairment can prolong blockade.
+Raising junctional acetylcholine with neostigmine can overcome competitive antagonism after partial recovery. Monitor quantitatively.
+
+reversal
+Neostigmine plus an antimuscarinic
+Chs. 7, 8, 25
+Acetylcholinesterase inhibition → acetylcholine accumulates → competition with residual non-depolarising blocker → restored transmission
+Neostigmine increases acetylcholine at both nicotinic and muscarinic synapses. Bradycardia, bronchial secretions, bronchospasm and gastrointestinal activity are unwanted.
+Atropine or glycopyrrolate blocks muscarinic effects without blocking the desired Nm action. Atropine alone cannot restore skeletal muscle transmission.
+Confirm appropriate spontaneous recovery and a train-of-four ratio of at least 0.9 before extubation. Neostigmine cannot reliably reverse profound block and can prolong phase I succinylcholine block.
+
+myasthenia
+Myasthenia gravis
+Chs. 7, 25, 65
+Autoimmune postsynaptic injury → reduced safety margin for transmission → fatigable weakness
+Pyridostigmine inhibits acetylcholinesterase, improving transmission at remaining receptors. Excess causes abdominal cramps, secretions, bradycardia and paradoxical weakness.
+Corticosteroids and steroid-sparing agents such as azathioprine reduce immune injury over time. Thymectomy has a role in selected disease.
+Bulbar or respiratory deterioration requires emergency respiratory assessment. Plasma exchange or IV immunoglobulin can provide rapid immune benefit. Review medicines that impair transmission.
+
+antihistamines
+H1 antihistamines
+Ch. 11 · p. 174
+Histamine at H1 → Gq signalling → endothelial permeability, itch and bronchial contraction
+First generation|Chlorpheniramine, diphenhydramine, promethazine. CNS entry causes sedation and impaired driving. Antimuscarinic effects include dry mouth, retention and blurred vision.
+Second generation|Cetirizine, levocetirizine, loratadine, desloratadine and fexofenadine have lower CNS exposure, longer action and fewer antimuscarinic effects. Cetirizine can still cause drowsiness.
+H1 inverse agonism reduces sneezing, rhinorrhoea, itch and wheals in allergic rhinitis and urticaria. H2-mediated gastric secretion is a different target.
+Some older agents suppress vestibular nausea. Less sedating drugs are preferred for daytime allergy. Avoid combining sedating agents with alcohol.
+H1 blockade cannot rapidly reverse airway compromise or shock in anaphylaxis. Adrenaline is essential.
+
+antifungals
+Antifungals by target
+Ch. 58 · p. 838
+Amphotericin B binds ergosterol → membrane pores form → potassium and other cell contents leak → fungal death
+Polyenes|Amphotericin B for serious systemic mycoses. Nystatin acts locally against mucosal Candida.
+Azoles|Imidazoles include clotrimazole and miconazole. Triazoles include fluconazole, itraconazole and voriconazole. They inhibit fungal CYP51, impairing lanosterol 14α-demethylation and ergosterol synthesis.
+Echinocandins|Caspofungin inhibits β-1,3-glucan synthesis in the fungal wall. Important for invasive candidiasis.
+Allylamines|Terbinafine inhibits squalene epoxidase and is useful in dermatophyte nail disease.
+Other|Flucytosine becomes fluorinated metabolites that disrupt nucleic acid synthesis. Griseofulvin disrupts mitosis in dermatophytes.
+Amphotericin causes infusion fever and chills, renal vasoconstriction, tubular injury, hypokalaemia, hypomagnesaemia and anaemia. Monitor kidney function, electrolytes and counts. Liposomal forms reduce nephrotoxicity.
+Topical azoles treat superficial infection. Fluconazole covers susceptible Candida and voriconazole is active against Aspergillus. Systemic azoles can cause hepatic injury and important CYP interactions. Check QT and pregnancy risks by agent.
+
+leprosy
+Multidrug therapy for leprosy
+Ch. 57 · p. 831
+Combine drugs to suppress resistant subpopulations. Distinguish paucibacillary from multibacillary disease by clinical and bacteriological criteria. Check current national programme guidance.
+Rifampicin|Inhibits bacterial RNA polymerase. Bactericidal. Orange secretions, enzyme induction and hepatitis.
+Dapsone|Antagonises PABA in folate synthesis. Haemolysis, methaemoglobinaemia and hypersensitivity are important.
+Clofazimine|Antimycobacterial and anti-inflammatory effects. Causes reddish-brown pigmentation, dryness and gastrointestinal effects.
+Contemporary three-drug programmes commonly use six months for paucibacillary and twelve months for multibacillary disease. Older teaching may omit clofazimine for paucibacillary disease. Monitor nerve function and distinguish reactions from relapse.
+
+scabies
+Permethrin and ectoparasites
+Ch. 67 · p. 957
+Prolonged opening of parasite sodium channels → delayed repolarisation → paralysis and death
+Scabies|Typically 5% cream applied thoroughly to indicated skin including folds, finger webs and nail margins, washed off after the recommended interval. Repeat treatment is often needed after a week.
+Head lice|Typically 1% lotion or rinse on scalp hair. Use nit combing and check for live lice and local resistance before repeating.
+Treat close contacts simultaneously for scabies. Launder recently used bedding and clothing. Post-scabetic itch can persist despite successful eradication.
+Transient burning, irritation and redness may occur. Crusted infestation requires specialist combination treatment and infection control.
+
+psoriasis
+Topical corticosteroids in psoriasis
+Chs. 20 and 66
+Glucocorticoid receptor binding → altered gene transcription → fewer inflammatory mediators → reduced erythema, scale and itch
+Choose potency by site, thickness and age. Mild hydrocortisone suits sensitive sites for limited courses. Potent preparations such as betamethasone may suit thicker plaques under supervision.
+Ointments suit dry plaques and scalp formulations improve access through hair. Emollients and vitamin D analogues such as calcipotriol reduce steroid exposure.
+Prolonged or extensive use risks atrophy, striae, telangiectasia, infection and adrenal suppression. Occlusion increases absorption. Avoid unsupervised prolonged potent therapy and abrupt withdrawal after extensive use.
+Extensive or resistant disease may require phototherapy, methotrexate, ciclosporin or targeted biological therapy.
+
+acne
+Acne vulgaris
+Ch. 66 · p. 946
+Comedones|Topical adapalene normalises follicular keratinisation. Irritation is common.
+Inflammatory acne|Benzoyl peroxide is antimicrobial. Combine with appropriate topical treatment and limit antibiotic exposure. Avoid antibiotic monotherapy.
+Severe disease|Oral doxycycline may be used for inflammatory disease. Specialist isotretinoin reduces sebaceous activity in severe scarring acne.
+Isotretinoin is strongly teratogenic and requires strict pregnancy prevention and monitoring. Avoid concurrent tetracyclines because of intracranial hypertension risk.
+
+vitiligo
+Restoring pigmentation
+Ch. 66 · p. 946
+Limited lesions may respond to supervised topical corticosteroids or calcineurin inhibitors such as tacrolimus, particularly on sensitive facial skin.
+Narrowband UVB can promote repigmentation in more extensive disease. Psoralen plus UVA is an older option with phototoxic and ocular precautions.
+Discuss variable response, slow repigmentation, sun protection and camouflage. Distinguish treatment of inflammatory pigment loss from antifungal treatment of superficial infection.
+
+cholinergic
+Cholinergic transmission
+Ch. 7 · p. 110
+Choline uptake → acetylcholine synthesis and storage → calcium-dependent release → receptor activation → hydrolysis by acetylcholinesterase
+Muscarinic|M2 slows the heart through Gi. M3 stimulates secretions, contracts bronchi and detrusor, produces miosis and near accommodation.
+Nicotinic|Nn mediates fast autonomic ganglion and adrenal transmission. Nm activates skeletal muscle. Excess stimulation causes fasciculation followed by weakness.
+Direct agonists|Bethanechol for selected non-obstructive urinary retention. Pilocarpine for xerostomia and selected ocular indications.
+Indirect agonists|Neostigmine for reversal of competitive blockade, pyridostigmine for myasthenia and donepezil for symptomatic Alzheimer treatment.
+Adverse effects include salivation, sweating, diarrhoea, cramps, urination, bronchospasm, bradycardia and hypotension. Check bronchial disease and mechanical urinary or bowel obstruction.
+
+poisoning
+Organophosphate poisoning
+Chs. 7–8 · pp. 110–135
+Acetylcholinesterase phosphorylation → acetylcholine accumulation → muscarinic secretions, nicotinic weakness and CNS toxicity → respiratory failure
+Protect rescuers, remove contaminated clothing and wash exposed skin. Activate emergency services and toxicology support. Suction secretions, oxygenate and support ventilation promptly.
+Atropine competitively blocks muscarinic receptors. Titrate under emergency monitoring to improving bronchial secretions, air entry and circulation. Pupil size alone is an unreliable endpoint.
+Atropine does not reactivate enzyme or directly reverse Nm paralysis. Early pralidoxime may reactivate phosphorylated enzyme before ageing in appropriate organophosphate poisoning. Seek agent-specific advice.
+Treat seizures with benzodiazepines and observe for recurrent toxicity and delayed respiratory weakness. Cholinesterase testing supports diagnosis without delaying treatment.
+Carbamates usually cause shorter reversible inhibition. Supportive care and atropine address muscarinic toxicity. Oximes are not routinely required for clear isolated carbamate exposure.
+
+adrenergic
+Sympathomimetics and anaphylaxis
+Chs. 6, 9 · pp. 92, 136
+α₁ vasoconstriction reduces oedema and raises pressure → β₁ supports cardiac output → β₂ relaxes bronchial muscle
+Direct|Adrenaline activates α and β receptors. Phenylephrine is mainly α₁, dobutamine mainly β₁ and salbutamol predominantly β₂.
+Indirect|Amphetamine increases transmitter release. Cocaine inhibits neuronal reuptake. Ephedrine has mixed direct and releasing actions.
+Anaphylaxis|Suspect with sudden airway, breathing or circulatory compromise after exposure, even without rash. Remove trigger if possible, call for emergency help and give IM adrenaline promptly in the anterolateral thigh.
+Keep the patient appropriately positioned without sudden standing. Assess airway, oxygenation and circulation. Repeat IM adrenaline per emergency protocol if needed, give IV crystalloid for shock and monitor for recurrence.
+Antihistamines may ease skin symptoms after stabilisation. They cannot replace adrenaline. Sympathomimetic adverse effects include tremor, tachyarrhythmia, hypertension and ischaemia. There is no absolute contraindication to IM adrenaline in anaphylaxis.
+
+antagonists
+Adrenergic antagonists
+Ch. 10 · p. 153
+Nonselective α|Phenoxybenzamine irreversibly blocks α receptors for specialist preoperative pheochromocytoma preparation. Establish adequate α blockade before adding β blockade.
+Selective α₁|Prazosin lowers vascular resistance and can cause first-dose syncope. Tamsulosin relaxes prostate and bladder neck smooth muscle in benign enlargement.
+Nonselective β|Propranolol reduces rate, contractility and renin release. Uses include angina, selected tachyarrhythmias, tremor, migraine prevention, thyrotoxic symptoms and portal hypertension.
+β₁ selective|Metoprolol and atenolol control rate and myocardial oxygen demand. Selectivity is relative. Bisoprolol and specific metoprolol formulations have roles in stable systolic heart failure.
+Mixed α₁ and β|Labetalol for selected hypertensive emergencies and hypertension in pregnancy. Carvedilol for stable systolic heart failure.
+Avoid propranolol in asthma because β₂ blockade can provoke bronchospasm and oppose rescue bronchodilation. Check severe bradycardia and conduction block. Abrupt withdrawal risks rebound ischaemia.
+
+atenolol
+Atenolol
+Ch. 10 · p. 153
+β₁ antagonism → reduced heart rate, force and renin secretion → reduced myocardial oxygen demand and blood pressure
+Used for selected patients with angina, hypertension or tachyarrhythmia. Renal elimination makes kidney function relevant.
+Monitor pulse and pressure. Fatigue, cold extremities, bradycardia and masking of hypoglycaemic tachycardia can occur. Cardioselectivity diminishes at higher exposure.
+
+nicotine
+Nicotine and tobacco cessation
+Chs. 6–8
+Nicotinic receptor activation → mesolimbic dopamine release → reinforcement and dependence
+Autonomic ganglion and adrenal stimulation increase heart rate and pressure. Repeated exposure causes receptor adaptation. Withdrawal contributes to irritability and craving.
+Combustion products add carbon monoxide, carcinogens and irritants, increasing cardiovascular, lung and cancer risks.
+Pair behavioural support with appropriate pharmacotherapy. Patches provide steady nicotine and gum can address breakthrough cravings. Varenicline partially activates α4β2 receptors. Bupropion modulates monoamines and is unsuitable in seizure disorders.
+
+ocular
+Pupil, pressure and infection
+Chs. 7–10, 53, 55
+Pilocarpine|M3 stimulation contracts sphincter and ciliary muscle. Miosis and increased trabecular outflow can occur with accommodative spasm.
+Tropicamide or atropine|Muscarinic blockade produces mydriasis and cycloplegia. Tropicamide is shorter acting. Screen for angle closure risk.
+Phenylephrine|α₁ stimulation contracts radial muscle, dilating the pupil without substantial cycloplegia.
+Open-angle glaucoma|Latanoprost increases uveoscleral drainage. Timolol decreases aqueous production but can cause bronchospasm or bradycardia. Acute angle closure is an emergency.
+Distinguish allergic, viral and bacterial conjunctivitis. Treat allergy with appropriate topical antihistamines and uncomplicated viral disease supportively. Selected bacterial disease merits topical antimicrobials. Pain or reduced vision requires urgent evaluation.
+Trachoma control combines trichiasis surgery, antibiotics such as azithromycin, facial cleanliness and environmental improvement.
+
+ent
+Common ENT presentations
+Chs. 8, 11, 50, 52
+Vertigo|Short-term vestibular suppressants such as cinnarizine may reduce nausea but cause sedation. Positional vertigo often needs repositioning manoeuvres.
+Rhinitis|Saline, intranasal corticosteroids and H1 antihistamines target allergic symptoms. Prolonged topical decongestant use causes rebound congestion.
+Pharyngitis or tonsillitis|Support viral illness with fluids and analgesia. Confirm likely streptococcal disease according to local criteria before selecting penicillin if appropriate.
+Ear infection|Distinguish external from middle-ear disease. Check tympanic membrane integrity before ear drops. Analgesia, observation or systemic antibiotics depend on age, severity and examination.
+
+antimuscarinics
+Classification and uses of anticholinergics
+Ch. 8 · p. 124
+Natural tertiary alkaloids|Atropine for symptomatic bradycardia and cholinesterase inhibitor poisoning. Hyoscine for motion sickness.
+Semisynthetic|Homatropine for ocular cycloplegia. Ipratropium and tiotropium act predominantly in airways for bronchodilation.
+Synthetic tertiary drugs|Tropicamide for fundus examination, trihexyphenidyl for selected parkinsonian tremor and oxybutynin for detrusor overactivity.
+Quaternary drugs|Glycopyrrolate reduces secretions and opposes muscarinic effects of neostigmine. Limited brain entry reduces central effects.
+These drugs competitively antagonise muscarinic receptors. Nicotinic ganglion and neuromuscular blockers act at separate receptor families.
+Check narrow angles, urinary retention, gut obstruction, tachyarrhythmia and cognitive vulnerability. Additive anticholinergic burden increases falls and delirium.
+
+atropine
+Atropine by organ system
+Chs. 7–8
+Competitive muscarinic blockade → reduced parasympathetic effector response → less secretion and vagal slowing
+Heart|M2 blockade increases sinus rate and AV conduction in appropriate symptomatic bradycardia. Tachycardia can aggravate ischaemia.
+Glands and lungs|Reduces salivation and bronchorrhoea in organophosphate poisoning. Can reduce perioperative secretions. Sweat inhibition causes overheating.
+Eye|Mydriasis and prolonged cycloplegia assist selected refraction and uveitis management. Photophobia, blurred vision and angle closure risk limit use.
+Anaesthesia|Counters neostigmine-induced muscarinic effects during reversal of non-depolarising blockade.
+Gut and bladder relaxation can cause constipation and urinary retention. Central toxicity produces agitation, hallucinations and delirium. It does not directly reverse nicotinic muscle weakness.
+
+gram-positive
+Gram-positive infection · comparing cell wall inhibitors
+Chs. 52, 55 · pp. 766, 801
+β-lactams|Bind penicillin-binding proteins and prevent peptide cross-linking. Cloxacillin treats susceptible MSSA. Penicillin V covers susceptible streptococci. MRSA expresses an altered target.
+Glycopeptides|Vancomycin binds terminal D-Ala-D-Ala on cell wall precursors. IV treatment has a role in serious MRSA infections. Oral delivery acts locally in the bowel.
+Check cultures, tissue penetration and true allergy history. Severe immediate β-lactam allergy requires emergency management and careful selection of an alternative.
+Rapid IV vancomycin can cause flushing and hypotension. Stop the infusion and assess for anaphylaxis. Slower infusion can reduce rate-related reactions. Monitor renal function and drug exposure to limit nephrotoxicity.

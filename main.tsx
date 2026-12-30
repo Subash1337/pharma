@@ -1,3 +1,4 @@
+import {practiceStations} from "./study";
 import { createRoot } from "react-dom/client";
 import {
   useLayoutEffect,
@@ -8,6 +9,8 @@ import {
   useDeferredValue,
 } from "react";
 import {
+  PanelLeftClose,
+  PanelLeftOpen,
   Pill,
   BookOpen,
   Timer,
@@ -42,7 +45,8 @@ import {
   CheckCheck,
   History,
 } from "lucide-react";
-import { catalog, syllabus, questions, type Question } from "./study";
+import RevisionTools from "./RevisionTools";
+import { catalog, papers, syllabus, questions, type Question } from "./study";
 import QuestionList, { useProgress } from "./QuestionList";
 import "@fontsource-variable/manrope";
 import "./style.css";
@@ -84,11 +88,110 @@ const nav = [
   ["Practice", Timer],
   ["Revision", Bookmark],
 ] as const;
+const examName = (
+  row: Pick<(typeof papers.occurrences)[number], "type" | "year" | "batch">,
+) => (row.type === "board" ? row.year + " BS" : "Batch " + row.batch);
+const exams = ["All papers", ...new Set(papers.occurrences.map(examName))];
+
+function PastQuestions({
+  chapter,
+  topic,
+}: {
+  chapter?: string;
+  topic?: string;
+}) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [visible, setVisible] = useState(false);
+  const [exam, selectExam] = useState(exams[0]);
+  const [local, setLocal] = useState(false);
+  const limits = useMemo(
+    () => new Map([["papers", papers.occurrences.length]]),
+    [],
+  );
+  const source =
+    local && chapter ? catalog.study(chapter, topic).past : papers.occurrences;
+  const ids = new Set(
+    source
+      .filter((row) => exam === exams[0] || examName(row) === exam)
+      .map((row) => row.questionId),
+  );
+  const items = Array.from(ids, (id) => catalog.question(id) as Question);
+  return (
+    <>
+      <button
+        className="primary papers-button"
+        aria-haspopup="dialog"
+        onClick={() => {
+          selectExam(exams[0]);
+          setLocal(false);
+          setVisible(true);
+          dialog.current?.showModal();
+          dialog.current?.scrollTo(0, 0);
+        }}
+      >
+        <History /> Past questions
+      </button>
+      <dialog
+        ref={dialog}
+        className="papers"
+        onClose={() => setVisible(false)}
+        aria-labelledby="papers-title"
+        onClick={(event) => {
+          if ((event.target as Element).closest('a[href^="#/"]'))
+            dialog.current?.close();
+        }}
+      >
+        <div className="papers-title">
+          <h2 id="papers-title">Past questions</h2>
+          <button
+            className="circle"
+            aria-label="Close past questions"
+            onClick={() => dialog.current?.close()}
+          >
+            <X />
+          </button>
+        </div>
+        <div className="paper-filters">
+          {exams.map((name) => (
+            <button
+              key={name}
+              className="control"
+              aria-pressed={name === exam}
+              onClick={() => {
+                selectExam(name);
+                dialog.current?.scrollTo(0, 0);
+              }}
+            >
+              {name}
+            </button>
+          ))}
+        </div>
+        <div className="tools">
+          <span role="status">{items.length} questions</span>
+          {chapter && (
+            <button
+              className="control"
+              aria-pressed={local}
+              onClick={() => setLocal(!local)}
+            >
+              {topic ? "This topic only" : "This chapter only"}
+            </button>
+          )}
+        </div>
+        {visible && (
+          <QuestionList items={items} view="papers" limits={limits} />
+        )}
+      </dialog>
+    </>
+  );
+}
+
 function App() {
   const [hash, setHash] = useState(location.hash);
   const [query, search] = useState("");
   const deferred = useDeferredValue(query.trim());
   const term = query.trim() ? deferred : "";
+  const [collapsed, collapse] = useState(localStorage.sidebar === "collapsed");
   const [drawer, open] = useState(false);
   const [light, setLight] = useState(localStorage.theme === "light");
   const [priority, setPriority] = useState("All priorities");
@@ -186,6 +289,7 @@ function App() {
       setHash(location.hash);
     };
     function keys(e: KeyboardEvent) {
+      if (document.querySelector("dialog[open]")) return;
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         open(false);
@@ -274,15 +378,22 @@ function App() {
             ))}
           </div>
           <div className="controls">
-            <select
+            <div
+              role="group"
               aria-label="Priority"
-              value={priority}
-              onChange={(e) => setPriority(e.target.value)}
+              className="priority-options"
             >
               {["All priorities", "First", "Next", "Reserve"].map((p) => (
-                <option key={p}>{p}</option>
+                <button
+                  key={p}
+                  className="control"
+                  aria-pressed={p === priority}
+                  onClick={() => setPriority(p)}
+                >
+                  {p}
+                </button>
               ))}
-            </select>
+            </div>
             <button
               className="control"
               aria-pressed={sort}
@@ -358,6 +469,13 @@ function App() {
     const topics = syllabus.topics.filter((t) => t.chapter === c.id);
     const filter = topics.find((t) => t.id === topic)?.id;
     const page = catalog.study(c.id, filter);
+    // Count linked occurrences, never reassign board marks between chapters.
+    const ranked = topics
+      .map((t) => ({
+        t,
+        count: catalog.study(c.id, t.id).past.length,
+      }))
+      .sort((a, b) => b.count - a.count);
     const groups = [
       page.theory,
       page.past.map((r) => r.question),
@@ -384,25 +502,29 @@ function App() {
             <ArrowRight />
           </a>
         </div>
+        <span className="eyebrow">
+          {c.priority} priority · Topics by past paper frequency
+        </span>
         <h1>{c.title}</h1>
-        <select
-          aria-label="Topic"
-          value={filter || ""}
-          onChange={(e) =>
-            (location.hash =
-              path(c) + "/" + (e.target.value || "all") + "/" + selected)
-          }
-        >
-          <option value="">All chapter topics</option>
-          {topics.map((t) => (
-            <option key={t.id} value={t.id}>
+        <div className="topic-options tabs" role="group" aria-label="Topic">
+          <a href={path(c) + "/all/" + selected} aria-current={!filter}>
+            All topics
+          </a>
+          {ranked.map(({ t, count }) => (
+            <a
+              key={t.id}
+              aria-current={filter === t.id}
+              href={path(c) + "/" + t.id + "/" + selected}
+            >
               {t.title}
-            </option>
+              {count > 0 && <span>{count} past</span>}
+            </a>
           ))}
-        </select>
+        </div>
         <div className="tabs">
           {tabs.map(
             (s, i) =>
+              i !== 1 &&
               groups[i].length > 0 && (
                 <a
                   key={s}
@@ -419,7 +541,26 @@ function App() {
             {year.year} BS · {year.marks} marks
           </h2>
         )}
-        {list(shown as Question[])}
+        {selected === 1 && !year && <h2>Past questions</h2>}
+        {selected === 0 && !filter
+          ? ranked.map(({ t }) => {
+              // Multi-topic questions appear once, under their first matching syllabus topic.
+              const items = page.theory.filter(
+                (q) =>
+                  q.topics.find((id) =>
+                    topics.some((item) => item.id === id),
+                  ) === t.id,
+              );
+              return (
+                items.length > 0 && (
+                  <section key={t.id} className="theory-section">
+                    <h2>{t.title}</h2>
+                    {list(items as Question[], hash + ":" + t.id)}
+                  </section>
+                )
+              );
+            })
+          : list(shown as Question[])}
       </>
     );
   }
@@ -465,7 +606,7 @@ function App() {
             Timed practice
           </a>
           <h1>Station library</h1>
-          {list(catalog.playableStations as Question[])}
+          {list(practiceStations)}
         </>
       );
     return <Practice />;
@@ -481,7 +622,10 @@ function App() {
         />
       )}
       <aside
-        className={drawer ? "opened" : ""}
+        id="syllabus"
+        className={[drawer ? "opened" : "", collapsed ? "collapsed" : ""].join(
+          " ",
+        )}
         onClick={(e) => {
           if ((e.target as HTMLElement).closest("a")) clear();
         }}
@@ -549,6 +693,19 @@ function App() {
       </aside>
       <header>
         <button
+          className="circle sidebar-toggle"
+          aria-controls="syllabus"
+          aria-expanded={!collapsed}
+          aria-label={collapsed ? "Expand sidebar" : "Minimize sidebar"}
+          title={collapsed ? "Expand sidebar" : "Minimize sidebar"}
+          onClick={() => {
+            localStorage.sidebar = collapsed ? "expanded" : "collapsed";
+            collapse(!collapsed);
+          }}
+        >
+          {collapsed ? <PanelLeftOpen /> : <PanelLeftClose />}
+        </button>
+        <button
           className="mobile"
           aria-label="Open menu"
           onClick={() => open(true)}
@@ -592,6 +749,20 @@ function App() {
       </header>
       <main>
         <div hidden={!!term}>
+          {mode === "study" && (
+            <div className="study-actions">
+              <RevisionTools />
+              <PastQuestions
+                key={hash}
+                chapter={active?.id}
+                topic={
+                  syllabus.topics.find(
+                    (t) => t.chapter === chapter && t.id === topic,
+                  )?.id
+                }
+              />
+            </div>
+          )}
           {mode === "practice"
             ? practicePage()
             : mode === "revision"

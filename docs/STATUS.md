@@ -7,3 +7,9 @@ The production build was checked in Chromium from 320 to 1440 pixels, including 
 Remaining work includes mock exam sessions, offline support and progress export. See PLAN.md. External clinical review remains open in COVERAGE.md. This is exam preparation material only.
 
 Navigation keeps the main surface mounted. Search dismissal and browser history restore scroll, and expanded question counts persist per view during the session. Timed practice is bundled with the shell for immediate navigation. Its countdown renders independently of the draft.
+
+## Answer and revision update
+
+Study groups theory by syllabus topic and past-question frequency, with a collapsible sidebar and a filterable archive of all 59 historical prompts. Drug of choice has 43 recall cards. The OSPE and Viva bank has 182 answers. All 77 OSPE stations can now be practised because the app includes 21 cropped exhibits. The generated inventory in COVERAGE.md counts the original 56 text-only stations separately from these image stations.
+
+The 129 theory and four recall prompts draw on shared sections for 73 topics. All 79 cases have individual reasoning. Topic and case notes are in answers/, with station answers in station-notes.txt. References point to reading sections and exercises. These are original study notes and have not undergone independent clinical review. Check updated national guidance before clinical use. Run node --test tests/*.mjs alongside the source validator to check the added materials.

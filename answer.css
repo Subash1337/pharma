@@ -1,0 +1,71 @@
+.answer-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--mint);
+  background: color-mix(in srgb, var(--mint) 8%, transparent);
+  padding: 9px 14px;
+  border-radius: 10px;
+  margin: 6px 6px 6px 0;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.answer-toggle:hover {
+  background: color-mix(in srgb, var(--mint) 16%, transparent);
+}
+.answer-body {
+  padding: clamp(12px, 2vw, 24px);
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  margin: 8px 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.answer-body small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.answer-body h4 {
+  margin: 0 0 8px;
+  color: var(--mint);
+  font-size: 1rem;
+}
+.answer-body ul {
+  padding-left: 20px;
+}
+.answer-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+  margin: 12px 0;
+  text-align: left;
+}
+.answer-body :is(td, th) {
+  padding: 9px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+}
+.answer-body th {
+  width: 30%;
+  background: var(--side);
+}
+.answer-body section {
+  margin: 0 0 20px;
+}
+.answer-flow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 0.88rem;
+}
+.answer-flow span {
+  padding: 6px 10px;
+  background: var(--side);
+  border-radius: 8px;
+}
+.answer-flow b {
+  color: var(--mint);
+}

@@ -711,3 +711,118 @@ select {
       background-color 0.18s;
   }
 }
+
+@media (min-width: 961px) {
+  aside.collapsed {
+    display: none;
+  }
+  aside.collapsed ~ :is(main, header) {
+    margin-left: 0;
+  }
+}
+@media (max-width: 960px) {
+  .sidebar-toggle {
+    display: none;
+  }
+}
+.study-actions,
+.priority-options,
+.paper-filters,
+.papers-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.study-actions,
+.paper-filters {
+  margin-bottom: 22px;
+}
+.papers-button {
+  margin-left: auto;
+}
+.controls {
+  flex-wrap: wrap;
+}
+.priority-options .control,
+.paper-filters .control {
+  padding: 7px 10px;
+  min-height: 38px;
+}
+.topic-options {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 20px;
+  gap: 8px;
+}
+.topic-options a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.topic-options span {
+  color: var(--mint);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.theory-section h2 {
+  margin: 28px 0 12px;
+  font-size: 19px;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+.papers {
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 0 clamp(12px, 3vw, 28px) 18px;
+  border-radius: 18px;
+  width: min(860px, 96vw);
+  height: 88dvh;
+  overscroll-behavior: contain;
+}
+.papers::backdrop {
+  background: #030610ba;
+}
+.papers-title {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg);
+  justify-content: space-between;
+  padding-block: 16px;
+}
+.papers-title h2 {
+  font-size: 20px;
+  margin: 0;
+}
+.papers .tools {
+  font-size: 13px;
+  color: var(--muted);
+}
+@media (max-width: 630px) {
+  .study-actions > button,
+  .paper-filters button,
+  .priority-options button {
+    font-size: 12px;
+    padding: 7px 8px;
+    gap: 5px;
+  }
+  .study-actions,
+  .priority-options {
+    gap: 5px;
+  }
+}
+@media (max-width: 500px) {
+  .study-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .study-actions > button {
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+    padding: 8px 2px;
+    font-size: clamp(10px, 3vw, 12px);
+  }
+}

@@ -1,3 +1,4 @@
+import Answer, { Exhibit } from "./Answer";
 import {
   memo,
   useEffect,
@@ -171,9 +172,7 @@ const QuestionRow = memo(function QuestionRow({
         )}
       </div>
       <p id={id}>{q.prompt}</p>
-      {"exhibitRequired" in q && q.exhibitRequired && (
-        <div className="ql-note">Requires the original exhibit</div>
-      )}
+      {"exhibitRequired" in q && q.exhibitRequired && <Exhibit id={q.id} />}
       {tasks.length > 0 && (
         <details open={tasks.length <= 2}>
           <summary>
@@ -195,6 +194,7 @@ const QuestionRow = memo(function QuestionRow({
           </ol>
         </details>
       )}
+      <Answer q={q} />
       <div className="ql-actions">
         {actions.map(({ group, label, Icon }) => {
           const active = progress[group];

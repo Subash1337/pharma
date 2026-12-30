@@ -1,0 +1,220 @@
+antidepressants
+Antidepressant classes and the TCA–SSRI comparison
+Chs. 33, 35 · pp. 481–496, 516
+Fluoxetine inhibits SERT → less serotonin reuptake → greater synaptic serotonin → slower receptor and circuit adaptation over weeks
+SSRIs|Fluoxetine, sertraline and escitalopram preferentially block serotonin reuptake. Uses include major depression, OCD and selected anxiety disorders.
+Tricyclics|Imipramine and amitriptyline inhibit noradrenaline and serotonin uptake through NET and SERT. Their additional receptor effects account for much of their toxicity.
+SNRIs|Venlafaxine and duloxetine inhibit both transporters with less direct muscarinic blockade than tricyclics. Monitor blood pressure.
+MAO inhibitors|Moclobemide reversibly inhibits MAO-A and reduces monoamine breakdown. Check interactions and washout intervals before changing therapy.
+Other mechanisms|Bupropion inhibits noradrenaline and dopamine uptake and can provoke insomnia or seizures. Mirtazapine blocks presynaptic α₂ receptors and can increase appetite and sedation.
+Imipramine toxicity|Muscarinic blockade causes dry mouth, blurred vision, constipation and retention. H₁ blockade causes sedation and weight gain. α₁ blockade causes postural hypotension.
+Cardiac hazard|Tricyclic sodium-channel blockade widens QRS and can trigger ventricular arrhythmias in overdose. Seizures and coma require emergency monitoring. SSRIs generally have a wider overdose safety margin.
+Fluoxetine effects|Nausea, diarrhoea, headache, anxiety, insomnia, tremor and sexual dysfunction. Early appetite loss is possible. Watch for hyponatraemia, bleeding, mania and serotonin toxicity.
+Fluoxetine and norfluoxetine persist for weeks. CYP2D6 inhibition can increase tricyclic and atomoxetine concentrations. Atomoxetine targets NET and treats ADHD.
+Aim for remission, restored function and relapse prevention. Ask about prior mania and suicide risk. Review marked agitation or suicidal thoughts promptly. One week of persistent low mood alone does not establish treatment failure.
+
+bipolar
+Bipolar illness and mood stabilisation
+Chs. 32–33 · pp. 473–480, 491–492
+Reduced need for sleep with increased energy → ask about prior episodes and spending → assess manic switch and immediate risk → review treatment urgently
+Recognition|Distinguish decreased need for sleep without tiredness from distressing insomnia. Look for pressured speech, grandiosity, risky behaviour, medication activation, substances and psychosis.
+Acute mania|Control agitation and restore safety and sleep. Examples include an antipsychotic such as risperidone and a mood stabiliser such as lithium, selected by severity and comorbidity.
+Bipolar depression|Aim for remission without provoking mania. Quetiapine is one option. Avoid antidepressant monotherapy in bipolar I disorder.
+Maintenance|Lithium reduces recurrence of mood episodes. Lamotrigine especially helps prevent depressive relapses. Valproate carries major reproductive risks.
+Lithium|Influences intracellular signalling including inositol metabolism. Renal clearance and a narrow therapeutic range make levels sensitive to salt and fluid balance.
+Monitoring|Document formulation, dose, last dose time and treatment phase. Compare a standardised level about 12 hours after dosing at steady state with the appropriate local target. Check renal function, thyroid, calcium and electrolytes.
+Vomiting, dehydration or sodium loss increases renal lithium reabsorption. Thiazides, ACE inhibitors and NSAIDs can raise exposure. Coarse tremor, ataxia, confusion or persistent vomiting warrants urgent toxicity assessment.
+
+antipsychotics
+Chlorpromazine and later antipsychotics
+Ch. 32 · pp. 462–473, 480
+Mesolimbic D₂ antagonism → reduced dopamine signalling → less hallucination and delusional distress
+Chlorpromazine|Low-potency first-generation phenothiazine. Used for psychosis and mania, sometimes severe hiccups or vomiting. D₂ blockade at the chemoreceptor trigger zone explains antiemesis.
+Other pathways|Nigrostriatal blockade produces dystonia, akathisia and parkinsonism. Tuberoinfundibular blockade raises prolactin, causing galactorrhoea, menstrual changes and sexual dysfunction.
+Other receptors|H₁ blockade causes drowsiness and weight gain. α₁ blockade causes postural hypotension. Muscarinic blockade produces dry mouth, constipation, visual blur and urinary retention.
+Additional risks|Chlorpromazine can cause photosensitivity, cholestatic jaundice and QT prolongation. Long exposure can cause tardive dyskinesia. Fever, severe rigidity and autonomic instability suggest neuroleptic malignant syndrome.
+Haloperidol|High-potency conventional D₂ antagonist. Watch for acute dystonia, akathisia and dose-related rigidity.
+Risperidone|Atypical 5-HT₂A and D₂ antagonist used for schizophrenia and mania. Usually less antimuscarinic than chlorpromazine. Prolactin elevation and dose-related movement effects remain important.
+Clozapine|Atypical agent for resistant schizophrenia with relatively low extrapyramidal liability. Monitor neutrophils, myocarditis, constipation, seizures and metabolic effects.
+Aripiprazole|Partial D₂ agonist with serotonergic actions. Ask specifically about restlessness and impulse-control changes.
+Drug-induced rigidity gives objective resistance to passive movement, often with tremor and bradykinesia after a dose change. Negative symptoms include reduced initiative, speech and emotional expression.
+Pacing with inner restlessness after haloperidol suggests akathisia. Review dose or switching and consider propranolol if suitable. Record weight, waist, blood pressure, glucose, lipids and baseline movement findings.
+
+anxiety
+Anxiolytics by onset and objective
+Chs. 29, 33 · pp. 424–437, 492–496
+Immediate relief|Diazepam, lorazepam and alprazolam enhance GABA-A inhibition. Rapid relief can help a selected short crisis. Sedation, amnesia, falls and dependence limit repeated use.
+Persistent worry|CBT and an SSRI such as sertraline or escitalopram, or an SNRI such as venlafaxine, support longer-term control. Benefit takes weeks and initial anxiety can increase.
+Buspirone|5-HT₁A partial agonist for generalised anxiety. Slow onset and low sedative liability. Unsuitable for immediate panic relief or benzodiazepine withdrawal.
+Performance symptoms|Propranolol can reduce tremor and tachycardia. Screen for asthma, bradycardia and heart block. Cognitive worry may persist.
+Sedative hazards|Assess sleep apnoea, respiratory insufficiency, myasthenia, liver disease, pregnancy, frailty, substance use and driving duties. Alcohol and opioids increase impairment and respiratory depression.
+Alprazolam wears off sooner than diazepam with its long-lived active metabolites. Abrupt withdrawal can occur earlier with shorter action. Diazepam can accumulate and impair next-day coordination.
+Clarify whether the goal is control of daytime anxiety or sleep onset. Avoid borrowed hypnotics and assess driving safety. Regular benzodiazepines require a supervised taper.
+
+obesity
+Appetite suppression and misuse
+Chs. 9, 35 · pp. 146–150, 515–517
+Increased hypothalamic noradrenergic activity → reduced hunger → lower energy intake if behaviour also changes
+Example|Phentermine is an amphetamine-related sympathomimetic used under restrictions in some countries. Eligibility and permitted treatment duration vary.
+Goals|Assess adiposity, complications and contributing drugs. Set realistic health and functional goals alongside nutrition, activity and sleep interventions.
+Trade-offs|Initial appetite suppression may wane with tolerance. Weight can return after stopping. Insomnia, anxiety, tachycardia, hypertension and dry mouth limit use.
+Selection|Review cardiac history, blood pressure, thyroid disease, pregnancy, substance use and interacting MAO inhibitors. ADHD stimulants should not be repurposed for slimming.
+Misuse clues|Escalating intake, taking extra capsules for energy, cravings, early repeat orders and continued use despite palpitations need assessment. Nicotine, caffeine and decongestants can compound sympathetic effects.
+Verify ingredients, strength, manufacturer and regulator registration. Compare advertised outcomes with controlled trials, adverse-event rates and follow-up. Chest pain, syncope or severe palpitations require urgent assessment.
+
+general
+General anaesthesia and ketamine
+Ch. 27 · pp. 399–414
+I Analgesia → II Excitement → III Surgical anaesthesia → IV Medullary paralysis
+Guedel stages|I extends to loss of consciousness. II features irregular breathing and exaggerated reflexes. III gives progressively deeper relaxation and reflex suppression. IV is dangerous respiratory and circulatory failure. Modern balanced techniques obscure these ether stages.
+Inhaled|Nitrous oxide is a gaseous analgesic adjunct. Isoflurane, sevoflurane and halothane are volatile liquids. Inspired concentration and blood solubility affect onset and recovery.
+Four IV induction drugs|Propofol, thiopental, etomidate and ketamine. The first three facilitate GABA-A inhibition and provide little analgesia. Propofol can cause hypotension and apnoea, etomidate adrenal suppression.
+Balanced technique|Combine hypnosis and amnesia with analgesia, autonomic control and muscle relaxation as needed. Neuromuscular paralysis alone leaves awareness and pain intact.
+Ketamine action|Noncompetitive NMDA channel blockade produces dissociation with profound analgesia, amnesia and apparent wakefulness. Eyes can remain open and muscle tone may increase.
+Indications|IV or IM use for brief painful procedures, fracture manipulation, burn dressing and selected induction settings. Bronchodilation can help with bronchospasm. Sympathetic stimulation often maintains pressure.
+Adverse effects|Vivid dreams, hallucinations, emergence agitation, nausea, salivation, tachycardia and hypertension. Catecholamine depletion can unmask myocardial depression.
+Airway|Relative preservation of breathing does not exclude apnoea, aspiration or laryngospasm. Both ketamine and inhaled isoflurane require trained airway support, oxygenation, ventilation, ECG and pressure monitoring.
+Volatile agents may depress ventilation and blood pressure and trigger malignant hyperthermia in susceptible people. Stop triggers and institute emergency care including dantrolene.
+
+local
+Local anaesthesia and adrenaline
+Chs. 9, 26 · pp. 150–151, 386–397
+Uncharged base enters axon → intracellular protonation → use-dependent Na⁺ channel block → failure of impulse propagation
+Examples|Lignocaine (lidocaine) and bupivacaine are amides. Procaine and tetracaine are esters. Consciousness can be preserved while regional pain transmission stops.
+Routes|Topical application, local infiltration, peripheral nerve block and epidural administration depend on formulation. IV lignocaine for arrhythmias has a different purpose. Acidic inflamed tissue reduces penetration.
+Adrenaline|Local α₁ vasoconstriction reduces washout, prolongs anaesthesia, lowers peak systemic local anaesthetic exposure and reduces bleeding. It does not eliminate overdose risk.
+Limitations|Assess collateral supply and perfusion, particularly in digits or compromised flaps. Avoid vasoconstriction where circulation is impaired. Check concentration, cardiac risk, interactions and site-specific protocol.
+Toxicity|Intravascular injection or excessive absorption can cause circumoral numbness, tinnitus, metallic taste, seizures, CNS depression, hypotension and arrhythmias. Bupivacaine has particular cardiotoxicity.
+Prevention|Check total exposure, route and product. Use careful incremental administration and monitoring. Suspected systemic toxicity needs immediate resuscitation support and the local lipid rescue protocol.
+For labour, low-concentration epidural bupivacaine or ropivacaine, often with an opioid adjunct, permits titration while limiting motor block. Monitor maternal pressure and fetal status.
+
+premedication
+Goals of pre-anaesthetic medication
+Ch. 27 · pp. 413–414
+Assess procedure and patient → select specific goals → anticipate interactions → plan recovery monitoring
+Anxiety and recall|Explanation and reassurance first. Midazolam provides anxiolysis and anterograde amnesia when appropriate. It has little analgesic action.
+Pain|Use procedure-specific multimodal analgesia. Opioids reduce pain and anaesthetic requirements but increase respiratory depression and emesis.
+Secretions and reflexes|Glycopyrrolate or atropine reduces secretions and vagal bradycardia in selected settings. Routine use can cause tachycardia and dryness.
+Nausea|Ondansetron or dexamethasone can reduce postoperative nausea in patients at risk. Review prior reactions and the planned operation.
+Aspiration|Assess fasting, reflux and gastric emptying. Selected patients may need acid suppression, nonparticulate antacid or a prokinetic. Airway planning remains essential.
+Record allergies, usual medicines, previous delayed recovery, frailty and sleep apnoea. Witnessed apnoeas increase concern about sedatives and opioids. Communicate the need for airway precautions and postoperative ventilation monitoring.
+
+hypnotics
+Barbiturates, benzodiazepines and Z-drugs
+Ch. 29 · pp. 424–437
+Enhanced GABA-A chloride conductance → reduced neuronal excitability → sedation and sleep
+Barbiturates|Phenobarbital prolongs GABA-A channel opening. High concentrations can gate channels directly and depress excitatory transmission. Progressive respiratory and circulatory depression, enzyme induction and a narrow safety margin limit hypnotic use.
+Benzodiazepines|Diazepam and related drugs increase the frequency of channel opening in the presence of GABA. They shorten sleep latency and increase stage N2 while reducing deep slow-wave sleep. Long-lived metabolites impair next-day function.
+Z-drugs|Zolpidem, zaleplon and zopiclone are nonbenzodiazepine hypnotics acting at the benzodiazepine site. Zolpidem favours α₁-containing GABA-A receptors and has little useful muscle relaxant or anticonvulsant action.
+Zolpidem|Rapid onset and relatively short action suit selected short-term sleep-onset problems. Dizziness, amnesia, falls, complex sleep behaviours and morning impairment can occur, especially with late dosing or other depressants.
+Sleep architecture|Barbiturates suppress REM markedly. Benzodiazepines usually suppress it less. Z-drugs generally disturb normal stages less at standard exposure.
+Repeated exposure may produce tolerance and dependence in all three groups. Rebound insomnia means sleep is temporarily worse than baseline after withdrawal. REM rebound can produce vivid dreams.
+Assess sleep opportunity, stress, caffeine, alcohol, apnoea, pain and work schedule. Prefer CBT for chronic insomnia. Review fall risk, remaining sleep time and driving before considering a hypnotic. Avoid abrupt withdrawal after sustained sedative use.
+
+opioids
+Opioid analgesia, substitution and reversal
+Ch. 34 · pp. 497–514
+μ receptor activates Gi/o → less presynaptic Ca²⁺ entry and more postsynaptic K⁺ efflux → reduced transmitter release and neuronal firing → analgesia
+Morphine|Full μ agonist for severe pain. Respiratory depression, sedation, nausea, miosis, constipation, urinary retention, histamine-related hypotension and dependence limit use. Active metabolites accumulate in renal impairment.
+Pethidine|Shorter-acting synthetic μ agonist with antimuscarinic effects. Norpethidine accumulation can cause seizures. Serotonergic interactions, especially with MAO inhibitors, limit use.
+Pentazocine|κ agonist with weak antagonist or partial agonist activity at μ receptors. Dysphoria, hallucinations and raised cardiac workload can occur. May precipitate withdrawal after full agonists.
+Buprenorphine|High-affinity partial μ agonist used for pain and dependence. Can displace a full agonist and reduce net receptor activation, precipitating withdrawal. Respiratory depression remains possible with sedatives.
+Dextropropoxyphene|Weak synthetic opioid with little analgesic advantage. Overdose and accumulation of norpropoxyphene can cause seizures and cardiac conduction toxicity. Withdrawn in many countries.
+Codeine|A weaker opiate partly converted to morphine by CYP2D6. Poor metabolisers obtain little relief. Ultrarapid metabolism can produce dangerous respiratory depression.
+Maintenance therapy|Supervised oral methadone, a long-acting full agonist, or sublingual buprenorphine stabilises receptor occupancy, reducing withdrawal, craving and illicit exposure. Monitor sedation, interactions, diversion and methadone-related QT risk. Include psychosocial support.
+Reversal|Slow breathing and reduced consciousness suggest toxicity. Support ventilation and give naloxone, a competitive antagonist, under emergency protocols. Aim for adequate breathing and monitor for acute withdrawal and recurrent depression.
+Verify formulation, route and strength. Oral and epidural morphine doses differ substantially. Neuraxial administration requires a suitable preservative-free preparation and monitoring for delayed respiratory depression.
+
+nonopioids
+Non-opioid analgesics and antipyretics
+Chs. 12, 14 · pp. 193–196, 209–226
+Reduced hypothalamic prostaglandin E₂ → lower febrile set point → increased heat loss
+Paracetamol|Predominantly central analgesic and antipyretic with little peripheral anti-inflammatory or platelet effect. Less gastric irritation than aspirin. Excess exposure can cause hepatic necrosis.
+Aspirin|Irreversibly acetylates cyclooxygenase. Relieves pain and fever, reduces inflammation at higher exposure and suppresses platelet thromboxane. Risks include ulceration, bleeding, bronchospasm and salicylism.
+Ibuprofen|Reversibly inhibits cyclooxygenase. Useful for inflammatory pain and fever. Assess renal, gastrointestinal and cardiovascular risks.
+Selection|These agents lack typical opioid respiratory depression and dependence. Avoid aspirin in children with viral illness because of Reye syndrome risk.
+Acetaminophen and paracetamol are identical. Include cold remedies in the dose history and verify times, strengths, formulation, body weight and co-ingestants.
+Overdose saturates normal conjugation routes. Excess reactive NAPQI exhausts glutathione before symptoms become obvious. Obtain urgent assessment, plasma level, transaminases, INR, glucose and kidney function. Unknown timing invalidates the usual single-ingestion nomogram. N-acetylcysteine replenishes glutathione and can help even after delay.
+
+alcohol
+Ethanol disposition and treatment goals
+Ch. 28 · pp. 415–423
+Ethanol → alcohol dehydrogenase → acetaldehyde → aldehyde dehydrogenase → acetate
+Kinetics|At low concentrations clearance is approximately first order. Alcohol dehydrogenase saturates, so a near-fixed amount is eliminated per hour at intoxicating concentrations. Chronic exposure induces CYP2E1.
+Acute exposure|Disinhibition progresses to impaired judgement, incoordination, coma and respiratory depression. Sedatives and opioids magnify risk. Consider aspiration, injury and hypoglycaemia.
+Chronic injury|Fatty liver, hepatitis, cirrhosis, pancreatitis, cardiomyopathy, peripheral neuropathy, cognitive injury, malnutrition, tolerance and dependence.
+Detoxification|Assess prior seizures, delirium, timing and concurrent drugs. Prevent severe withdrawal with supervised benzodiazepine treatment when indicated. Provide thiamine, nutrition, fluid and electrolyte support. Never delay urgent correction of hypoglycaemia.
+Disulfiram|Aldehyde dehydrogenase inhibition raises acetaldehyde after drinking, producing flushing, pounding headache, vomiting, tachycardia and potentially severe hypotension. It deters drinking after detoxification.
+Counselling|Use only with informed consent and appropriate liver and cardiovascular assessment. Check cough syrups, mouthwashes, sauces, extracts, aftershaves and tonics. Reactions can persist for up to two weeks after stopping.
+Long-term relapse prevention includes psychosocial care and, where appropriate, acamprosate or naltrexone. Review opioid exposure before naltrexone.
+
+dopamine
+Why carbidopa accompanies levodopa
+Ch. 31 · pp. 452–461
+Nigrostriatal dopamine loss → impaired basal ganglia motor control → oral levodopa crosses the blood–brain barrier → cerebral decarboxylation restores dopamine
+Levodopa|A dopamine precursor carried into the brain by a large neutral amino acid transporter. Dopamine itself crosses poorly. Bradykinesia and rigidity often improve more consistently than tremor or balance.
+Carbidopa|Inhibits peripheral aromatic L-amino acid decarboxylase and enters the brain poorly. Less levodopa is wasted outside the CNS, allowing a lower oral dose and preserving central conversion.
+Peripheral benefit|Less peripheral dopamine reduces nausea, vomiting and cardiac effects. Orthostatic symptoms can still occur.
+Central limitation|Dyskinesia, hallucinations and confusion can persist or increase as more precursor reaches the brain. Treatment improves function without halting degeneration.
+Other classes|Pramipexole stimulates dopamine receptors, selegiline inhibits MAO-B, entacapone inhibits peripheral COMT, amantadine modulates NMDA signalling and trihexyphenidyl blocks muscarinic receptors.
+Disease progression reduces dopamine storage and buffering. Short levodopa exposure, delayed gastric emptying and competition with dietary amino acids increase dose-to-dose fluctuation.
+Document dose times, meals, early-morning stiffness, end-dose slowing and peak involuntary movements. Extended-release tablets are oral products. Confirm release profile, strength and manufacturer instructions before splitting, crushing or converting formulations.
+
+adjuncts
+Extending benefit and managing fluctuations
+Ch. 31 · pp. 455–461
+Peripheral decarboxylase inhibited by carbidopa → COMT remains a route of levodopa loss → entacapone reduces 3-O-methyldopa formation → longer levodopa exposure
+COMT blockade|Peripheral entacapone prolongs benefit from levodopa plus carbidopa and reduces end-dose off time. No meaningful antiparkinsonian action alone. Diarrhoea, urine discolouration and increased dyskinesia may occur.
+MAO-B blockade|Selegiline and rasagiline decrease brain dopamine breakdown. Consider insomnia, hallucinations and interacting serotonergic agents.
+Dopamine agonists|Pramipexole, ropinirole and bromocriptine directly stimulate dopamine receptors. Monitor nausea, postural hypotension, sleep attacks, hallucinations and impulse-control disorders.
+Amantadine|NMDA antagonism helps levodopa-induced dyskinesia. Watch for ankle oedema, livedo reticularis and confusion. Renal clearance matters.
+Antimuscarinics|Trihexyphenidyl can reduce tremor but may worsen retention, glaucoma and cognition, especially in older adults.
+Predictable stiffness before a dose suggests wearing off. Twitching during maximum benefit suggests peak-dose dyskinesia. Review dose size and spacing together. Adding entacapone may require less levodopa to avoid worsening peak effects.
+
+antiepileptics
+Match the drug to the seizure
+Ch. 30 · pp. 438–451
+Identify onset and syndrome → exclude reversible causes → select a suitable single agent → assess seizure control and toxicity before adding therapy
+Focal onset|Lamotrigine or levetiracetam are common initial options. Carbamazepine also suppresses focal seizures. Unilateral onset followed by bilateral convulsions still suggests focal onset.
+Generalised tonic-clonic|Broad-spectrum choices include levetiracetam, lamotrigine and, under reproductive restrictions, valproate. Review for coexisting absence or myoclonus.
+Typical absence|Ethosuximide inhibits thalamic T-type calcium currents. If other seizure types coexist, consider broader coverage.
+Myoclonic|Levetiracetam or carefully selected valproate. Carbamazepine and phenytoin can worsen absence and myoclonus.
+Carbamazepine|Use-dependent sodium-channel inactivation limits repeated firing. Also useful in trigeminal neuralgia. Dizziness, diplopia, drowsiness and ataxia are common. Check sodium, blood counts, rashes, interactions and autoinduction.
+Phenytoin|Similar sodium-channel action for focal and tonic-clonic seizures and a role after benzodiazepines in status. Saturable metabolism makes small dose increases potentially toxic. Acute nystagmus, slurred speech and ataxia contrast with chronic gingival overgrowth, hirsutism and bone loss.
+Other targets|Lamotrigine limits sodium-channel firing and glutamate release. Titrate slowly because of rash risk. Levetiracetam binds SV2A and may affect behaviour. Gabapentin binds the α₂δ subunit of calcium channels and is used for focal seizures and neuropathic pain.
+Interpret steady-state trough concentrations in context. Typical total concentrations are carbamazepine 4–12 and phenytoin 10–20 micrograms/mL. Low albumin or renal failure can raise the free phenytoin fraction. Check adherence, sleep, alcohol, interactions and seizure classification before escalation.
+Protect against injury, time the seizure and place on the side when safe. Never restrain or insert objects into the mouth. Summon emergency help for prolonged or repeated seizures without recovery.
+
+valproate
+Valproic acid and sodium valproate
+Ch. 30 · pp. 439–449
+Sustained rapid firing reduced + enhanced inhibition → broader control of focal and generalised seizure networks
+Sodium channels|Favours inactivation of voltage-gated sodium channels, reducing repetitive high-frequency firing and seizure spread.
+GABA|Increases inhibitory GABA availability through effects on synthesis and degradation. Several pathways contribute to efficacy.
+Calcium channels|Reduction of low-threshold T-type calcium currents helps explain activity against absence seizures.
+Uses|Generalised tonic-clonic, myoclonic, absence and selected focal seizures. Other uses include bipolar illness and migraine prevention subject to reproductive safety restrictions.
+Adverse effects|GI upset, weight gain, tremor, hair loss and thrombocytopenia. Severe hepatic injury, pancreatitis and hyperammonaemic encephalopathy require urgent recognition. Check liver function and blood counts.
+Levels|Typical total epilepsy reference 50–100 micrograms/mL. A result of 200 requires urgent assessment for toxicity, including timing, symptoms, albumin and interactions. Sustained release reduces peak-to-trough swings and can simplify adherence.
+Prenatal exposure carries high risks of major malformations and impaired neurodevelopment. Review reproductive plans in all patients, local restrictions, contraception and alternatives with a specialist before conception. Never stop abruptly without supervised replacement planning.
+
+status
+Convulsive status epilepticus
+Ch. 30 · pp. 449–451
+Convulsion lasting ≥5 minutes or repeated seizures without recovery → emergency support and benzodiazepine → longer-acting IV treatment if persistent → intensive care if refractory
+First priorities|Activate emergency care, time events, protect airway, support breathing and circulation, obtain glucose and correct hypoglycaemia. Check injury, pregnancy, fever, missed drugs, toxins and electrolytes.
+Immediate treatment|IV lorazepam if access is ready. IM midazolam or an appropriate rescue formulation such as buccal midazolam or rectal diazepam avoids delay when access is difficult. Do not attempt oral tablets during a convulsion.
+Handover|Record onset, recovery between episodes, prior rescue doses, routes and response. Follow the local repeat-dose limit and monitor respiration, oxygenation, pressure and consciousness.
+Persistent seizure|IV levetiracetam, fosphenytoin or valproate according to protocol and contraindications. Assess pregnancy, hepatic disease, cardiac status and seizure syndrome.
+Infusion safety|Phenytoin requires compatible fluid, controlled infusion, site observation and ECG and blood-pressure monitoring. Fosphenytoin is water soluble and expressed in phenytoin equivalents. Cardiovascular monitoring remains essential.
+Escalation|Phenobarbital may be used under protocol but compounds sedation, hypotension and respiratory depression. Refractory seizures require specialist airway management, anaesthetic therapy and EEG monitoring.
+After visible activity stops, persistent unresponsiveness may reflect ongoing electrical seizures, sedation or another acute cause. Arrange investigation and prevention of recurrence.
+
+analeptics
+Respiratory stimulation versus receptor reversal
+Chs. 34–35 · pp. 510–515
+Doxapram stimulates chemoreceptors → increased respiratory drive → brief increase in breathing if respiratory pathways remain functional
+Analeptics|CNS stimulants historically used to stimulate breathing in respiratory depression. Doxapram acts mainly through carotid chemoreceptors at lower exposure and more directly on central respiratory centres at higher exposure.
+Limitations|A narrow margin separates stimulation from agitation and convulsions. Tachycardia, hypertension and increased oxygen demand are possible. Profound depression, obstruction and muscle paralysis limit efficacy.
+Naloxone|Competitive opioid receptor antagonist that reverses opioid-mediated respiratory depression. It will not directly reverse isolated sedative or alcohol effects and may precipitate withdrawal.
+Compare breathing rate and depth, oxygenation, carbon dioxide, sedation and duration of response. A higher respiratory rate alone cannot establish adequate gas exchange.
+Prioritise airway protection, assisted ventilation and cause-specific treatment. Respiratory stimulants cannot substitute for emergency ventilatory support.
