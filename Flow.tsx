@@ -1,8 +1,14 @@
 import { Fragment, useState } from "react";
 import { ArrowDown, Eye, EyeOff } from "lucide-react";
 
-export default function Flow({ line, practice = false }: { line: string; practice?: boolean }) {
-  const steps = line.split("→").map(part => part.trim());
+export default function Flow({
+  line,
+  practice = false,
+}: {
+  line: string;
+  practice?: boolean;
+}) {
+  const steps = line.split("→").map((part) => part.trim());
   const [hidden, hide] = useState(false);
   return (
     <div className="pathway">

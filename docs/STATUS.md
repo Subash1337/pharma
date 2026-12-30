@@ -17,3 +17,9 @@ The 129 theory and four recall prompts draw on shared sections for 73 topics. Al
 ## Topic reader checkpoint
 
 The chapter reader has topic lessons, vertical mechanism diagrams, compact study controls, an indexed photo collection and automatic zoomable OSPE exhibits. Each topic includes a self-test in answers/recall.txt keyed by topic ID with a printed Tripathi page pointer. The 12 medicine and device photos are from the provided station sheets. Nepal market provenance remains unverified. Keep the PDFs private. The 182 OSPE and viva entries in station-notes.txt now each include at least three points and a textbook page for further reading. The final production build passed 14 Node tests and 12 inventory tests. Chromium rendered all 394 answers at 375px and passed the gallery, archive, drug search and practice checks at mobile and desktop sizes. Clinical review remains open.
+
+## Illustrated theory reader
+
+The horizontal study toolbar opens sized resource dialogs. The chapter Topics button opens a ranked topic picker. Each of the 73 lessons combines three must-know points, an outcome reveal exercise, expanded reasoning and a recall question. The three answers/*-guide.txt files store one block per topic with its ID, three essentials and labelled explanations separated by a pipe. Keep each block aligned with the original topic IDs. The reader loads illustrations with the notes, including an interactive antibacterial target map and one teaching figure in each remaining chapter. References are further reading. New explanations and diagrams have not undergone independent clinical review.
+
+Chromium checked all lessons at 360 and 1440 pixels. The topic picker and four resource dialogs were exercised at seven widths from 320 to 1440 pixels. The updated test suite includes 15 Node tests and 12 Python inventory tests.

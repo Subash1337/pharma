@@ -137,7 +137,8 @@ function PastQuestions({
           dialog.current?.scrollTo(0, 0);
         }}
       >
-        <History /><span>Past papers</span>
+        <History />
+        <span>Past papers</span>
       </button>
       <dialog
         ref={dialog}
@@ -145,7 +146,10 @@ function PastQuestions({
         onClose={() => setVisible(false)}
         aria-labelledby="papers-title"
         onClick={(event) => {
-          if (event.target === dialog.current || (event.target as Element).closest('a[href^="#/"]'))
+          if (
+            event.target === dialog.current ||
+            (event.target as Element).closest('a[href^="#/"]')
+          )
             dialog.current?.close();
         }}
       >
@@ -437,7 +441,12 @@ function App() {
                 <span className="tile">
                   <Icon />
                 </span>
-                <span className="chapter-number">Ch. {String(chapters.findIndex(row => row.id === c.id)+1).padStart(2,"0")}</span>
+                <span className="chapter-number">
+                  Ch.{" "}
+                  {String(
+                    chapters.findIndex((row) => row.id === c.id) + 1,
+                  ).padStart(2, "0")}
+                </span>
                 <span className="tag">{c.priority}</span>
                 <ArrowUpRight className="go" />
               </div>
@@ -516,137 +525,164 @@ function App() {
     return (
       <>
         <div className={"chapter-page " + color}>
-        <div className="chapter-actions">
-          <a href={current ? path(c) : "#/study"}>
-            <ArrowLeft />
-            {current ? c.title : "All topics"}
-          </a>
-          <button className="control" aria-haspopup="dialog" onClick={() => {
-            const menu = topicMenu.current!;
-            menu.showModal();
-            const link = menu.querySelector<HTMLElement>('[aria-current="true"]');
-            link?.focus();
-            link?.scrollIntoView({block:"nearest"});
-          }}>
-            <BookOpen /> Topics ({topics.length}) <ChevronDown />
-          </button>
-          <a href={current && following ? topicPath(following.id) : path(next)}>
-            {current && following ? "Next topic" : "Next chapter"}
-            <ArrowRight />
-          </a>
-        </div>
-        <div className="reader">
-          <dialog className="topic-index" ref={topicMenu} aria-labelledby="topic-title"
-            onClick={e => {
-              if (e.target === e.currentTarget || (e.target as Element).closest("a")) e.currentTarget.close();
-            }}>
-            <div>
-            <div className="index-heading">
-              <button className="circle" aria-label="Close topics" onClick={() => topicMenu.current?.close()}><X /></button>
-              <strong id="topic-title">{c.title}</strong>
-              <small>By past paper frequency</small>
-            </div>
-            <div className="topic-options" role="group" aria-label="Topic">
-              <a href={path(c)} aria-current={!filter && selected === 0}>
-                Chapter overview
-              </a>
-              {ranked.map(({ t, count, theory }, i) => (
-                <a
-                  key={t.id}
-                  aria-current={filter === t.id}
-                  href={topicPath(t.id)}
-                >
-                  <strong>{String(i+1).padStart(2,"0")}　{t.title}</strong>
-                  <span>
-                    {theory.length}{" "}
-                    {theory.length === 1 ? "question" : "questions"}
-                    {count ? " · " + count + " past" : ""}
-                  </span>
-                </a>
-              ))}
-            </div>
+          <div className="chapter-actions">
+            <a href={current ? path(c) : "#/study"}>
+              <ArrowLeft />
+              {current ? c.title : "All topics"}
+            </a>
+            <button
+              className="control"
+              aria-haspopup="dialog"
+              onClick={() => {
+                const menu = topicMenu.current!;
+                menu.showModal();
+                const link = menu.querySelector<HTMLElement>(
+                  '[aria-current="true"]',
+                );
+                link?.focus();
+                link?.scrollIntoView({ block: "nearest" });
+              }}
+            >
+              <BookOpen /> Topics ({topics.length}) <ChevronDown />
+            </button>
+            <a
+              href={current && following ? topicPath(following.id) : path(next)}
+            >
+              {current && following ? "Next topic" : "Next chapter"}
+              <ArrowRight />
+            </a>
           </div>
-          </dialog>
-          <div className="reading-pane">
-            <div className="chapter-head">
-            <span className="tile"><Icon /></span>
-            <div>
-            <span className="eyebrow">
-              Chapter {String(number+1).padStart(2,"0")} · {c.priority} priority ·{" "}
-              {current
-                ? "Topic " + (index + 1) + " of " + topics.length
-                : topics.length + " topics"}
-            </span>
-            <h1>{current?.title ?? c.title}</h1>
-            </div>
-            </div>
-            <div className="tabs">
-              {tabs.map(
-                (s, i) =>
-                  i !== 1 &&
-                  groups[i].length > 0 && (
+          <div className="reader">
+            <dialog
+              className="topic-index"
+              ref={topicMenu}
+              aria-labelledby="topic-title"
+              onClick={(e) => {
+                if (
+                  e.target === e.currentTarget ||
+                  (e.target as Element).closest("a")
+                )
+                  e.currentTarget.close();
+              }}
+            >
+              <div>
+                <div className="index-heading">
+                  <button
+                    className="circle"
+                    aria-label="Close topics"
+                    onClick={() => topicMenu.current?.close()}
+                  >
+                    <X />
+                  </button>
+                  <strong id="topic-title">{c.title}</strong>
+                  <small>By past paper frequency</small>
+                </div>
+                <div className="topic-options" role="group" aria-label="Topic">
+                  <a href={path(c)} aria-current={!filter && selected === 0}>
+                    Chapter overview
+                  </a>
+                  {ranked.map(({ t, count, theory }, i) => (
                     <a
-                      key={s}
-                      aria-current={selected === i}
-                      href={path(c) + "/" + (filter || "all") + "/" + i}
+                      key={t.id}
+                      aria-current={filter === t.id}
+                      href={topicPath(t.id)}
                     >
-                      {s} <span>{groups[i].length}</span>
+                      <strong>
+                        {String(i + 1).padStart(2, "0")}　{t.title}
+                      </strong>
+                      <span>
+                        {theory.length}{" "}
+                        {theory.length === 1 ? "question" : "questions"}
+                        {count ? " · " + count + " past" : ""}
+                      </span>
                     </a>
-                  ),
-              )}
-            </div>
-            <div key={hash} className="reading-content">
-              {selected === 0 && filter && (
-                <>
-                  <TopicLesson topic={filter} />
-                  <h2>Theory questions</h2>
-                </>
-              )}
-              {year && (
-                <h2>
-                  {year.year} BS · {year.marks} marks
-                </h2>
-              )}
-              {selected === 1 && !year && <h2>Past questions</h2>}
-              {selected === 0 && !filter
-                ? ranked.map(({ t }) => {
-                    // Multi-topic questions appear once, under their first matching syllabus topic.
-                    const items = page.theory.filter(
-                      (q) =>
-                        q.topics.find((id) =>
-                          topics.some((item) => item.id === id),
-                        ) === t.id,
-                    );
-                    return (
-                      items.length > 0 && (
-                        <section key={t.id} className="theory-section">
-                          <h2>
-                            <a href={topicPath(t.id)}>
-                              {t.title}
-                              <span>
-                                <BookOpen /> Read topic
-                              </span>
-                            </a>
-                          </h2>
-                          {list(items as Question[], hash + ":" + t.id)}
-                        </section>
-                      )
-                    );
-                  })
-                : list(shown as Question[])}
-              {current && selected === 0 && (
-                <a
-                  className="next-lesson control"
-                  href={following ? topicPath(following.id) : path(next)}
-                >
-                  {following ? "Next topic" : "Next chapter"} ·{" "}
-                  {following?.title ?? next.title}
-                  <ArrowRight />
-                </a>
-              )}
+                  ))}
+                </div>
+              </div>
+            </dialog>
+            <div className="reading-pane">
+              <div className="chapter-head">
+                <span className="tile">
+                  <Icon />
+                </span>
+                <div>
+                  <span className="eyebrow">
+                    Chapter {String(number + 1).padStart(2, "0")} · {c.priority}{" "}
+                    priority ·{" "}
+                    {current
+                      ? "Topic " + (index + 1) + " of " + topics.length
+                      : topics.length + " topics"}
+                  </span>
+                  <h1>{current?.title ?? c.title}</h1>
+                </div>
+              </div>
+              <div className="tabs">
+                {tabs.map(
+                  (s, i) =>
+                    i !== 1 &&
+                    groups[i].length > 0 && (
+                      <a
+                        key={s}
+                        aria-current={selected === i}
+                        href={path(c) + "/" + (filter || "all") + "/" + i}
+                      >
+                        {s} <span>{groups[i].length}</span>
+                      </a>
+                    ),
+                )}
+              </div>
+              <div key={hash} className="reading-content">
+                {selected === 0 && filter && (
+                  <>
+                    <TopicLesson topic={filter} />
+                    <h2>Theory questions</h2>
+                  </>
+                )}
+                {year && (
+                  <h2>
+                    {year.year} BS · {year.marks} marks
+                  </h2>
+                )}
+                {selected === 1 && !year && <h2>Past questions</h2>}
+                {selected === 0 && !filter
+                  ? ranked.map(({ t }) => {
+                      // Multi-topic questions appear once, under their first matching syllabus topic.
+                      const items = page.theory.filter(
+                        (q) =>
+                          q.topics.find((id) =>
+                            topics.some((item) => item.id === id),
+                          ) === t.id,
+                      );
+                      return (
+                        items.length > 0 && (
+                          <section key={t.id} className="theory-section">
+                            <h2>
+                              <a href={topicPath(t.id)}>
+                                {t.title}
+                                <span>
+                                  <BookOpen /> Read topic
+                                </span>
+                              </a>
+                            </h2>
+                            {list(items as Question[], hash + ":" + t.id)}
+                          </section>
+                        )
+                      );
+                    })
+                  : list(shown as Question[])}
+                {current && selected === 0 && (
+                  <a
+                    className="next-lesson control"
+                    href={following ? topicPath(following.id) : path(next)}
+                  >
+                    {following ? "Next topic" : "Next chapter"} ·{" "}
+                    {following?.title ?? next.title}
+                    <ArrowRight />
+                  </a>
+                )}
+              </div>
             </div>
           </div>
-        </div>
         </div>
       </>
     );
@@ -818,24 +854,20 @@ function App() {
             <kbd>Ctrl K</kbd>
           )}
         </div>
-          {mode === "study" && (
-            <div
-              className="study-actions"
-              role="group"
-              aria-label="Study tools"
-            >
-              <RevisionTools />
-              <PastQuestions
-                key={hash}
-                chapter={active?.id}
-                topic={
-                  syllabus.topics.find(
-                    (t) => t.chapter === chapter && t.id === topic,
-                  )?.id
-                }
-              />
-            </div>
-          )}
+        {mode === "study" && (
+          <div className="study-actions" role="group" aria-label="Study tools">
+            <RevisionTools />
+            <PastQuestions
+              key={hash}
+              chapter={active?.id}
+              topic={
+                syllabus.topics.find(
+                  (t) => t.chapter === chapter && t.id === topic,
+                )?.id
+              }
+            />
+          </div>
+        )}
         <button
           aria-label="Toggle theme"
           className="circle"

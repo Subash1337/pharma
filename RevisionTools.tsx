@@ -39,7 +39,8 @@ export default function RevisionTools() {
           aria-haspopup="dialog"
           onClick={() => setTool(name)}
         >
-          <Icon /><span>{name}</span>
+          <Icon />
+          <span>{name}</span>
         </button>
       ))}
       {createPortal(

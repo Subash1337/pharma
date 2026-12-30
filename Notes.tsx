@@ -1,3 +1,7 @@
+import CoreFigures from "./CoreFigures";
+import SystemsFigures from "./SystemsFigures";
+import NeuroFigures from "./NeuroFigures";
+import BacterialTargets from "./BacterialTargets";
 import Flow from "./Flow";
 import { Brain, BookmarkCheck, BookOpen, Layers3 } from "lucide-react";
 import PharmacyPhotos from "./PharmacyPhotos";
@@ -22,7 +26,9 @@ function parse(text: string) {
       }),
   );
 }
-const guides = parse([core, systems, nerves].map(text => text.trim()).join("\n\n"));
+const guides = parse(
+  [core, systems, nerves].map((text) => text.trim()).join("\n\n"),
+);
 const notes = parse(topics.trim() + "\n\n" + neuro),
   decisions = parse(cases);
 const prompts = new Map(
@@ -55,16 +61,30 @@ function Section({ lines, topic }: { lines: string[]; topic?: string }) {
   const [title, reference, ...body] = lines;
   const rows = body.filter((line) => line.includes("|"));
   const guide = topic && guides.get(topic);
-  const bullets = body.filter(line => !/[|→]/.test(line));
+  const bullets = body.filter((line) => !/[|→]/.test(line));
   return (
     <section className="study-note">
       {guide && (
         <div className="must-know">
-          <h4><BookmarkCheck /> Must know</h4>
-          <ol>{guide.slice(0,3).map(point => <li key={point}>{point}</li>)}</ol>
+          <h4>
+            <BookmarkCheck /> Must know
+          </h4>
+          <ol>
+            {guide.slice(0, 3).map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ol>
         </div>
       )}
       <h4>{title}</h4>
+      {topic && (
+        <div className="lesson-figure">
+          {topic === "antimicrobials" && <BacterialTargets />}
+          <CoreFigures topic={topic} />
+          <SystemsFigures topic={topic} />
+          <NeuroFigures topic={topic} />
+        </div>
+      )}
       {body
         .filter((line) => line.includes("→"))
         .map((line) => (
@@ -86,13 +106,19 @@ function Section({ lines, topic }: { lines: string[]; topic?: string }) {
         </table>
       )}
       {bullets.length > 0 && (
-        <ul>{bullets.map(line => <li key={line}>{line}</li>)}</ul>
+        <ul>
+          {bullets.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
+        </ul>
       )}
       {guide && (
         <div className="reasoning">
-          <h4><Layers3 /> In depth</h4>
+          <h4>
+            <Layers3 /> In depth
+          </h4>
           <dl>
-            {guide.slice(3).map(row => {
+            {guide.slice(3).map((row) => {
               const [label, detail] = row.split("|");
               return (
                 <div key={label}>
@@ -118,8 +144,8 @@ function Section({ lines, topic }: { lines: string[]; topic?: string }) {
         </details>
       )}
       <small className="reading-reference">
-        <BookOpen /> Further reading · K. D. Tripathi · Essentials of Medical Pharmacology, 8th ed. ·{" "}
-        {reference}
+        <BookOpen /> Further reading · K. D. Tripathi · Essentials of Medical
+        Pharmacology, 8th ed. · {reference}
       </small>
     </section>
   );
