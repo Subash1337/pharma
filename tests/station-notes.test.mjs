@@ -18,7 +18,7 @@ test("each OSPE and viva has one answer with reading and at least two points", (
     stations.map((q) => q.id).sort(),
   );
   for (const [id, chapters, ...points] of rows) {
-    assert.match(chapters, /^\d+(, \d+)*$/, id);
+    assert.match(chapters, /^\d+(, \d+)*( · p\. \d+)?$/, id);
     assert.ok(points.length >= 2 && points.every((p) => p.trim()), id);
   }
 });

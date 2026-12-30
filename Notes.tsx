@@ -1,4 +1,7 @@
 import { Fragment } from "react";
+import { ArrowDown, Brain } from "lucide-react";
+import PharmacyPhotos from "./PharmacyPhotos";
+import recall from "./answers/recall.txt?raw";
 import type { Question } from "./study";
 import neuro from "./answers/neuro.txt?raw";
 import topics from "./answers/topics.txt?raw";
@@ -17,7 +20,23 @@ function parse(text: string) {
 }
 const notes = parse(topics.trim() + "\n\n" + neuro),
   decisions = parse(cases);
-function Section({ lines }: { lines: string[] }) {
+const prompts=new Map(recall.trim().split("\n").map(row=>{
+  const [key,page,prompt,reason]=row.split("|");
+  return [key,{page,prompt,reason}];
+}));
+
+export function Lesson({topic}:{topic:string}) {
+  const lines=notes.get(topic);
+  if (!lines) return null;
+  return <>
+    <Section lines={lines} topic={topic}/>
+    <PharmacyPhotos topic={topic}/>
+    <small>For exam revision. Check clinical decisions against current local guidance.</small>
+  </>;
+}
+
+function Section({ lines,topic }: { lines: string[];topic?:string }) {
+  const exercise=topic && prompts.get(topic);
   const [title, reference, ...body] = lines;
   const rows = body.filter((line) => line.includes("|"));
   return (
@@ -29,7 +48,7 @@ function Section({ lines }: { lines: string[] }) {
           <div className="answer-flow" key={line}>
             {line.split("→").map((part, i) => (
               <Fragment key={i}>
-                {i > 0 && <b>→</b>}
+                {i > 0 && <ArrowDown size={21} aria-label="leads to"/>}
                 <span>{part}</span>
               </Fragment>
             ))}
@@ -57,6 +76,11 @@ function Section({ lines }: { lines: string[] }) {
             <li key={line}>{line}</li>
           ))}
       </ul>
+      {exercise && <details className="recall-check">
+        <summary><Brain size={19}/>{exercise.prompt}</summary>
+        <div>{exercise.reason}</div>
+        <small>Tripathi, 8th ed. · pp. {exercise.page}</small>
+      </details>}
       <small>
         K. D. Tripathi · Essentials of Medical Pharmacology, 8th ed. ·{" "}
         {reference}
@@ -89,10 +113,10 @@ export default function Notes({ q }: { q: Question }) {
           (direct ? (
             <details key={key}>
               <summary>Review · {notes.get(key)![0]}</summary>
-              <Section lines={notes.get(key)!} />
+              <Section topic={key} lines={notes.get(key)!} />
             </details>
           ) : (
-            <Section key={key} lines={notes.get(key)!} />
+            <Section key={key} topic={key} lines={notes.get(key)!} />
           )),
       )}
     </>

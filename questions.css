@@ -139,19 +139,6 @@
   outline-offset: 2px;
 }
 
-/* Reserve space for the longer label in both states. */
-.ql-list .ql-label {
-  display: inline-grid;
-  grid-template-rows: auto 0;
-  text-align: center;
-}
-
-.ql-list .ql-label::after {
-  content: attr(data-width);
-  visibility: hidden;
-  height: 0;
-}
-
 .ql-list .ql-announcement {
   position: absolute;
   width: 1px;
@@ -172,29 +159,17 @@
   }
 }
 
-@container (max-width: 410px) {
-  .ql-list .ql-actions {
-    gap: 3px;
-    justify-content: space-between;
-  }
-  .ql-list .ql-actions button {
-    font-size: 0.76rem;
-    min-height: 44px;
-    min-width: 36px;
-    padding: 6px 5px;
-    gap: 4px;
-  }
-  .ql-list .ql-actions button:last-child span {
-    display: none;
-  }
-}
-
-@container (max-width: 306px) {
-  .ql-list .ql-actions {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .ql-list .ql-actions button:last-child span {
-    display: inline-grid;
-  }
+.ql-list .ql-row {display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:start}
+.ql-row > * {grid-column:1/-1;min-width:0}
+.ql-row > .ql-meta {grid-column:1;grid-row:1;align-self:center}
+.ql-list .ql-actions {grid-column:2;grid-row:1;margin:0;gap:4px;align-items:center}
+.ql-list .ql-actions button {width:36px;height:36px;min-height:36px;padding:0;margin:0;border-radius:10px;background:var(--panel);border:1px solid var(--line)}
+.ql-list .ql-actions .answer-toggle {color:var(--mint);background:color-mix(in srgb,var(--mint) 10%,var(--panel))}
+.ql-list .ql-actions .answer-toggle[aria-expanded=true] {background:var(--mint);color:var(--bg)}
+.ql-list .ql-actions button:active {transform:scale(.94)}
+.ql-list .ql-row > p {max-width:none;font-weight:600;font-size:1.05rem}
+@container (max-width:520px) {
+ .ql-row > .ql-meta {grid-column:1/-1}
+ .ql-list .ql-actions {grid-column:1/-1;grid-row:2;justify-content:end;margin-top:8px}
+ .ql-list .ql-actions button {width:40px;height:40px}
 }

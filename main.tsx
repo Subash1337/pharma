@@ -1,4 +1,4 @@
-import {practiceStations} from "./study";
+import { TopicLesson } from "./Answer";
 import { createRoot } from "react-dom/client";
 import {
   useLayoutEffect,
@@ -46,7 +46,14 @@ import {
   History,
 } from "lucide-react";
 import RevisionTools from "./RevisionTools";
-import { catalog, papers, syllabus, questions, type Question } from "./study";
+import {
+  catalog,
+  papers,
+  syllabus,
+  questions,
+  practiceStations,
+  type Question,
+} from "./study";
 import QuestionList, { useProgress } from "./QuestionList";
 import "@fontsource-variable/manrope";
 import "./style.css";
@@ -119,7 +126,8 @@ function PastQuestions({
   return (
     <>
       <button
-        className="primary papers-button"
+        className="utility papers-button"
+        aria-label="Past questions"
         aria-haspopup="dialog"
         onClick={() => {
           selectExam(exams[0]);
@@ -129,7 +137,7 @@ function PastQuestions({
           dialog.current?.scrollTo(0, 0);
         }}
       >
-        <History /> Past questions
+        <History />
       </button>
       <dialog
         ref={dialog}
@@ -214,6 +222,21 @@ function App() {
   const entry = useRef(0);
   const previous = useRef({ hash, searching: false });
   const searching = !!term;
+  const indexRef = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    // Keep the current topic visible without moving the document on history navigation.
+    const panel = indexRef.current;
+    const link = panel?.querySelector<HTMLElement>('[aria-current="true"]');
+    if (!panel || !link) return;
+    const row = link.parentElement!;
+    row.scrollLeft = link.offsetLeft + (link.offsetWidth - row.clientWidth) / 2;
+    if (panel.scrollHeight > panel.clientHeight) {
+      const item = link.getBoundingClientRect();
+      const bounds = panel.getBoundingClientRect();
+      if (item.top < bounds.top || item.bottom > bounds.bottom)
+        panel.scrollTop += item.top - bounds.top - 8;
+    }
+  }, [hash, searching]);
   const gridRef = useRef<HTMLDivElement>(null);
   const cardPositions = useRef(new Map<HTMLElement, number[]>());
   useLayoutEffect(() => {
@@ -222,9 +245,11 @@ function App() {
     if (old.hash !== hash) {
       const backTo = history.state?.pharmaEntry;
       const withinView = (url: string) => {
-        const [, area = "study", , id] = url.split("/");
+        const [, area = "study", , id, subject = "all"] = url.split("/");
         return area === "study"
-          ? id || "grid"
+          ? id
+            ? id + "/" + subject
+            : "grid"
           : area === "revision"
             ? area
             : url;
@@ -430,6 +455,7 @@ function App() {
                 {c.title}
               </a>
               <div className="stats">
+                {catalog.study(c.id).topics.length} topics <span>·</span>{" "}
                 {c.count}/8 papers <span>·</span> {c.marks} marks
               </div>
               <div className="bars">
@@ -467,13 +493,15 @@ function App() {
   }
   function reader(c: (typeof chapters)[number]) {
     const topics = syllabus.topics.filter((t) => t.chapter === c.id);
-    const filter = topics.find((t) => t.id === topic)?.id;
+    const current = topics.find((t) => t.id === topic);
+    const filter = current?.id;
     const page = catalog.study(c.id, filter);
     // Count linked occurrences, never reassign board marks between chapters.
     const ranked = topics
       .map((t) => ({
         t,
         count: catalog.study(c.id, t.id).past.length,
+        theory: catalog.study(c.id, t.id).theory,
       }))
       .sort((a, b) => b.count - a.count);
     const groups = [
@@ -490,77 +518,122 @@ function App() {
       ? year.occurrences.map((r) => r.question)
       : groups[selected];
     const next = chapters[(chapters.indexOf(c) + 1) % chapters.length];
+    const index = ranked.findIndex((row) => row.t === current);
+    const following = ranked[index + 1]?.t;
+    const topicPath = (id: string) => path(c) + "/" + id + "/0";
     return (
       <>
-        <div className="tools">
-          <a href="#/study">
+        <div className="tools chapter-actions">
+          <a href={current ? path(c) : "#/study"}>
             <ArrowLeft />
-            All topics
+            {current ? c.title : "All topics"}
           </a>
-          <a href={path(next)}>
-            Next chapter
+          <a href={current && following ? topicPath(following.id) : path(next)}>
+            {current && following ? "Next topic" : "Next chapter"}
             <ArrowRight />
           </a>
         </div>
-        <span className="eyebrow">
-          {c.priority} priority · Topics by past paper frequency
-        </span>
-        <h1>{c.title}</h1>
-        <div className="topic-options tabs" role="group" aria-label="Topic">
-          <a href={path(c) + "/all/" + selected} aria-current={!filter}>
-            All topics
-          </a>
-          {ranked.map(({ t, count }) => (
-            <a
-              key={t.id}
-              aria-current={filter === t.id}
-              href={path(c) + "/" + t.id + "/" + selected}
-            >
-              {t.title}
-              {count > 0 && <span>{count} past</span>}
-            </a>
-          ))}
-        </div>
-        <div className="tabs">
-          {tabs.map(
-            (s, i) =>
-              i !== 1 &&
-              groups[i].length > 0 && (
+        <div className="reader">
+          <div className="topic-index" ref={indexRef}>
+            <div className="index-heading">
+              <span className="eyebrow">Topics · {topics.length}</span>
+              <small>By past paper frequency</small>
+            </div>
+            <div className="topic-options" role="group" aria-label="Topic">
+              <a href={path(c)} aria-current={!filter && selected === 0}>
+                Chapter overview
+              </a>
+              {ranked.map(({ t, count, theory }) => (
                 <a
-                  key={s}
-                  aria-current={selected === i}
-                  href={path(c) + "/" + (filter || "all") + "/" + i}
+                  key={t.id}
+                  aria-current={filter === t.id}
+                  href={topicPath(t.id)}
                 >
-                  {s} · {groups[i].length}
+                  <strong>{t.title}</strong>
+                  <span>
+                    {theory.length}{" "}
+                    {theory.length === 1 ? "question" : "questions"}
+                    {count ? " · " + count + " past" : ""}
+                  </span>
                 </a>
-              ),
-          )}
+              ))}
+            </div>
+          </div>
+          <div className="reading-pane">
+            <span className="eyebrow">
+              {c.priority} priority ·{" "}
+              {current
+                ? "Topic " + (index + 1) + " of " + topics.length
+                : topics.length + " topics"}
+            </span>
+            <h1>{current?.title ?? c.title}</h1>
+            <div className="tabs">
+              {tabs.map(
+                (s, i) =>
+                  i !== 1 &&
+                  groups[i].length > 0 && (
+                    <a
+                      key={s}
+                      aria-current={selected === i}
+                      href={path(c) + "/" + (filter || "all") + "/" + i}
+                    >
+                      {s} · {groups[i].length}
+                    </a>
+                  ),
+              )}
+            </div>
+            <div key={hash} className="reading-content">
+              {selected === 0 && filter && (
+                <>
+                  <TopicLesson topic={filter} />
+                  <h2>Theory questions</h2>
+                </>
+              )}
+              {year && (
+                <h2>
+                  {year.year} BS · {year.marks} marks
+                </h2>
+              )}
+              {selected === 1 && !year && <h2>Past questions</h2>}
+              {selected === 0 && !filter
+                ? ranked.map(({ t }) => {
+                    // Multi-topic questions appear once, under their first matching syllabus topic.
+                    const items = page.theory.filter(
+                      (q) =>
+                        q.topics.find((id) =>
+                          topics.some((item) => item.id === id),
+                        ) === t.id,
+                    );
+                    return (
+                      items.length > 0 && (
+                        <section key={t.id} className="theory-section">
+                          <h2>
+                            <a href={topicPath(t.id)}>
+                              {t.title}
+                              <span>
+                                <BookOpen /> Read topic
+                              </span>
+                            </a>
+                          </h2>
+                          {list(items as Question[], hash + ":" + t.id)}
+                        </section>
+                      )
+                    );
+                  })
+                : list(shown as Question[])}
+              {current && selected === 0 && (
+                <a
+                  className="next-lesson control"
+                  href={following ? topicPath(following.id) : path(next)}
+                >
+                  {following ? "Next topic" : "Next chapter"} ·{" "}
+                  {following?.title ?? next.title}
+                  <ArrowRight />
+                </a>
+              )}
+            </div>
+          </div>
         </div>
-        {year && (
-          <h2>
-            {year.year} BS · {year.marks} marks
-          </h2>
-        )}
-        {selected === 1 && !year && <h2>Past questions</h2>}
-        {selected === 0 && !filter
-          ? ranked.map(({ t }) => {
-              // Multi-topic questions appear once, under their first matching syllabus topic.
-              const items = page.theory.filter(
-                (q) =>
-                  q.topics.find((id) =>
-                    topics.some((item) => item.id === id),
-                  ) === t.id,
-              );
-              return (
-                items.length > 0 && (
-                  <section key={t.id} className="theory-section">
-                    <h2>{t.title}</h2>
-                    {list(items as Question[], hash + ":" + t.id)}
-                  </section>
-                )
-              );
-            })
-          : list(shown as Question[])}
       </>
     );
   }
@@ -750,7 +823,11 @@ function App() {
       <main>
         <div hidden={!!term}>
           {mode === "study" && (
-            <div className="study-actions">
+            <div
+              className="study-actions"
+              role="group"
+              aria-label="Study tools"
+            >
               <RevisionTools />
               <PastQuestions
                 key={hash}

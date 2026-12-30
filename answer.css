@@ -54,18 +54,28 @@
 .answer-body section {
   margin: 0 0 20px;
 }
-.answer-flow {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 7px;
-  font-size: 0.88rem;
+.answer-body {container-type:inline-size}
+.answer-body h4 {font-size:1.16rem;letter-spacing:-.02em;margin-bottom:16px}
+.answer-flow {display:flex;align-items:center;flex-direction:column;gap:5px;margin:20px auto 24px;max-width:680px}
+.answer-flow span {padding:12px 16px;text-align:center;border:1px solid var(--line);border-radius:12px;width:100%;background:var(--side);font-weight:600}
+.answer-flow span:is(:first-child,:last-child) {color:var(--mint);background:color-mix(in srgb,var(--mint) 7%,var(--panel));border-color:color-mix(in srgb,var(--mint) 30%,var(--line))}
+.answer-flow svg {color:var(--mint)}
+.answer-body li {margin-bottom:10px}
+.answer-body li::marker {color:var(--mint)}
+.answer-body :is(td,th) {padding:14px 16px}
+.answer-body .recall-check {margin:18px 0;padding:14px 16px;background:var(--side);border-radius:12px;border-left:3px solid var(--mint)}
+.answer-body .recall-check summary {display:flex;align-items:center;gap:10px;color:var(--mint);font-size:.96rem;cursor:pointer;font-weight:700;width:100%}
+.recall-check summary svg {flex-shrink:0}
+.ql-list .recall-check:not([open]) summary svg {transform:none}
+.recall-check summary:after {content:'+';margin-left:auto}
+.recall-check[open] summary:after {content:'−'}
+.recall-check div {margin:12px 0}
+.answer-body details>summary {cursor:pointer}
+@container (max-width:490px) {
+ .answer-body :is(table,tbody,tr,td,th) {display:block;width:100%}
+ .answer-body :is(td,th) {padding:10px 12px}
 }
-.answer-flow span {
-  padding: 6px 10px;
-  background: var(--side);
-  border-radius: 8px;
-}
-.answer-flow b {
-  color: var(--mint);
+@media(prefers-reduced-motion:no-preference) {
+ .answer-body,.answer-body details[open]>div,.station-lightbox[open],.resource-dialog[open] {animation:notes-enter .22s ease-out}
+ @keyframes notes-enter {from {opacity:0;transform:translateY(5px)}}
 }

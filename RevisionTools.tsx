@@ -1,10 +1,21 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { Pill, Mic, X } from "lucide-react";
+import { Pill, Mic, Images, X } from "lucide-react";
 import "./revision-tools.css";
 
 const Drugs = lazy(() => import("./Drugs"));
 const Viva = lazy(() => import("./Viva"));
+
+const PharmacyPhotos = lazy(() => import("./PharmacyPhotos"));
+const tools = [
+  { name: "Drug of choice", Icon: Pill, content: <Drugs /> },
+  { name: "OSPE & Viva", Icon: Mic, content: <Viva /> },
+  {
+    name: "Pharmacy photos",
+    Icon: Images,
+    content: <PharmacyPhotos topic="all" />,
+  },
+];
 
 export default function RevisionTools() {
   const [tool, setTool] = useState("");
@@ -20,15 +31,15 @@ export default function RevisionTools() {
   }, [tool]);
   return (
     <>
-      {["Drug of choice", "OSPE & Viva"].map((name, i) => (
+      {tools.map(({ name, Icon }) => (
         <button
-          className="control"
+          className="utility"
+          aria-label={name}
           key={name}
           aria-haspopup="dialog"
           onClick={() => setTool(name)}
         >
-          {i ? <Mic size={17} /> : <Pill size={17} />}
-          {name}
+          <Icon />
         </button>
       ))}
       {createPortal(
@@ -54,7 +65,7 @@ export default function RevisionTools() {
             </div>
             <div className="resource-body">
               <Suspense fallback="Loading revision material…">
-                {tool && (tool === "OSPE & Viva" ? <Viva /> : <Drugs />)}
+                {tools.find((item) => item.name === tool)?.content}
               </Suspense>
             </div>
           </div>

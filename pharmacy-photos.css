@@ -1,0 +1,34 @@
+.rx-photos { margin-block: 1.5rem; color: var(--text); }
+.rx-photos h3 { margin: 0; }
+.rx-photos > p { margin: .4rem 0 1rem; color: var(--muted); font-size: .9rem; }
+.rx-photos > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  gap: 1rem;
+}
+.rx-photos figure {
+  margin: 0;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+.rx-photos figure:only-child { grid-column: 1 / -1; max-width: 460px; }
+.rx-photos .station-figure { margin: 0; }
+.rx-photos .station-zoom {
+  border: 0;
+  background: white;
+  border-radius: 13px 13px 0 0;
+}
+.rx-photos .station-exhibit {
+  height: 165px;
+  width: 100%;
+}
+.rx-photos figcaption {
+  display: grid;
+  gap: .45rem;
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+.rx-photos figure span, .rx-photos figure small { color: var(--muted); font-size: .88rem; }
+.rx-photos figure small { font-size: .75rem; }
